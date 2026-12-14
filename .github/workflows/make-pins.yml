@@ -1,0 +1,42 @@
+name: Make this month's pins
+
+on:
+  workflow_dispatch:
+    inputs:
+      month:
+        description: "Plan to build, e.g. 2027-01 (blank = newest)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+jobs:
+  make:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Build pins and Pinterest CSV
+        env:
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          AMAZON_TAG: ${{ vars.AMAZON_TAG }}
+          REPO: ${{ github.repository }}
+          BRANCH: ${{ github.ref_name }}
+          MONTH: ${{ inputs.month }}
+        run: python scripts/make_pins.py
+      - name: Save pins to the repo
+        run: |
+          git config user.name "pin-maker-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add pins content used_photos.json pinterest_*.csv
+          git diff --cached --quiet || git commit -m "Make pins"
+          git push
+      - name: Attach the CSV for download
+        uses: actions/upload-artifact@v4
+        with:
+          name: pinterest-csv
+          path: pinterest_*.csv
