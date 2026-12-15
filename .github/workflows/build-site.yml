@@ -3,6 +3,7 @@ name: Build site and release today's pins
 on:
   schedule:
     - cron: "0 6 * * *"   # every morning: release the day's pins into the Pinterest feeds
+    - cron: "20 */2 * * *" # every 2 hours: fill in any photos the Pexels hourly limit held back
   workflow_dispatch:
 
 permissions:

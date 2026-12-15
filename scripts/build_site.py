@@ -89,7 +89,7 @@ def fetch_photos(g, n, used, api_key):
 def ensure_media(guides, brand):
     photos_path = CONTENT / "photos.json"
     photos = json.loads(photos_path.read_text()) if photos_path.exists() else {}
-    used = {str(p["id"]) for v in photos.values() for p in v}
+    used = {str(p["id"]) for v in photos.values() for p in v if p}
     api_key = os.environ.get("PEXELS_API_KEY", "")
     local = os.environ.get("LOCAL_PHOTO")
     (DOCS / "img").mkdir(parents=True, exist_ok=True)
@@ -127,21 +127,30 @@ def ensure_media(guides, brand):
     return photos
 
 
+SEARCH_BUDGET = {"left": 150}  # Pexels allows 200 searches an hour; leave headroom
+
+
 def ensure_idea_photos(g, photos, api_key):
     """v3 guides: one landscape photo per idea, cached in docs/img/<slug>/idea-N.jpg."""
     import requests
     ideas = g.get("ideas") or []
     key = f"{g['slug']}:ideas"
     meta = photos.get(key, [])
-    used = {str(p["id"]) for v in photos.values() for p in v}
+    used = {str(p["id"]) for v in photos.values() for p in v if p}
     for i, idea in enumerate(ideas):
         out = DOCS / "img" / g["slug"] / f"idea-{i + 1}.jpg"
-        if out.exists() and i < len(meta):
+        if out.exists() and i < len(meta) and meta[i]:
             continue
-        if not api_key:
-            sys.exit("Set PEXELS_API_KEY to fetch idea photos.")
+        if not api_key or SEARCH_BUDGET["left"] <= 0:
+            print(f"skipping idea photos for {g['slug']} this run (search budget used)")
+            break
+        SEARCH_BUDGET["left"] -= 1
         r = requests.get("https://api.pexels.com/v1/search", params={"query": idea["pexels_query"], "orientation": "landscape", "per_page": 30},
                          headers={"Authorization": api_key}, timeout=30)
+        if r.status_code == 429:
+            SEARCH_BUDGET["left"] = 0
+            print("Pexels hourly limit reached; the next run fills the rest")
+            break
         r.raise_for_status()
         p = next((x for x in r.json().get("photos", []) if str(x["id"]) not in used), None)
         if p is None:
@@ -152,7 +161,8 @@ def ensure_idea_photos(g, photos, api_key):
         img.save(out, "JPEG", quality=84)
         used.add(str(p["id"]))
         entry = {"id": p["id"], "photographer": p["photographer"], "url": p["url"], "credit": f"Photo: {p['photographer']} / Pexels"}
-        meta = meta[:i] + [entry] + meta[i + 1:]
+        meta = meta + [None] * (i + 1 - len(meta))
+        meta[i] = entry
         print(f"idea photo {g['slug']} {i + 1}")
     photos[key] = meta
 
@@ -315,12 +325,15 @@ def guide_page_v3(g, data, photos, tag):
     ideas = ""
     for i, x in enumerate(g["ideas"]):
         img = f"/img/{g['slug']}/idea-{i + 1}.jpg"
-        credit = meta[i]["credit"] if i < len(meta) else ""
+        has_img = (DOCS / img.lstrip("/")).exists()
+        credit = meta[i]["credit"] if i < len(meta) and meta[i] else ""
         links = " ".join(f'<a class="btn" href="{esc(amazon(p["amazon_query"], tag))}" target="_blank" rel="sponsored nofollow noopener">{esc(p["name"])} on Amazon</a>' for p in x["picks"])
-        ideas += (f'<section class="idea" id="idea-{i + 1}"><h2>{i + 1}. {esc(x["title"])}</h2>'
-                  f'<figure><img src="{img}" alt="{esc(x["title"])}" loading="lazy"><figcaption>{esc(credit)}</figcaption></figure>'
+        fig = (f'<figure><img src="{img}" alt="{esc(x["title"])}" loading="lazy"><figcaption>{esc(credit)}</figcaption></figure>'
+               if has_img else '')
+        ideas += (f'<section class="idea" id="idea-{i + 1}"><h2>{i + 1}. {esc(x["title"])}</h2>{fig}'
                   f'<p>{esc(x["text"])}</p><p class="shop"><span>Get the look:</span> {links}</p></section>')
-    shop = "".join(f'<li><a href="{esc(amazon(p["amazon_query"], tag))}" target="_blank" rel="sponsored nofollow noopener">{esc(p["name"])}</a> <small>{esc(p["tier"])}</small></li>' for p in g["picks"])
+    shop_items = g["picks"] if all("tier" in p for p in g["picks"]) else [p for x in g["ideas"] for p in x["picks"]]
+    shop = "".join(f'<li><a href="{esc(amazon(p["amazon_query"], tag))}" target="_blank" rel="sponsored nofollow noopener">{esc(p["name"])}</a> <small>{esc(p.get("tier", ""))}</small></li>' for p in shop_items)
     faq = "".join(f'<details><summary>{esc(f["q"])}</summary><p>{esc(f["a"])}</p></details>' for f in g["faq"])
     faq_ld = json.dumps({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
         {"@type": "Question", "name": f["q"], "acceptedAnswer": {"@type": "Answer", "text": f["a"]}} for f in g["faq"]]})
@@ -331,15 +344,15 @@ def guide_page_v3(g, data, photos, tag):
 <div class="hero"><img src="/img/{g['slug']}.jpg" alt="{esc(g['short'])} inspiration" loading="eager"></div>
 <p class="credit">{esc(photos[g['slug']][0]['credit'])}</p>
 <p class="story">{esc(g['story'])}</p><p>{esc(g['intro'])}</p>
-<div class="checklist"><h2>Dark academia nook essentials</h2><ul>{check}</ul></div>
+<div class="checklist"><h2>{esc(g["short"])} essentials</h2><ul>{check}</ul></div>
 <nav class="toc"><strong>The {len(g['ideas'])} ideas</strong><ol>{toc}</ol></nav>
 {ideas}
-<h2>How much space you need</h2><p class="tip">{esc(g['sizing'])}</p>
+{f'<h2>How much space you need</h2><p class="tip">{esc(g["sizing"])}</p>' if g.get('sizing') else ''}
 <h2>Shop the whole look</h2><ul class="shoplist">{shop}</ul>
 <h2>Questions</h2><div class="faq">{faq}</div>
 <h2>More nook ideas</h2><div class="grid">{''.join(card(x) for x in related)}</div>
 <script type="application/ld+json">{faq_ld}</script>"""
-    desc = f"{len(g['ideas'])} {g['short'].lower()} ideas, from dark walls and leather chairs to brass lamps and tartan throws, with an essentials checklist."
+    desc = g.get("meta_desc") or f"{len(g['ideas'])} {g['short'].lower()} ideas with photos, an essentials checklist and the picks to get the look."
     return page(f"{g['seo_title']} | {data['brand']}", desc, body, data, page_path(g), f"/img/{g['slug']}.jpg")
 
 
