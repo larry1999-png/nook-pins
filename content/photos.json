@@ -673,21 +673,936 @@
       "credit": "Photo: Leon Kohle / Pexels"
     }
   ],
-  "fantasy:ideas": [],
-  "closet:ideas": [],
-  "rainy-day:ideas": [],
-  "toddler:ideas": [],
-  "cottagecore:ideas": [],
-  "romance:ideas": [],
-  "window-seat:ideas": [],
-  "snow-day:ideas": [],
-  "teen:ideas": [],
-  "boho:ideas": [],
-  "mystery:ideas": [],
-  "under-stairs:ideas": [],
-  "sunroom:ideas": [],
-  "kids:ideas": [],
-  "japandi:ideas": [],
+  "fantasy:ideas": [
+    {
+      "id": 8391461,
+      "photographer": "Mikhail Nilov",
+      "url": "https://www.pexels.com/photo/books-in-a-bookshelf-8391461/",
+      "credit": "Photo: Mikhail Nilov / Pexels"
+    },
+    {
+      "id": 4338273,
+      "photographer": "ArtHouse Studio",
+      "url": "https://www.pexels.com/photo/old-map-of-iceland-on-wall-4338273/",
+      "credit": "Photo: ArtHouse Studio / Pexels"
+    },
+    {
+      "id": 7494552,
+      "photographer": "Artem Podrez",
+      "url": "https://www.pexels.com/photo/person-holding-illuminated-string-lights-while-reading-a-book-7494552/",
+      "credit": "Photo: Artem Podrez / Pexels"
+    },
+    {
+      "id": 7034586,
+      "photographer": "George Milton",
+      "url": "https://www.pexels.com/photo/woman-reading-book-in-cozy-living-room-7034586/",
+      "credit": "Photo: George Milton / Pexels"
+    },
+    {
+      "id": 12650746,
+      "photographer": "Pavel Georgiev",
+      "url": "https://www.pexels.com/photo/two-sculpture-dragons-12650746/",
+      "credit": "Photo: Pavel Georgiev / Pexels"
+    },
+    {
+      "id": 11711998,
+      "photographer": "Bilal Madre",
+      "url": "https://www.pexels.com/photo/ramadan-lantern-11711998/",
+      "credit": "Photo: Bilal Madre / Pexels"
+    },
+    {
+      "id": 6438747,
+      "photographer": "Max Vakhtbovych",
+      "url": "https://www.pexels.com/photo/modern-corridor-with-doors-and-decorations-6438747/",
+      "credit": "Photo: Max Vakhtbovych / Pexels"
+    },
+    {
+      "id": 7717505,
+      "photographer": "Marina Leonova",
+      "url": "https://www.pexels.com/photo/black-blanket-in-close-up-photography-7717505/",
+      "credit": "Photo: Marina Leonova / Pexels"
+    },
+    {
+      "id": 22815845,
+      "photographer": "Yasemin Gül",
+      "url": "https://www.pexels.com/photo/bookshelves-filled-with-books-in-a-library-22815845/",
+      "credit": "Photo: Yasemin Gül / Pexels"
+    },
+    {
+      "id": 11497327,
+      "photographer": "Kahvemsi  Hanım",
+      "url": "https://www.pexels.com/photo/food-in-wax-candles-on-books-in-turkish-11497327/",
+      "credit": "Photo: Kahvemsi  Hanım / Pexels"
+    }
+  ],
+  "closet:ideas": [
+    {
+      "id": 8951843,
+      "photographer": "Jonathan Cooper",
+      "url": "https://www.pexels.com/photo/photo-of-a-cabin-interior-8951843/",
+      "credit": "Photo: Jonathan Cooper / Pexels"
+    },
+    {
+      "id": 6045236,
+      "photographer": "Skylar Kang",
+      "url": "https://www.pexels.com/photo/mattress-on-floor-at-home-6045236/",
+      "credit": "Photo: Skylar Kang / Pexels"
+    },
+    {
+      "id": 14499707,
+      "photographer": "Piotr Wojnowski",
+      "url": "https://www.pexels.com/photo/brown-and-white-round-food-14499707/",
+      "credit": "Photo: Piotr Wojnowski / Pexels"
+    },
+    {
+      "id": 284951,
+      "photographer": "Timotej Nagy",
+      "url": "https://www.pexels.com/photo/turned-on-desk-lamp-284951/",
+      "credit": "Photo: Timotej Nagy / Pexels"
+    },
+    {
+      "id": 2177482,
+      "photographer": "Huỳnh Đạt",
+      "url": "https://www.pexels.com/photo/books-on-shelves-2177482/",
+      "credit": "Photo: Huỳnh Đạt / Pexels"
+    },
+    {
+      "id": 39622154,
+      "photographer": "Mustafa  Fatemi",
+      "url": "https://www.pexels.com/photo/cozy-interior-with-balcony-view-of-nature-39622154/",
+      "credit": "Photo: Mustafa  Fatemi / Pexels"
+    },
+    {
+      "id": 4789370,
+      "photographer": "Calvin Hanson",
+      "url": "https://www.pexels.com/photo/stack-of-books-on-a-couch-4789370/",
+      "credit": "Photo: Calvin Hanson / Pexels"
+    },
+    {
+      "id": 36909644,
+      "photographer": "峻贰 硫",
+      "url": "https://www.pexels.com/photo/cozy-indoor-corner-with-rustic-decor-and-art-36909644/",
+      "credit": "Photo: 峻贰 硫 / Pexels"
+    },
+    {
+      "id": 376531,
+      "photographer": "NastyaSensei",
+      "url": "https://www.pexels.com/photo/brown-bed-and-white-mattress-376531/",
+      "credit": "Photo: NastyaSensei / Pexels"
+    },
+    {
+      "id": 6332,
+      "photographer": "Karolina Grabowska www.kaboompics.com",
+      "url": "https://www.pexels.com/photo/golden-cup-and-basket-with-books-6332/",
+      "credit": "Photo: Karolina Grabowska www.kaboompics.com / Pexels"
+    }
+  ],
+  "rainy-day:ideas": [
+    {
+      "id": 3268386,
+      "photographer": "Golnar Sabzpoush  Rashidi",
+      "url": "https://www.pexels.com/photo/green-leaf-plant-3268386/",
+      "credit": "Photo: Golnar Sabzpoush  Rashidi / Pexels"
+    },
+    {
+      "id": 3375408,
+      "photographer": "Darya Sannikova",
+      "url": "https://www.pexels.com/photo/tufted-brown-padded-chair-3375408/",
+      "credit": "Photo: Darya Sannikova / Pexels"
+    },
+    {
+      "id": 3944516,
+      "photographer": "cottonbro studio",
+      "url": "https://www.pexels.com/photo/person-holding-yellow-covered-book-3944516/",
+      "credit": "Photo: cottonbro studio / Pexels"
+    },
+    {
+      "id": 29518061,
+      "photographer": "hubbugaye",
+      "url": "https://www.pexels.com/photo/cozy-moment-with-tea-on-a-rainy-day-29518061/",
+      "credit": "Photo: hubbugaye / Pexels"
+    },
+    {
+      "id": 27383726,
+      "photographer": "Stephen",
+      "url": "https://www.pexels.com/photo/my-lounge-living-room-27383726/",
+      "credit": "Photo: Stephen / Pexels"
+    },
+    {
+      "id": 16934773,
+      "photographer": "Emmanuel Codden",
+      "url": "https://www.pexels.com/photo/black-and-white-photo-of-a-curtain-16934773/",
+      "credit": "Photo: Emmanuel Codden / Pexels"
+    },
+    {
+      "id": 37901027,
+      "photographer": "Jonathan Borba",
+      "url": "https://www.pexels.com/photo/rustic-wedding-ceremony-setup-with-fur-decor-37901027/",
+      "credit": "Photo: Jonathan Borba / Pexels"
+    },
+    {
+      "id": 14063637,
+      "photographer": "Natalia Walusiak",
+      "url": "https://www.pexels.com/photo/green-book-on-brown-wooden-table-14063637/",
+      "credit": "Photo: Natalia Walusiak / Pexels"
+    },
+    {
+      "id": 28571057,
+      "photographer": "Büşranur Aydın",
+      "url": "https://www.pexels.com/photo/reflective-woman-holding-candle-in-rainy-atmosphere-28571057/",
+      "credit": "Photo: Büşranur Aydın / Pexels"
+    },
+    {
+      "id": 10786679,
+      "photographer": "olga Volkovitskaia",
+      "url": "https://www.pexels.com/photo/person-wearing-white-and-blue-socks-holding-a-book-10786679/",
+      "credit": "Photo: olga Volkovitskaia / Pexels"
+    }
+  ],
+  "toddler:ideas": [
+    {
+      "id": 8499561,
+      "photographer": "RDNE Stock project",
+      "url": "https://www.pexels.com/photo/assorted-story-books-on-brown-wooden-shelf-8499561/",
+      "credit": "Photo: RDNE Stock project / Pexels"
+    },
+    {
+      "id": 5789956,
+      "photographer": "cottonbro studio",
+      "url": "https://www.pexels.com/photo/siblings-playing-as-knight-and-princess-5789956/",
+      "credit": "Photo: cottonbro studio / Pexels"
+    },
+    {
+      "id": 19916219,
+      "photographer": "Polesie Toys",
+      "url": "https://www.pexels.com/photo/girl-sitting-and-playing-with-doll-19916219/",
+      "credit": "Photo: Polesie Toys / Pexels"
+    },
+    {
+      "id": 9127755,
+      "photographer": "Timur Weber",
+      "url": "https://www.pexels.com/photo/father-and-son-reading-a-book-9127755/",
+      "credit": "Photo: Timur Weber / Pexels"
+    },
+    {
+      "id": 7028077,
+      "photographer": "Curtis Adams",
+      "url": "https://www.pexels.com/photo/bed-beside-a-window-7028077/",
+      "credit": "Photo: Curtis Adams / Pexels"
+    },
+    {
+      "id": 34708269,
+      "photographer": "Caleb Oquendo",
+      "url": "https://www.pexels.com/photo/library-display-of-colorful-children-s-books-34708269/",
+      "credit": "Photo: Caleb Oquendo / Pexels"
+    },
+    {
+      "id": 38396458,
+      "photographer": "Brunxs",
+      "url": "https://www.pexels.com/photo/colorful-plush-toys-on-a-play-mat-38396458/",
+      "credit": "Photo: Brunxs / Pexels"
+    },
+    {
+      "id": 3457273,
+      "photographer": "Maël  BALLAND",
+      "url": "https://www.pexels.com/photo/boy-in-gray-jacket-reading-book-3457273/",
+      "credit": "Photo: Maël  BALLAND / Pexels"
+    },
+    {
+      "id": 6684184,
+      "photographer": "cottonbro studio",
+      "url": "https://www.pexels.com/photo/boy-holding-his-hand-in-front-of-a-light-6684184/",
+      "credit": "Photo: cottonbro studio / Pexels"
+    },
+    {
+      "id": 10215306,
+      "photographer": "Ipek Townsend",
+      "url": "https://www.pexels.com/photo/photograph-of-a-cartoon-character-stuffed-toy-10215306/",
+      "credit": "Photo: Ipek Townsend / Pexels"
+    }
+  ],
+  "cottagecore:ideas": [
+    {
+      "id": 2817421,
+      "photographer": "Dương Nhân",
+      "url": "https://www.pexels.com/photo/photo-of-tabby-cat-sleeping-on-chair-2817421/",
+      "credit": "Photo: Dương Nhân / Pexels"
+    },
+    {
+      "id": 5825410,
+      "photographer": "Charlotte May",
+      "url": "https://www.pexels.com/photo/wicker-chair-with-cushion-near-window-5825410/",
+      "credit": "Photo: Charlotte May / Pexels"
+    },
+    {
+      "id": 8489815,
+      "photographer": "Tomas Valus",
+      "url": "https://www.pexels.com/photo/flower-vases-over-the-window-sill-8489815/",
+      "credit": "Photo: Tomas Valus / Pexels"
+    },
+    {
+      "id": 7141040,
+      "photographer": "Julia Filirovska",
+      "url": "https://www.pexels.com/photo/a-hanging-chair-7141040/",
+      "credit": "Photo: Julia Filirovska / Pexels"
+    },
+    {
+      "id": 38920879,
+      "photographer": "Anna Lupa",
+      "url": "https://www.pexels.com/photo/beautiful-arrangement-of-dried-flowers-on-wooden-board-38920879/",
+      "credit": "Photo: Anna Lupa / Pexels"
+    },
+    {
+      "id": 35285968,
+      "photographer": "Magda Ehlers",
+      "url": "https://www.pexels.com/photo/colorful-vintage-crochet-blankets-in-stack-35285968/",
+      "credit": "Photo: Magda Ehlers / Pexels"
+    },
+    {
+      "id": 29543716,
+      "photographer": "olga Volkovitskaia",
+      "url": "https://www.pexels.com/photo/cozy-winter-decor-with-pine-cones-and-books-29543716/",
+      "credit": "Photo: olga Volkovitskaia / Pexels"
+    },
+    {
+      "id": 39007190,
+      "photographer": "Oguzcan Culla",
+      "url": "https://www.pexels.com/photo/warmly-lit-table-lamp-in-cozy-interior-setting-39007190/",
+      "credit": "Photo: Oguzcan Culla / Pexels"
+    },
+    {
+      "id": 34673857,
+      "photographer": "betül nur akyürek",
+      "url": "https://www.pexels.com/photo/artistic-gallery-wall-with-botanical-and-modern-prints-34673857/",
+      "credit": "Photo: betül nur akyürek / Pexels"
+    },
+    {
+      "id": 247650,
+      "photographer": "Pixabay",
+      "url": "https://www.pexels.com/photo/close-up-of-tea-cup-247650/",
+      "credit": "Photo: Pixabay / Pexels"
+    }
+  ],
+  "romance:ideas": [
+    {
+      "id": 17899185,
+      "photographer": "Efrem  Efre",
+      "url": "https://www.pexels.com/photo/pink-sofa-and-velvet-chairs-around-a-wooden-table-in-the-living-room-17899185/",
+      "credit": "Photo: Efrem  Efre / Pexels"
+    },
+    {
+      "id": 14840274,
+      "photographer": "Criativa Pix Fotografia",
+      "url": "https://www.pexels.com/photo/a-woman-sitting-in-an-egg-hammock-14840274/",
+      "credit": "Photo: Criativa Pix Fotografia / Pexels"
+    },
+    {
+      "id": 2284168,
+      "photographer": "Maarten van den Heuvel",
+      "url": "https://www.pexels.com/photo/assorted-books-on-bookcase-2284168/",
+      "credit": "Photo: Maarten van den Heuvel / Pexels"
+    },
+    {
+      "id": 31259040,
+      "photographer": "🇻🇳🇻🇳Nguyễn Tiến Thịnh 🇻🇳🇻🇳",
+      "url": "https://www.pexels.com/photo/colorful-children-s-book-display-on-wooden-stand-31259040/",
+      "credit": "Photo: 🇻🇳🇻🇳Nguyễn Tiến Thịnh 🇻🇳🇻🇳 / Pexels"
+    },
+    {
+      "id": 37901026,
+      "photographer": "Jonathan Borba",
+      "url": "https://www.pexels.com/photo/elegant-outdoor-wedding-ceremony-setup-with-cozy-decor-37901026/",
+      "credit": "Photo: Jonathan Borba / Pexels"
+    },
+    {
+      "id": 32259042,
+      "photographer": "Ionela Mat",
+      "url": "https://www.pexels.com/photo/cozy-candle-setting-with-pink-floral-accents-32259042/",
+      "credit": "Photo: Ionela Mat / Pexels"
+    },
+    {
+      "id": 6045195,
+      "photographer": "Skylar Kang",
+      "url": "https://www.pexels.com/photo/bouquet-of-flowers-in-vase-6045195/",
+      "credit": "Photo: Skylar Kang / Pexels"
+    },
+    {
+      "id": 4353686,
+      "photographer": "ArtHouse Studio",
+      "url": "https://www.pexels.com/photo/thoughtful-woman-reading-book-using-e-reader-on-bed-4353686/",
+      "credit": "Photo: ArtHouse Studio / Pexels"
+    },
+    {
+      "id": 2740852,
+      "photographer": "Prateek Katyal",
+      "url": "https://www.pexels.com/photo/pink-neon-signage-2740852/",
+      "credit": "Photo: Prateek Katyal / Pexels"
+    },
+    {
+      "id": 3832033,
+      "photographer": "cottonbro studio",
+      "url": "https://www.pexels.com/photo/book-with-sticky-notes-3832033/",
+      "credit": "Photo: cottonbro studio / Pexels"
+    }
+  ],
+  "window-seat:ideas": [
+    {
+      "id": 23202031,
+      "photographer": "Daniel Liu",
+      "url": "https://www.pexels.com/photo/benches-in-a-hallway-23202031/",
+      "credit": "Photo: Daniel Liu / Pexels"
+    },
+    {
+      "id": 11565174,
+      "photographer": "Carly Dernetz",
+      "url": "https://www.pexels.com/photo/pillows-beside-glass-window-11565174/",
+      "credit": "Photo: Carly Dernetz / Pexels"
+    },
+    {
+      "id": 18559634,
+      "photographer": "Stephen Leonardi",
+      "url": "https://www.pexels.com/photo/a-living-room-with-white-furniture-and-blue-pillows-18559634/",
+      "credit": "Photo: Stephen Leonardi / Pexels"
+    },
+    {
+      "id": 33624548,
+      "photographer": "Gene Samit",
+      "url": "https://www.pexels.com/photo/colorful-baskets-on-blue-benches-in-frenchtown-33624548/",
+      "credit": "Photo: Gene Samit / Pexels"
+    },
+    {
+      "id": 3968058,
+      "photographer": "Haley Black",
+      "url": "https://www.pexels.com/photo/brown-wooden-table-and-chairs-near-window-3968058/",
+      "credit": "Photo: Haley Black / Pexels"
+    },
+    {
+      "id": 4299402,
+      "photographer": "photoGraph",
+      "url": "https://www.pexels.com/photo/opened-book-placed-on-wooden-table-near-modern-lamp-4299402/",
+      "credit": "Photo: photoGraph / Pexels"
+    },
+    {
+      "id": 12870136,
+      "photographer": "Douglas Rafael Fonseca",
+      "url": "https://www.pexels.com/photo/minimal-interior-design-of-bedroom-12870136/",
+      "credit": "Photo: Douglas Rafael Fonseca / Pexels"
+    },
+    {
+      "id": 8146216,
+      "photographer": "Max Vakhtbovych",
+      "url": "https://www.pexels.com/photo/brown-wooden-shelf-in-a-white-room-8146216/",
+      "credit": "Photo: Max Vakhtbovych / Pexels"
+    },
+    {
+      "id": 10608904,
+      "photographer": "Grafik Bock",
+      "url": "https://www.pexels.com/photo/a-woman-holding-a-cup-of-coffee-while-sitting-on-the-sofa-10608904/",
+      "credit": "Photo: Grafik Bock / Pexels"
+    },
+    {
+      "id": 39784765,
+      "photographer": "🇻🇳🇻🇳 Việt Anh Nguyễn 🇻🇳🇻🇳",
+      "url": "https://www.pexels.com/photo/cozy-cafe-window-with-coffee-and-water-39784765/",
+      "credit": "Photo: 🇻🇳🇻🇳 Việt Anh Nguyễn 🇻🇳🇻🇳 / Pexels"
+    }
+  ],
+  "snow-day:ideas": [
+    {
+      "id": 3757697,
+      "photographer": "Alexy Almond",
+      "url": "https://www.pexels.com/photo/man-holding-woman-s-scarf-3757697/",
+      "credit": "Photo: Alexy Almond / Pexels"
+    },
+    {
+      "id": 6660713,
+      "photographer": "kaboompics",
+      "url": "https://www.pexels.com/photo/person-in-beige-socks-on-a-colorful-blanket-6660713/",
+      "credit": "Photo: kaboompics / Pexels"
+    },
+    {
+      "id": 6633377,
+      "photographer": "kaboompics",
+      "url": "https://www.pexels.com/photo/a-person-in-purple-sleepers-6633377/",
+      "credit": "Photo: kaboompics / Pexels"
+    },
+    {
+      "id": 1839882,
+      "photographer": "Isaiah Quindo",
+      "url": "https://www.pexels.com/photo/hot-choco-in-black-mug-beside-white-bowl-1839882/",
+      "credit": "Photo: Isaiah Quindo / Pexels"
+    },
+    {
+      "id": 6120337,
+      "photographer": "Suzy Hazelwood",
+      "url": "https://www.pexels.com/photo/christmas-light-on-a-christams-tree-6120337/",
+      "credit": "Photo: Suzy Hazelwood / Pexels"
+    },
+    {
+      "id": 6933080,
+      "photographer": "Mikhail Nilov",
+      "url": "https://www.pexels.com/photo/nature-s-view-from-the-window-6933080/",
+      "credit": "Photo: Mikhail Nilov / Pexels"
+    },
+    {
+      "id": 8257933,
+      "photographer": "Julia Filirovska",
+      "url": "https://www.pexels.com/photo/hands-in-wool-gloves-8257933/",
+      "credit": "Photo: Julia Filirovska / Pexels"
+    },
+    {
+      "id": 1561321,
+      "photographer": "Leah Newhouse",
+      "url": "https://www.pexels.com/photo/woman-reading-book-on-bed-1561321/",
+      "credit": "Photo: Leah Newhouse / Pexels"
+    },
+    {
+      "id": 19578029,
+      "photographer": "Dagmara Dombrovska",
+      "url": "https://www.pexels.com/photo/christmas-decoration-with-candles-19578029/",
+      "credit": "Photo: Dagmara Dombrovska / Pexels"
+    },
+    {
+      "id": 6831063,
+      "photographer": "Tima Miroshnichenko",
+      "url": "https://www.pexels.com/photo/a-person-holding-a-silver-thermos-6831063/",
+      "credit": "Photo: Tima Miroshnichenko / Pexels"
+    }
+  ],
+  "teen:ideas": [
+    {
+      "id": 6444247,
+      "photographer": "Max Vakhtbovych",
+      "url": "https://www.pexels.com/photo/stylish-interior-of-modern-room-6444247/",
+      "credit": "Photo: Max Vakhtbovych / Pexels"
+    },
+    {
+      "id": 6903214,
+      "photographer": "Max Vakhtbovych",
+      "url": "https://www.pexels.com/photo/bed-at-wall-in-bedroom-6903214/",
+      "credit": "Photo: Max Vakhtbovych / Pexels"
+    },
+    {
+      "id": 18848524,
+      "photographer": "AXP Photography",
+      "url": "https://www.pexels.com/photo/bookshelves-with-japanese-books-18848524/",
+      "credit": "Photo: AXP Photography / Pexels"
+    },
+    {
+      "id": 6863363,
+      "photographer": "cottonbro studio",
+      "url": "https://www.pexels.com/photo/a-woman-reading-on-a-bed-6863363/",
+      "credit": "Photo: cottonbro studio / Pexels"
+    },
+    {
+      "id": 11930596,
+      "photographer": "Ренат Гагарин",
+      "url": "https://www.pexels.com/photo/woman-sitting-at-a-desk-11930596/",
+      "credit": "Photo: Ренат Гагарин / Pexels"
+    },
+    {
+      "id": 10599449,
+      "photographer": "cottonbro studio",
+      "url": "https://www.pexels.com/photo/back-view-of-woman-with-posters-on-wall-10599449/",
+      "credit": "Photo: cottonbro studio / Pexels"
+    },
+    {
+      "id": 7382426,
+      "photographer": "Polina Tankilevitch",
+      "url": "https://www.pexels.com/photo/woman-sitting-on-floor-while-playing-nintendo-switch-7382426/",
+      "credit": "Photo: Polina Tankilevitch / Pexels"
+    },
+    {
+      "id": 1420709,
+      "photographer": "Lukas Blazek",
+      "url": "https://www.pexels.com/photo/top-view-photo-of-keyboard-near-earphone-1420709/",
+      "credit": "Photo: Lukas Blazek / Pexels"
+    },
+    {
+      "id": 545048,
+      "photographer": "Burst",
+      "url": "https://www.pexels.com/photo/bedroom-bulb-interior-decoration-lamp-545048/",
+      "credit": "Photo: Burst / Pexels"
+    },
+    {
+      "id": 12913379,
+      "photographer": "Pușcaș Adryan",
+      "url": "https://www.pexels.com/photo/bunk-bed-over-desk-with-computer-12913379/",
+      "credit": "Photo: Pușcaș Adryan / Pexels"
+    }
+  ],
+  "boho:ideas": [
+    {
+      "id": 4030074,
+      "photographer": "Curtis Adams",
+      "url": "https://www.pexels.com/photo/egg-chairs-and-ceiling-fan-in-a-room-4030074/",
+      "credit": "Photo: Curtis Adams / Pexels"
+    },
+    {
+      "id": 13211211,
+      "photographer": "Maria Tyutina",
+      "url": "https://www.pexels.com/photo/handmade-macrame-13211211/",
+      "credit": "Photo: Maria Tyutina / Pexels"
+    },
+    {
+      "id": 36714299,
+      "photographer": "Vitaly Gariev",
+      "url": "https://www.pexels.com/photo/woman-relaxing-on-sofa-with-smartphone-at-home-36714299/",
+      "credit": "Photo: Vitaly Gariev / Pexels"
+    },
+    {
+      "id": 15124841,
+      "photographer": "Tuğba Kobal Yılmaz",
+      "url": "https://www.pexels.com/photo/photo-of-living-room-furniture-15124841/",
+      "credit": "Photo: Tuğba Kobal Yılmaz / Pexels"
+    },
+    {
+      "id": 235187,
+      "photographer": "Pew Nguyen",
+      "url": "https://www.pexels.com/photo/beige-pendant-lamp-switch-on-outside-house-235187/",
+      "credit": "Photo: Pew Nguyen / Pexels"
+    },
+    {
+      "id": 36914537,
+      "photographer": "구르미 🪴다현",
+      "url": "https://www.pexels.com/photo/cozy-cushions-on-stylish-rustic-bench-36914537/",
+      "credit": "Photo: 구르미 🪴다현 / Pexels"
+    },
+    {
+      "id": 7141032,
+      "photographer": "Julia Filirovska",
+      "url": "https://www.pexels.com/photo/close-up-of-a-swing-chair-7141032/",
+      "credit": "Photo: Julia Filirovska / Pexels"
+    },
+    {
+      "id": 9641788,
+      "photographer": "Ron Lach",
+      "url": "https://www.pexels.com/photo/various-things-on-a-windowsill-9641788/",
+      "credit": "Photo: Ron Lach / Pexels"
+    },
+    {
+      "id": 6910805,
+      "photographer": "Mizzu  Cho",
+      "url": "https://www.pexels.com/photo/green-plants-near-the-door-6910805/",
+      "credit": "Photo: Mizzu  Cho / Pexels"
+    },
+    {
+      "id": 17754244,
+      "photographer": "Agung Pandit Wiguna",
+      "url": "https://www.pexels.com/photo/a-luxury-picnic-on-the-beach-17754244/",
+      "credit": "Photo: Agung Pandit Wiguna / Pexels"
+    }
+  ],
+  "mystery:ideas": [
+    {
+      "id": 8135280,
+      "photographer": "Max Vakhtbovych",
+      "url": "https://www.pexels.com/photo/classic-vintage-wingback-armchairs-8135280/",
+      "credit": "Photo: Max Vakhtbovych / Pexels"
+    },
+    {
+      "id": 7063745,
+      "photographer": "Dziana Hasanbekava",
+      "url": "https://www.pexels.com/photo/thoughtful-man-writing-on-paper-at-table-7063745/",
+      "credit": "Photo: Dziana Hasanbekava / Pexels"
+    },
+    {
+      "id": 6899765,
+      "photographer": "cottonbro studio",
+      "url": "https://www.pexels.com/photo/a-red-pleated-curtain-on-a-theater-stage-6899765/",
+      "credit": "Photo: cottonbro studio / Pexels"
+    },
+    {
+      "id": 1804179,
+      "photographer": "Athena Sandrini",
+      "url": "https://www.pexels.com/photo/black-and-brown-wooden-bed-frame-1804179/",
+      "credit": "Photo: Athena Sandrini / Pexels"
+    },
+    {
+      "id": 2082090,
+      "photographer": "Dmitry Zvolskiy",
+      "url": "https://www.pexels.com/photo/modern-armchair-and-footstool-in-sunlit-interior-2082090/",
+      "credit": "Photo: Dmitry Zvolskiy / Pexels"
+    },
+    {
+      "id": 16806670,
+      "photographer": "Airam Dato-on",
+      "url": "https://www.pexels.com/photo/glasses-in-a-bar-16806670/",
+      "credit": "Photo: Airam Dato-on / Pexels"
+    },
+    {
+      "id": 5400775,
+      "photographer": "Jacoby Clarke",
+      "url": "https://www.pexels.com/photo/various-lamps-placed-on-desk-in-dark-room-5400775/",
+      "credit": "Photo: Jacoby Clarke / Pexels"
+    },
+    {
+      "id": 6827282,
+      "photographer": "Tima Miroshnichenko",
+      "url": "https://www.pexels.com/photo/typewriter-with-cyrillic-keyboard-6827282/",
+      "credit": "Photo: Tima Miroshnichenko / Pexels"
+    },
+    {
+      "id": 29304261,
+      "photographer": "Hoang Editor",
+      "url": "https://www.pexels.com/photo/stylish-modern-dining-room-with-natural-light-29304261/",
+      "credit": "Photo: Hoang Editor / Pexels"
+    },
+    {
+      "id": 31937555,
+      "photographer": "Birgit Böllinger",
+      "url": "https://www.pexels.com/photo/stack-of-books-with-bookmarks-on-a-table-31937555/",
+      "credit": "Photo: Birgit Böllinger / Pexels"
+    }
+  ],
+  "under-stairs:ideas": [
+    {
+      "id": 6045221,
+      "photographer": "Skylar Kang",
+      "url": "https://www.pexels.com/photo/mattress-in-bedroom-at-home-6045221/",
+      "credit": "Photo: Skylar Kang / Pexels"
+    },
+    {
+      "id": 13603107,
+      "photographer": "Dastan Khdir",
+      "url": "https://www.pexels.com/photo/cosy-interior-with-bookshelf-and-fairy-lights-13603107/",
+      "credit": "Photo: Dastan Khdir / Pexels"
+    },
+    {
+      "id": 36881833,
+      "photographer": "Yelena  HeyTam",
+      "url": "https://www.pexels.com/photo/elegant-interior-with-pink-curtains-and-desk-36881833/",
+      "credit": "Photo: Yelena  HeyTam / Pexels"
+    },
+    {
+      "id": 19109111,
+      "photographer": "Avery Arwood",
+      "url": "https://www.pexels.com/photo/shelves-on-green-wall-in-room-19109111/",
+      "credit": "Photo: Avery Arwood / Pexels"
+    },
+    {
+      "id": 41340993,
+      "photographer": "Dương Nhân",
+      "url": "https://www.pexels.com/photo/cozy-armchair-by-a-large-sunlit-window-41340993/",
+      "credit": "Photo: Dương Nhân / Pexels"
+    },
+    {
+      "id": 4469139,
+      "photographer": "Curtis Adams",
+      "url": "https://www.pexels.com/photo/brown-wooden-table-and-chairs-4469139/",
+      "credit": "Photo: Curtis Adams / Pexels"
+    },
+    {
+      "id": 30120703,
+      "photographer": "Александр",
+      "url": "https://www.pexels.com/photo/elegant-wall-sconce-with-warm-light-atmosphere-30120703/",
+      "credit": "Photo: Александр / Pexels"
+    },
+    {
+      "id": 40440114,
+      "photographer": "Josh (PleaseLinkToOurWebsite)",
+      "url": "https://www.pexels.com/photo/spacious-unfinished-basement-in-ohio-home-40440114/",
+      "credit": "Photo: Josh (PleaseLinkToOurWebsite) / Pexels"
+    },
+    {
+      "id": 2821821,
+      "photographer": "Madison Inouye",
+      "url": "https://www.pexels.com/photo/door-mat-2821821/",
+      "credit": "Photo: Madison Inouye / Pexels"
+    },
+    {
+      "id": 8384356,
+      "photographer": "RDNE Stock project",
+      "url": "https://www.pexels.com/photo/close-up-shot-of-a-boy-sitting-inside-the-tent-8384356/",
+      "credit": "Photo: RDNE Stock project / Pexels"
+    }
+  ],
+  "sunroom:ideas": [
+    {
+      "id": 4030070,
+      "photographer": "Curtis Adams",
+      "url": "https://www.pexels.com/photo/ceiling-fan-and-egg-chairs-inside-a-room-4030070/",
+      "credit": "Photo: Curtis Adams / Pexels"
+    },
+    {
+      "id": 39351136,
+      "photographer": "Ayşegül  Aytören",
+      "url": "https://www.pexels.com/photo/cozy-outdoor-patio-with-rustic-stone-walls-39351136/",
+      "credit": "Photo: Ayşegül  Aytören / Pexels"
+    },
+    {
+      "id": 462197,
+      "photographer": "Pixabay",
+      "url": "https://www.pexels.com/photo/beige-curtain-462197/",
+      "credit": "Photo: Pixabay / Pexels"
+    },
+    {
+      "id": 1925526,
+      "photographer": "Febe Theodora",
+      "url": "https://www.pexels.com/photo/yellow-petaled-flower-placed-on-pot-1925526/",
+      "credit": "Photo: Febe Theodora / Pexels"
+    },
+    {
+      "id": 1444424,
+      "photographer": "Lisa Fotios",
+      "url": "https://www.pexels.com/photo/round-brown-wooden-end-table-1444424/",
+      "credit": "Photo: Lisa Fotios / Pexels"
+    },
+    {
+      "id": 989088,
+      "photographer": "Andrea Piacquadio",
+      "url": "https://www.pexels.com/photo/woman-sleeping-on-sofa-with-throw-pillows-989088/",
+      "credit": "Photo: Andrea Piacquadio / Pexels"
+    },
+    {
+      "id": 8583601,
+      "photographer": "Curtis Adams",
+      "url": "https://www.pexels.com/photo/wooden-rocking-chairs-in-the-room-8583601/",
+      "credit": "Photo: Curtis Adams / Pexels"
+    },
+    {
+      "id": 4964342,
+      "photographer": "kaboompics",
+      "url": "https://www.pexels.com/photo/fluffy-accessories-for-baby-bedtime-4964342/",
+      "credit": "Photo: kaboompics / Pexels"
+    },
+    {
+      "id": 7141100,
+      "photographer": "Julia Filirovska",
+      "url": "https://www.pexels.com/photo/many-potted-plants-hanging-under-ceiling-in-orangery-7141100/",
+      "credit": "Photo: Julia Filirovska / Pexels"
+    },
+    {
+      "id": 33075263,
+      "photographer": "Wolrider YURTSEVEN",
+      "url": "https://www.pexels.com/photo/man-relaxing-with-fans-in-vintage-interior-33075263/",
+      "credit": "Photo: Wolrider YURTSEVEN / Pexels"
+    }
+  ],
+  "kids:ideas": [
+    {
+      "id": 8385012,
+      "photographer": "RDNE Stock project",
+      "url": "https://www.pexels.com/photo/close-up-shot-of-a-girl-smiling-8385012/",
+      "credit": "Photo: RDNE Stock project / Pexels"
+    },
+    {
+      "id": 6255799,
+      "photographer": "kaboompics",
+      "url": "https://www.pexels.com/photo/a-girl-lying-down-on-a-pillow-6255799/",
+      "credit": "Photo: kaboompics / Pexels"
+    },
+    {
+      "id": 7055873,
+      "photographer": "Pavel Danilyuk",
+      "url": "https://www.pexels.com/photo/photo-of-a-nursery-with-decorations-7055873/",
+      "credit": "Photo: Pavel Danilyuk / Pexels"
+    },
+    {
+      "id": 8654072,
+      "photographer": "Mikhail Nilov",
+      "url": "https://www.pexels.com/photo/girl-standing-beside-bookshelves-8654072/",
+      "credit": "Photo: Mikhail Nilov / Pexels"
+    },
+    {
+      "id": 7925216,
+      "photographer": "Kampus Production",
+      "url": "https://www.pexels.com/photo/sibling-playing-with-a-flashlight-7925216/",
+      "credit": "Photo: Kampus Production / Pexels"
+    },
+    {
+      "id": 41111115,
+      "photographer": "Seljan  Salimova",
+      "url": "https://www.pexels.com/photo/mother-reading-bedtime-story-to-children-41111115/",
+      "credit": "Photo: Seljan  Salimova / Pexels"
+    },
+    {
+      "id": 39828925,
+      "photographer": "shaza jocarlos",
+      "url": "https://www.pexels.com/photo/cozy-and-modern-nursery-room-interior-design-39828925/",
+      "credit": "Photo: shaza jocarlos / Pexels"
+    },
+    {
+      "id": 4715325,
+      "photographer": "cottonbro studio",
+      "url": "https://www.pexels.com/photo/girl-in-black-and-white-striped-long-sleeve-shirt-4715325/",
+      "credit": "Photo: cottonbro studio / Pexels"
+    },
+    {
+      "id": 8612865,
+      "photographer": "Yan Krukau",
+      "url": "https://www.pexels.com/photo/girl-in-white-long-sleeve-shirt-sitting-on-yellow-bean-bag-8612865/",
+      "credit": "Photo: Yan Krukau / Pexels"
+    },
+    {
+      "id": 8441838,
+      "photographer": "Pavel Danilyuk",
+      "url": "https://www.pexels.com/photo/a-girl-in-floral-dress-standing-in-front-of-a-wooden-doll-house-8441838/",
+      "credit": "Photo: Pavel Danilyuk / Pexels"
+    }
+  ],
+  "japandi:ideas": [
+    {
+      "id": 29917912,
+      "photographer": "Davide Armanti",
+      "url": "https://www.pexels.com/photo/minimalist-wooden-chair-design-in-modern-setting-29917912/",
+      "credit": "Photo: Davide Armanti / Pexels"
+    },
+    {
+      "id": 10059347,
+      "photographer": "Vladimír  Sládek",
+      "url": "https://www.pexels.com/photo/lighted-paper-lanterns-in-various-colors-hanging-in-the-dark-10059347/",
+      "credit": "Photo: Vladimír  Sládek / Pexels"
+    },
+    {
+      "id": 6312044,
+      "photographer": "KATRIN  BOLOVTSOVA",
+      "url": "https://www.pexels.com/photo/white-throw-pillow-on-the-ground-6312044/",
+      "credit": "Photo: KATRIN  BOLOVTSOVA / Pexels"
+    },
+    {
+      "id": 12277221,
+      "photographer": "dada _design",
+      "url": "https://www.pexels.com/photo/minimal-interior-design-of-a-room-12277221/",
+      "credit": "Photo: dada _design / Pexels"
+    },
+    {
+      "id": 8400597,
+      "photographer": "Ron Lach",
+      "url": "https://www.pexels.com/photo/tree-branches-on-gray-ceramic-vase-8400597/",
+      "credit": "Photo: Ron Lach / Pexels"
+    },
+    {
+      "id": 14063721,
+      "photographer": "Natalia Walusiak",
+      "url": "https://www.pexels.com/photo/a-minimalist-bedroom-14063721/",
+      "credit": "Photo: Natalia Walusiak / Pexels"
+    },
+    {
+      "id": 12281853,
+      "photographer": "dada _design",
+      "url": "https://www.pexels.com/photo/minimal-interior-design-of-a-living-room-12281853/",
+      "credit": "Photo: dada _design / Pexels"
+    },
+    {
+      "id": 21622291,
+      "photographer": "Jacek Jan Skorupski",
+      "url": "https://www.pexels.com/photo/teapot-mug-and-bread-on-plate-21622291/",
+      "credit": "Photo: Jacek Jan Skorupski / Pexels"
+    },
+    {
+      "id": 41028251,
+      "photographer": "Valentin Ivantsov",
+      "url": "https://www.pexels.com/photo/stacked-wooden-crates-on-yellow-background-41028251/",
+      "credit": "Photo: Valentin Ivantsov / Pexels"
+    },
+    {
+      "id": 8135299,
+      "photographer": "Max Vakhtbovych",
+      "url": "https://www.pexels.com/photo/wardrobe-screen-in-room-8135299/",
+      "credit": "Photo: Max Vakhtbovych / Pexels"
+    }
+  ],
   "classics:ideas": [],
   "attic:ideas": [],
   "reading-shed:ideas": [],
