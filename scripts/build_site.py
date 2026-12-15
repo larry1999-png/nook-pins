@@ -268,10 +268,10 @@ def page(title, desc, body, data, path, image=None):
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/style.css"></head><body>
 <header><div class="wrap"><a class="brand" href="/">{esc(data['brand'])}</a>
-<nav><a href="/#guides">Nook ideas</a><a href="/disclosure/">Disclosure</a></nav></div></header>
+<nav><a href="/#guides">Nook ideas</a><a href="/about/">About</a></nav></div></header>
 <main class="wrap">{body}</main>
 <footer><div class="wrap">{esc(data['brand'])} shares cozy reading nook ideas. {esc(DISCLOSURE)}
-Photos from <a href="https://www.pexels.com">Pexels</a>. <a href="/disclosure/">Disclosure</a> · <a href="/privacy/">Privacy</a></div></footer>
+Photos from <a href="https://www.pexels.com">Pexels</a>. <a href="/about/">About</a> · <a href="/disclosure/">Disclosure</a> · <a href="/privacy/">Privacy</a></div></footer>
 <script async defer src="https://assets.pinterest.com/js/pinit.js" data-pin-hover="true" data-pin-tall="true"></script>
 </body></html>
 """
@@ -458,6 +458,11 @@ def main():
             old.mkdir(parents=True, exist_ok=True)
             (old / "index.html").write_text(redirect_page(page_path(g)))
     for path, title, text in [
+        ("about", "About The Reading Nook Edit", "<p>The Reading Nook Edit is a small, independent site about one thing: making a corner of your home somewhere you actually want to sit and read.</p>"
+         "<p>Every guide takes one kind of nook, whether that's a closet, a bay window, a toddler's corner or a moody dark academia library, and breaks it into practical ideas you can copy, from the seat and the lighting to the small details that make it feel finished. We focus on ideas that work in real homes, including rented flats and tight budgets.</p>"
+         "<h2>How the guides are put together</h2><p>Photos come from photographers on <a href=\"https://www.pexels.com\">Pexels</a> and are credited on each guide. Product suggestions are the kinds of things we'd put in our own reading nooks. Nobody pays to be included, and we link to searches rather than single listings so you can compare options and prices yourself.</p>"
+         "<h2>How the site is funded</h2><p>Some links are affiliate links, so if you buy through them we may earn a small commission at no extra cost to you. You can read more on our <a href=\"/disclosure/\">disclosure page</a>.</p>"
+         "<p>Find new ideas every day on <a href=\"https://www.pinterest.com/thereadingnookedit/\">Pinterest</a>.</p>"),
         ("disclosure", "Affiliate disclosure", f"<p>{esc(data['brand'])} is a participant in the Amazon Services LLC Associates Program, an affiliate advertising program designed to provide a means for sites to earn advertising fees by advertising and linking to Amazon.com. {esc(DISCLOSURE)}</p><p>Some links on this site are affiliate links. If you buy through them we may earn a small commission at no extra cost to you. We only suggest the kinds of products we'd put in our own reading nooks.</p>"),
         ("privacy", "Privacy", "<p>This site doesn't use accounts, forms or its own tracking cookies. Shops we link to, such as Amazon, use their own cookies to record affiliate referrals; their privacy policies apply once you leave this site. Fonts are loaded from Google Fonts.</p>"),
     ]:
@@ -466,7 +471,7 @@ def main():
 
     sched = schedule(data)
     feeds(data, sched, today, photos)
-    urls = ["/"] + [page_path(g) for g in data["guides"]]
+    urls = ["/", "/about/"] + [page_path(g) for g in data["guides"]]
     (DOCS / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
                                       + "".join(f"<url><loc>https://{data['domain']}{u}</loc></url>" for u in urls) + "</urlset>\n")
     (DOCS / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: https://{data['domain']}/sitemap.xml\n")
