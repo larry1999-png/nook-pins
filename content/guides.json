@@ -25,29 +25,81 @@
       "keywords": "dark academia reading nook, moody library, brass lamp",
       "picks": [
         {
-          "name": "Brass swing-arm wall lamp",
-          "why": "Puts warm light right over the page without a side table.",
+          "tier": "Budget",
+          "name": "Tartan throw blanket",
+          "why": "Instant texture and colour over the chair arm.",
+          "amazon_query": "tartan plaid throw blanket green"
+        },
+        {
+          "tier": "Budget",
+          "name": "Vintage-look wooden bookends",
+          "why": "Keeps the classics standing and looks like an old library shelf.",
+          "amazon_query": "vintage wooden bookends"
+        },
+        {
+          "tier": "Budget",
+          "name": "Flameless LED taper candles",
+          "why": "Candlelight flicker with none of the risk next to old paper.",
+          "amazon_query": "flameless led taper candles remote"
+        },
+        {
+          "tier": "Mid-range",
+          "name": "Brass swing-arm wall lamp (plug-in)",
+          "why": "Puts warm light right over the page without a side table, and no electrician needed.",
           "amazon_query": "brass swing arm wall lamp plug in"
         },
         {
+          "tier": "Mid-range",
+          "name": "Antique-style desk globe",
+          "why": "The classic study prop for the shelf or side table.",
+          "amazon_query": "antique style desk globe"
+        },
+        {
+          "tier": "Mid-range",
+          "name": "Dark green peel-and-stick wallpaper",
+          "why": "The moody wall, renter-friendly.",
+          "amazon_query": "dark green peel and stick wallpaper"
+        },
+        {
+          "tier": "Splurge",
           "name": "Faux leather club chair",
-          "why": "The worn-leather look that defines the style.",
+          "why": "The piece the whole nook is built around. Look for a deep seat and rolled arms.",
           "amazon_query": "faux leather club chair brown"
+        }
+      ],
+      "version": 2,
+      "intro": "Dark academia is the look of an old university library: deep colours, worn leather, warm brass light and more books than shelf space. It suits a corner, a box room or a whole den, and it works best in winter, when the lamps go on at four.",
+      "steps": [
+        {
+          "title": "Go dark behind the chair",
+          "text": "Paint one wall (or just the corner) in a deep green, oxblood or navy. Renting? A dark peel-and-stick wallpaper gives the same effect and comes off cleanly."
         },
         {
-          "name": "Tartan wool throw",
-          "why": "Adds pattern and warmth over the chair arm.",
-          "amazon_query": "tartan wool throw blanket"
+          "title": "Anchor it with a leather chair and a low, warm light",
+          "text": "A brown leather or faux-leather club chair is the centrepiece. Light it with a brass wall or floor lamp and a warm 2700K bulb, never the ceiling light."
         },
         {
-          "name": "Vintage-style globe",
-          "why": "A classic library prop for the shelf.",
-          "amazon_query": "vintage decorative globe"
+          "title": "Layer the library details",
+          "text": "Stack books horizontally as well as upright, add a globe, brass bookends, a plaid throw over the arm and a few candles. Slightly cluttered is the point."
+        }
+      ],
+      "sizing": "Allow about 5 x 5 feet for a club chair, a small side table and a lamp. Most club chairs are 30 to 34 inches wide. Mount a wall lamp so the shade sits just above your shoulder when you're sitting down.",
+      "faq": [
+        {
+          "q": "What colours suit a dark academia reading nook?",
+          "a": "Deep greens, browns, burgundy and navy, with cream for the pages and brass or gold for the metal. Keep whites to a minimum."
         },
         {
-          "name": "Wooden bookends",
-          "why": "Keeps the classics standing tall.",
-          "amazon_query": "vintage wooden bookends"
+          "q": "Can I create a dark academia nook in a rental?",
+          "a": "Yes. Use peel-and-stick wallpaper for the dark wall, a plug-in wall lamp, a rug and textiles. All of it leaves with you."
+        },
+        {
+          "q": "What lighting works best?",
+          "a": "Two or three low, warm lights (2700K bulbs) instead of one bright ceiling light. A reading lamp over the chair and a candle or lamp on the shelf is enough."
+        },
+        {
+          "q": "How small can a reading nook be?",
+          "a": "A corner about 5 feet square fits a chair, a lamp and a stack of books. That's all a nook needs."
         }
       ]
     },

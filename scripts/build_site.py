@@ -92,6 +92,8 @@ def ensure_media(guides, brand):
     (DOCS / "pins").mkdir(parents=True, exist_ok=True)
     for g in guides:
         slug = g["slug"]
+        if slug in photos and not local:
+            backfill_gallery(slug, photos[slug], api_key)
         done = all((DOCS / "pins" / f"{slug}-{i + 1}.jpg").exists() for i in range(DESIGNS)) and slug in photos
         if done:
             continue
@@ -106,10 +108,9 @@ def ensure_media(guides, brand):
             used.add(str(p["id"]))
             credit = f"Photo: {p['photographer']} / Pexels"
             meta.append({"id": p["id"], "photographer": p["photographer"], "url": p.get("url", ""), "credit": credit})
-            if i == 0:
-                hero = img.copy()
-                hero.thumbnail((1400, 1400))
-                hero.save(DOCS / "img" / f"{slug}.jpg", "JPEG", quality=84)
+            hero = img.copy()
+            hero.thumbnail((1400, 1400))
+            hero.save(DOCS / "img" / (f"{slug}.jpg" if i == 0 else f"{slug}-{i + 1}.jpg"), "JPEG", quality=84)
             layout = ["top", "bottom", "center"][i % 3]
             render(img, pin_titles(g)[i], g["kicker"], brand, credit, layout).save(
                 DOCS / "pins" / f"{slug}-{i + 1}.jpg", "JPEG", quality=86)
@@ -118,6 +119,21 @@ def ensure_media(guides, brand):
     if not local:
         photos_path.write_text(json.dumps(photos, indent=2, ensure_ascii=False) + "\n")
     return photos
+
+
+def backfill_gallery(slug, meta, api_key):
+    """Older guides only saved the hero photo; fetch photos 2 and 3 by their Pexels id."""
+    import requests
+    for i, p in enumerate(meta[1:], start=2):
+        out = DOCS / "img" / f"{slug}-{i}.jpg"
+        if out.exists() or not api_key:
+            continue
+        r = requests.get(f"https://api.pexels.com/v1/photos/{p['id']}", headers={"Authorization": api_key}, timeout=30)
+        r.raise_for_status()
+        img = Image.open(io.BytesIO(requests.get(r.json()["src"]["large2x"], timeout=60).content)).convert("RGB")
+        img.thumbnail((1400, 1400))
+        img.save(out, "JPEG", quality=84)
+        print(f"gallery photo {out.name}")
 
 
 # ---------- release schedule ----------
@@ -170,6 +186,14 @@ h2{font:700 28px/1.2 'Playfair Display',Georgia,serif;margin:40px 0 14px}
 .card small{color:var(--accent);text-transform:uppercase;letter-spacing:.1em;font-weight:600;font-size:11px}
 .card strong{display:block;font:600 18px/1.3 'Playfair Display',Georgia,serif;margin-top:4px}
 footer{border-top:1px solid var(--line);margin-top:50px;padding:24px 0;font-size:14px;color:var(--muted)}
+.step{display:flex;gap:16px;margin:14px 0}.step span{flex:none;width:34px;height:34px;border-radius:50%;background:var(--accent);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center}
+.step h3{margin:2px 0 4px;font-size:19px}.step p{margin:0}
+.tier{font:600 15px Inter,sans-serif;text-transform:uppercase;letter-spacing:.1em;color:var(--accent);margin:24px 0 4px}
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:14px}.gallery img{border-radius:12px;height:420px;width:100%;object-fit:cover}
+.gallery figcaption{font-size:12px;color:var(--muted);margin-top:4px}figure{margin:0}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 16px;margin:10px 0}
+.faq summary{font-weight:600;cursor:pointer}.faq p{margin:8px 0 0;color:var(--muted)}
+@media(max-width:600px){.gallery{grid-template-columns:1fr}}
 @media(max-width:600px){h1{font-size:31px}.hero img{height:380px}}
 """
 
@@ -195,6 +219,7 @@ def page(title, desc, body, data, path, image=None):
 <main class="wrap">{body}</main>
 <footer><div class="wrap">{esc(data['brand'])} shares cozy reading nook ideas. {esc(DISCLOSURE)}
 Photos from <a href="https://www.pexels.com">Pexels</a>. <a href="/disclosure/">Disclosure</a> · <a href="/privacy/">Privacy</a></div></footer>
+<script async defer src="https://assets.pinterest.com/js/pinit.js" data-pin-hover="true" data-pin-tall="true"></script>
 </body></html>
 """
 
@@ -203,7 +228,46 @@ def amazon(q, tag):
     return "https://www.amazon.com/s?" + urllib.parse.urlencode({"k": q, "tag": tag})
 
 
+def guide_page_v2(g, data, photos, tag):
+    meta = photos[g["slug"]]
+    steps = "".join(f'<div class="step"><span>{i + 1}</span><div><h3>{esc(st["title"])}</h3><p>{esc(st["text"])}</p></div></div>'
+                    for i, st in enumerate(g["steps"]))
+    tiers = []
+    n = 0
+    for tier in dict.fromkeys(p["tier"] for p in g["picks"]):
+        rows = ""
+        for p in [p for p in g["picks"] if p["tier"] == tier]:
+            n += 1
+            rows += (f'<div class="pick"><div class="num">{n}</div><div><h3>{esc(p["name"])}</h3><p>{esc(p["why"])}</p>'
+                     f'<a class="btn" href="{esc(amazon(p["amazon_query"], tag))}" target="_blank" rel="sponsored nofollow noopener">See options on Amazon</a></div></div>')
+        tiers.append(f'<h3 class="tier">{esc(tier)}</h3>{rows}')
+    gallery = "".join(f'<figure><img src="/img/{g["slug"]}-{i}.jpg" alt="{esc(g["short"])} idea" loading="lazy"><figcaption>{esc(meta[i - 1]["credit"])}</figcaption></figure>'
+                      for i in (2, 3) if (DOCS / "img" / f"{g['slug']}-{i}.jpg").exists())
+    faq = "".join(f'<details><summary>{esc(f["q"])}</summary><p>{esc(f["a"])}</p></details>' for f in g["faq"])
+    faq_ld = json.dumps({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+        {"@type": "Question", "name": f["q"], "acceptedAnswer": {"@type": "Answer", "text": f["a"]}} for f in g["faq"]]})
+    related = [x for x in data["guides"] if x["board"] == g["board"] and x["slug"] != g["slug"]][:3]
+    body = f"""
+<p class="note">This guide contains affiliate links. If you buy through them we may earn a small commission at no extra cost to you. {esc(DISCLOSURE)}</p>
+<p class="kicker">{esc(g['kicker'])}</p><h1>{esc(g['title'])}</h1>
+<div class="hero"><img src="/img/{g['slug']}.jpg" alt="{esc(g['short'])} inspiration" loading="eager"></div>
+<p class="credit">{esc(meta[0]['credit'])}</p>
+<p class="story">{esc(g['story'])}</p><p>{esc(g['intro'])}</p>
+<h2>The look in 3 steps</h2>{steps}
+<h2>{len(g['picks'])} picks to create it</h2><p>Start with the budget picks for the feel of the room, then add the bigger pieces as you go.</p>{''.join(tiers)}
+{f'<h2>More inspiration</h2><div class="gallery">{gallery}</div>' if gallery else ''}
+<h2>How much space you need</h2><p class="tip">{esc(g['sizing'])}</p>
+<h2>Styling tip</h2><p class="tip">{esc(g['tip'])}</p>
+<h2>Questions</h2><div class="faq">{faq}</div>
+<h2>More nook ideas</h2><div class="grid">{''.join(card(x) for x in related)}</div>
+<script type="application/ld+json">{faq_ld}</script>"""
+    desc = f"{g['short']} ideas: how to create the look in 3 steps, {len(g['picks'])} picks from budget to splurge, and how much space you need."
+    return page(f"{g['title']} | {data['brand']}", desc, body, data, f"/guides/{g['slug']}/", f"/img/{g['slug']}.jpg")
+
+
 def guide_page(g, data, photos, tag):
+    if g.get("version") == 2:
+        return guide_page_v2(g, data, photos, tag)
     credit = photos[g["slug"]][0]["credit"]
     picks = "".join(
         f'<div class="pick"><div class="num">{i + 1}</div><div><h3>{esc(p["name"])}</h3><p>{esc(p["why"])}</p>'
