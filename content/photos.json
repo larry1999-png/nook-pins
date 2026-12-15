@@ -558,5 +558,45 @@
       "url": "https://www.pexels.com/photo/focused-student-reading-textbook-while-studying-on-carpet-in-house-7034065/",
       "credit": "Photo: George Milton / Pexels"
     }
+  ],
+  "under-stairs": [
+    {
+      "id": 7804488,
+      "photographer": "Merve",
+      "url": "https://www.pexels.com/photo/lamp-next-to-the-shelf-7804488/",
+      "credit": "Photo: Merve / Pexels"
+    },
+    {
+      "id": 34662920,
+      "photographer": "Alina Zerkalii",
+      "url": "https://www.pexels.com/photo/cozy-armchair-and-lamp-in-warm-sunset-light-34662920/",
+      "credit": "Photo: Alina Zerkalii / Pexels"
+    },
+    {
+      "id": 3166839,
+      "photographer": "lil artsy",
+      "url": "https://www.pexels.com/photo/opened-white-book-3166839/",
+      "credit": "Photo: lil artsy / Pexels"
+    }
+  ],
+  "attic": [
+    {
+      "id": 38688419,
+      "photographer": "Alexander Mass",
+      "url": "https://www.pexels.com/photo/vintage-radio-in-a-rustic-attic-setting-38688419/",
+      "credit": "Photo: Alexander Mass / Pexels"
+    },
+    {
+      "id": 7746574,
+      "photographer": "Max Vakhtbovych",
+      "url": "https://www.pexels.com/photo/dressing-gowns-folded-on-a-bed-with-white-sheets-in-a-hotel-room-7746574/",
+      "credit": "Photo: Max Vakhtbovych / Pexels"
+    },
+    {
+      "id": 7745944,
+      "photographer": "Max Vakhtbovych",
+      "url": "https://www.pexels.com/photo/a-fixed-bed-7745944/",
+      "credit": "Photo: Max Vakhtbovych / Pexels"
+    }
   ]
 }
