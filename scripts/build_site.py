@@ -53,7 +53,8 @@ def slugify(s):
 def pin_titles(g):
     short = g["short"]
     second = f"5 Cozy Picks for Your {short}"
-    third = f"How to Create a {short}"
+    article = "an" if short[0].lower() in "aeiou" else "a"
+    third = f"How to Create {article} {short}"
     if g["slug"] == "spring-refresh":
         second, third = "5 Easy Spring Updates for Your Reading Nook", "How to Refresh Your Reading Nook for Spring"
     return [g["title"], second, third]
