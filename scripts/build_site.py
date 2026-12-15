@@ -1,0 +1,310 @@
+#!/usr/bin/env python3
+"""
+build_site.py - builds The Reading Nook Edit website and its Pinterest feeds.
+
+Reads content/guides.json and writes the site into docs/ (served by GitHub Pages):
+  docs/index.html                 home page with every guide
+  docs/guides/<slug>/index.html   one buying guide per sub-niche
+  docs/pins/<slug>-<n>.jpg        3 pin designs per guide
+  docs/feeds/<board>.xml          one RSS feed per Pinterest board (only pins released up to today)
+  docs/sitemap.xml, robots.txt, CNAME, disclosure and privacy pages
+
+Photos come from Pexels the first time a guide is built and are cached in docs/img/ and
+content/photos.json, so daily runs only update the feeds.
+
+Environment:
+  PEXELS_API_KEY  needed when a guide has no photos yet
+  AMAZON_TAG      Amazon Associates tracking ID (falls back to guides.json)
+  TODAY           optional YYYY-MM-DD override for testing the release schedule
+  LOCAL_PHOTO     optional photo to use instead of Pexels (previews only)
+"""
+import html
+import io
+import json
+import os
+import re
+import sys
+import urllib.parse
+from datetime import date, datetime, timedelta
+from email.utils import format_datetime
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
+from PIL import Image
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from pin_design import render  # noqa: E402
+
+ROOT = Path(__file__).resolve().parent.parent
+DOCS = ROOT / "docs"
+CONTENT = ROOT / "content"
+DESIGNS = 3
+DISCLOSURE = "As an Amazon Associate I earn from qualifying purchases."
+
+
+def esc(s):
+    return html.escape(s, quote=True)
+
+
+def slugify(s):
+    return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
+
+
+def pin_titles(g):
+    short = g["short"]
+    second = f"5 Cozy Picks for Your {short}"
+    third = f"How to Create a {short}"
+    if g["slug"] == "spring-refresh":
+        second, third = "5 Easy Spring Updates for Your Reading Nook", "How to Refresh Your Reading Nook for Spring"
+    return [g["title"], second, third]
+
+
+# ---------- photos ----------
+
+def fetch_photos(g, n, used, api_key):
+    import requests
+    found, page = [], 1
+    while len(found) < n and page <= 3:
+        r = requests.get("https://api.pexels.com/v1/search",
+                         params={"query": g["pexels_query"], "orientation": "portrait", "per_page": 40, "page": page},
+                         headers={"Authorization": api_key}, timeout=30)
+        r.raise_for_status()
+        for p in r.json().get("photos", []):
+            if str(p["id"]) in used or len(found) >= n:
+                continue
+            img = requests.get(p["src"]["large2x"], timeout=60)
+            img.raise_for_status()
+            found.append((Image.open(io.BytesIO(img.content)).convert("RGB"), p))
+        page += 1
+    if len(found) < n:
+        raise RuntimeError(f"Only {len(found)} unused Pexels photos for '{g['pexels_query']}'")
+    return found
+
+
+def ensure_media(guides, brand):
+    photos_path = CONTENT / "photos.json"
+    photos = json.loads(photos_path.read_text()) if photos_path.exists() else {}
+    used = {str(p["id"]) for v in photos.values() for p in v}
+    api_key = os.environ.get("PEXELS_API_KEY", "")
+    local = os.environ.get("LOCAL_PHOTO")
+    (DOCS / "img").mkdir(parents=True, exist_ok=True)
+    (DOCS / "pins").mkdir(parents=True, exist_ok=True)
+    for g in guides:
+        slug = g["slug"]
+        done = all((DOCS / "pins" / f"{slug}-{i + 1}.jpg").exists() for i in range(DESIGNS)) and slug in photos
+        if done:
+            continue
+        if local:
+            got = [(Image.open(local).convert("RGB"), {"id": f"local{i}", "photographer": "Pexels", "url": ""}) for i in range(DESIGNS)]
+        else:
+            if not api_key:
+                sys.exit("Set PEXELS_API_KEY to fetch photos for new guides.")
+            got = fetch_photos(g, DESIGNS, used, api_key)
+        meta = []
+        for i, (img, p) in enumerate(got):
+            used.add(str(p["id"]))
+            credit = f"Photo: {p['photographer']} / Pexels"
+            meta.append({"id": p["id"], "photographer": p["photographer"], "url": p.get("url", ""), "credit": credit})
+            if i == 0:
+                hero = img.copy()
+                hero.thumbnail((1400, 1400))
+                hero.save(DOCS / "img" / f"{slug}.jpg", "JPEG", quality=84)
+            layout = ["top", "bottom", "center"][i % 3]
+            render(img, pin_titles(g)[i], g["kicker"], brand, credit, layout).save(
+                DOCS / "pins" / f"{slug}-{i + 1}.jpg", "JPEG", quality=86)
+            print(f"made pin {slug}-{i + 1}")
+        photos[slug] = meta
+    if not local:
+        photos_path.write_text(json.dumps(photos, indent=2, ensure_ascii=False) + "\n")
+    return photos
+
+
+# ---------- release schedule ----------
+
+def schedule(data):
+    """Order every pin (design 1 of every guide, then design 2, then 3) and give each a date."""
+    order = [(g, d) for d in range(DESIGNS) for g in data["guides"]]
+    rules = sorted(data["schedule"], key=lambda r: r["from"])
+    day = date.fromisoformat(rules[0]["from"])
+    out, i = [], 0
+    while i < len(order):
+        per_day = [r for r in rules if date.fromisoformat(r["from"]) <= day][-1]["per_day"]
+        for _ in range(per_day):
+            if i < len(order):
+                g, d = order[i]
+                out.append({"guide": g, "design": d, "date": day})
+                i += 1
+        day += timedelta(days=1)
+    return out
+
+
+# ---------- HTML ----------
+
+CSS = """
+:root{--cream:#faf5ec;--ink:#2b241f;--accent:#965c3e;--muted:#6f645b;--line:#e7ddd0}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font:17px/1.65 Inter,system-ui,sans-serif}
+a{color:var(--accent)}img{max-width:100%;display:block}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+header{border-bottom:1px solid var(--line);background:#fff8}
+header .wrap{display:flex;justify-content:space-between;align-items:center;padding:14px 20px}
+.brand{font:600 24px 'Playfair Display',Georgia,serif;color:var(--ink);text-decoration:none}
+nav a{margin-left:18px;color:var(--muted);text-decoration:none;font-size:15px}
+.note{font-size:13px;color:var(--muted);background:#f2e9dc;padding:8px 12px;border-radius:8px;margin:18px 0}
+.kicker{text-transform:uppercase;letter-spacing:.12em;font-size:13px;font-weight:600;color:var(--accent);margin:26px 0 4px}
+h1{font:700 40px/1.15 'Playfair Display',Georgia,serif;margin:0 0 16px}
+h2{font:700 28px/1.2 'Playfair Display',Georgia,serif;margin:40px 0 14px}
+.hero{border-radius:14px;overflow:hidden;margin:8px 0 6px;max-height:560px}
+.hero img{width:100%;height:560px;object-fit:cover}
+.credit{font-size:12px;color:var(--muted);margin-bottom:18px}
+.story{font-size:19px}
+.pick{display:flex;gap:16px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px;margin:12px 0}
+.num{font:700 28px 'Playfair Display',Georgia,serif;color:var(--accent);min-width:32px}
+.pick h3{margin:0 0 4px;font-size:19px}.pick p{margin:0 0 10px;color:var(--muted)}
+.btn{display:inline-block;background:var(--ink);color:#fff;text-decoration:none;padding:9px 16px;border-radius:999px;font-size:14px;font-weight:600}
+.btn:hover{background:var(--accent)}
+.tip{background:#fff;border-left:4px solid var(--accent);padding:14px 18px;border-radius:6px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:18px;margin:20px 0 40px}
+.card{text-decoration:none;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.card img{height:240px;width:100%;object-fit:cover}.card div{padding:12px 14px}
+.card small{color:var(--accent);text-transform:uppercase;letter-spacing:.1em;font-weight:600;font-size:11px}
+.card strong{display:block;font:600 18px/1.3 'Playfair Display',Georgia,serif;margin-top:4px}
+footer{border-top:1px solid var(--line);margin-top:50px;padding:24px 0;font-size:14px;color:var(--muted)}
+@media(max-width:600px){h1{font-size:31px}.hero img{height:380px}}
+"""
+
+
+def page(title, desc, body, data, path, image=None):
+    domain = data["domain"]
+    url = f"https://{domain}{path}"
+    verify = data.get("pinterest_verify", "")
+    meta_verify = f'<meta name="p:domain_verify" content="{esc(verify)}">' if verify else ""
+    og_img = f'<meta property="og:image" content="https://{domain}{image}">' if image else ""
+    return f"""<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{esc(title)}</title><meta name="description" content="{esc(desc)}">
+<link rel="canonical" href="{url}">{meta_verify}
+<meta property="og:type" content="article"><meta property="og:title" content="{esc(title)}">
+<meta property="og:description" content="{esc(desc)}"><meta property="og:url" content="{url}">{og_img}
+<meta property="og:site_name" content="{esc(data['brand'])}">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css"></head><body>
+<header><div class="wrap"><a class="brand" href="/">{esc(data['brand'])}</a>
+<nav><a href="/#guides">Nook ideas</a><a href="/disclosure/">Disclosure</a></nav></div></header>
+<main class="wrap">{body}</main>
+<footer><div class="wrap">{esc(data['brand'])} shares cozy reading nook ideas. {esc(DISCLOSURE)}
+Photos from <a href="https://www.pexels.com">Pexels</a>. <a href="/disclosure/">Disclosure</a> · <a href="/privacy/">Privacy</a></div></footer>
+</body></html>
+"""
+
+
+def amazon(q, tag):
+    return "https://www.amazon.com/s?" + urllib.parse.urlencode({"k": q, "tag": tag})
+
+
+def guide_page(g, data, photos, tag):
+    credit = photos[g["slug"]][0]["credit"]
+    picks = "".join(
+        f'<div class="pick"><div class="num">{i + 1}</div><div><h3>{esc(p["name"])}</h3><p>{esc(p["why"])}</p>'
+        f'<a class="btn" href="{esc(amazon(p["amazon_query"], tag))}" target="_blank" rel="sponsored nofollow noopener">See options on Amazon</a></div></div>'
+        for i, p in enumerate(g["picks"]))
+    related = [x for x in data["guides"] if x["board"] == g["board"] and x["slug"] != g["slug"]][:3]
+    cards = "".join(card(x) for x in related)
+    body = f"""
+<p class="note">This guide contains affiliate links. If you buy through them we may earn a small commission at no extra cost to you. {esc(DISCLOSURE)}</p>
+<p class="kicker">{esc(g['kicker'])}</p><h1>{esc(g['title'])}</h1>
+<div class="hero"><img src="/img/{g['slug']}.jpg" alt="{esc(g['short'])} inspiration" loading="eager"></div>
+<p class="credit">{esc(credit)}</p>
+<p class="story">{esc(g['story'])}</p>
+<h2>5 picks to create it</h2>{picks}
+<h2>Styling tip</h2><p class="tip">{esc(g['tip'])}</p>
+<h2>More nook ideas</h2><div class="grid">{cards}</div>"""
+    desc = f"{g['short']} ideas: {g['story'][:120]}"
+    return page(f"{g['title']} | {data['brand']}", desc, body, data, f"/guides/{g['slug']}/", f"/img/{g['slug']}.jpg")
+
+
+def card(g):
+    return (f'<a class="card" href="/guides/{g["slug"]}/"><img src="/img/{g["slug"]}.jpg" alt="" loading="lazy">'
+            f'<div><small>{esc(g["kicker"])}</small><strong>{esc(g["title"])}</strong></div></a>')
+
+
+def home(data):
+    boards = []
+    for b in dict.fromkeys(g["board"] for g in data["guides"]):
+        items = "".join(card(g) for g in data["guides"] if g["board"] == b)
+        boards.append(f'<h2>{esc(b)}</h2><div class="grid">{items}</div>')
+    body = f"""<p class="kicker">Cozy reading nook ideas</p><h1>A new reading nook idea for every reader and every space</h1>
+<p class="story">Dark academia corners, closet hideaways, window seats, reading tents for the kids and sheds at the bottom of the garden. Each guide has the idea, five picks to create it, and one styling tip.</p>
+<div id="guides">{''.join(boards)}</div>"""
+    return page(f"{data['brand']} | Cozy Reading Nook Ideas", "Cozy reading nook ideas for every reader and every space, with five picks to create each one.", body, data, "/")
+
+
+def simple(title, text, data, path):
+    return page(f"{title} | {data['brand']}", title, f"<h1>{esc(title)}</h1>{text}", data, path)
+
+
+# ---------- RSS ----------
+
+def feeds(data, sched, today, photos):
+    domain, tz = data["domain"], ZoneInfo("America/New_York")
+    by_board = {}
+    for s in sched:
+        if s["date"] <= today:
+            by_board.setdefault(s["guide"]["board"], []).append(s)
+    for b in dict.fromkeys(g["board"] for g in data["guides"]):
+        items = []
+        for s in by_board.get(b, [])[-60:]:
+            g, d = s["guide"], s["design"]
+            title = pin_titles(g)[d]
+            img = f"https://{domain}/pins/{g['slug']}-{d + 1}.jpg"
+            pub = format_datetime(datetime.combine(s["date"], datetime.min.time(), tz).replace(hour=8 + 4 * d % 12))
+            desc = f"{g['story']} See the 5 picks to create it."
+            items.append(f"""<item><title>{esc(title)}</title><link>https://{domain}/guides/{g['slug']}/</link>
+<guid isPermaLink="false">{g['slug']}-{d + 1}</guid><pubDate>{pub}</pubDate>
+<description>{esc(desc)}</description><enclosure url="{img}" type="image/jpeg" length="0"/>
+<media:content url="{img}" medium="image" type="image/jpeg"/></item>""")
+        xml = f"""<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/"><channel>
+<title>{esc(data['brand'])}: {esc(b)}</title><link>https://{domain}/</link>
+<description>{esc(b)} from {esc(data['brand'])}</description><language>en-us</language>
+{''.join(items)}
+</channel></rss>
+"""
+        (DOCS / "feeds").mkdir(parents=True, exist_ok=True)
+        (DOCS / "feeds" / f"{slugify(b)}.xml").write_text(xml, encoding="utf-8")
+    released = sum(1 for s in sched if s["date"] <= today)
+    print(f"feeds: {released} of {len(sched)} pins released as of {today}")
+
+
+def main():
+    data = json.loads((CONTENT / "guides.json").read_text())
+    tag = os.environ.get("AMAZON_TAG") or data["amazon_tag"]
+    today = date.fromisoformat(os.environ["TODAY"]) if os.environ.get("TODAY") else datetime.now(ZoneInfo("Europe/London")).date()
+    photos = ensure_media(data["guides"], data["brand"])
+
+    (DOCS / "style.css").write_text(CSS.strip() + "\n")
+    (DOCS / "index.html").write_text(home(data))
+    for g in data["guides"]:
+        p = DOCS / "guides" / g["slug"]
+        p.mkdir(parents=True, exist_ok=True)
+        (p / "index.html").write_text(guide_page(g, data, photos, tag))
+    for path, title, text in [
+        ("disclosure", "Affiliate disclosure", f"<p>{esc(data['brand'])} is a participant in the Amazon Services LLC Associates Program, an affiliate advertising program designed to provide a means for sites to earn advertising fees by advertising and linking to Amazon.com. {esc(DISCLOSURE)}</p><p>Some links on this site are affiliate links. If you buy through them we may earn a small commission at no extra cost to you. We only suggest the kinds of products we'd put in our own reading nooks.</p>"),
+        ("privacy", "Privacy", "<p>This site doesn't use accounts, forms or its own tracking cookies. Shops we link to, such as Amazon, use their own cookies to record affiliate referrals; their privacy policies apply once you leave this site. Fonts are loaded from Google Fonts.</p>"),
+    ]:
+        (DOCS / path).mkdir(parents=True, exist_ok=True)
+        (DOCS / path / "index.html").write_text(simple(title, text, data, f"/{path}/"))
+
+    sched = schedule(data)
+    feeds(data, sched, today, photos)
+    urls = ["/"] + [f"/guides/{g['slug']}/" for g in data["guides"]]
+    (DOCS / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
+                                      + "".join(f"<url><loc>https://{data['domain']}{u}</loc></url>" for u in urls) + "</urlset>\n")
+    (DOCS / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: https://{data['domain']}/sitemap.xml\n")
+    (DOCS / "CNAME").write_text(data["domain"] + "\n")
+    (DOCS / ".nojekyll").write_text("")
+    print(f"built {len(data['guides'])} guides; last pin goes out on {sched[-1]['date']}")
+
+
+if __name__ == "__main__":
+    main()

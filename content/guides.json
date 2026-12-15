@@ -1,0 +1,1157 @@
+{
+  "brand": "The Reading Nook Edit",
+  "domain": "thereadingnookedit.com",
+  "amazon_tag": "readingnook0eb-20",
+  "schedule": [
+    {
+      "from": "2027-01-04",
+      "per_day": 3
+    },
+    {
+      "from": "2027-02-01",
+      "per_day": 5
+    }
+  ],
+  "guides": [
+    {
+      "slug": "dark-academia",
+      "board": "Reading Nooks by Aesthetic",
+      "kicker": "Dark academia",
+      "title": "A Dark Academia Reading Nook You Can Get Lost In",
+      "short": "Dark Academia Reading Nook",
+      "story": "Deep green walls, a worn leather chair and a brass lamp that's always on. She reads the same old classics every winter, but in here they feel brand new.",
+      "tip": "Layer deep colours and old brass, then keep the lighting low and warm so the room feels like a college library after hours.",
+      "pexels_query": "dark academia library",
+      "keywords": "dark academia reading nook, moody library, brass lamp",
+      "picks": [
+        {
+          "name": "Brass swing-arm wall lamp",
+          "why": "Puts warm light right over the page without a side table.",
+          "amazon_query": "brass swing arm wall lamp plug in"
+        },
+        {
+          "name": "Faux leather club chair",
+          "why": "The worn-leather look that defines the style.",
+          "amazon_query": "faux leather club chair brown"
+        },
+        {
+          "name": "Tartan wool throw",
+          "why": "Adds pattern and warmth over the chair arm.",
+          "amazon_query": "tartan wool throw blanket"
+        },
+        {
+          "name": "Vintage-style globe",
+          "why": "A classic library prop for the shelf.",
+          "amazon_query": "vintage decorative globe"
+        },
+        {
+          "name": "Wooden bookends",
+          "why": "Keeps the classics standing tall.",
+          "amazon_query": "vintage wooden bookends"
+        }
+      ]
+    },
+    {
+      "slug": "fantasy",
+      "board": "Reading Nooks for Every Reader",
+      "kicker": "For fantasy lovers",
+      "title": "A Reading Nook Built for Fantasy Lovers",
+      "short": "Fantasy Reading Nook",
+      "story": "Dragons on the shelf, maps on the wall and a book nook insert glowing between the series he's rereading for the fourth time. Some people collect stamps; he collects worlds.",
+      "tip": "Let the shelves tell the story: series grouped together, a glowing book nook insert and one statement piece.",
+      "pexels_query": "fantasy books shelf",
+      "keywords": "fantasy reading nook, book nook insert, fantasy bookshelf",
+      "picks": [
+        {
+          "name": "Book nook shelf insert kit",
+          "why": "A tiny lit fantasy street that sits between your books.",
+          "amazon_query": "book nook kit fantasy"
+        },
+        {
+          "name": "Dragon bookends",
+          "why": "A fun way to hold up a long series.",
+          "amazon_query": "dragon bookends"
+        },
+        {
+          "name": "Warm LED fairy lights",
+          "why": "Soft glow along the shelf edge.",
+          "amazon_query": "warm white fairy lights battery"
+        },
+        {
+          "name": "Vintage map wall art",
+          "why": "Instant adventure on the wall.",
+          "amazon_query": "vintage fantasy map poster"
+        },
+        {
+          "name": "Cozy round accent chair",
+          "why": "A deep seat for long rereads.",
+          "amazon_query": "round accent chair cozy"
+        }
+      ]
+    },
+    {
+      "slug": "closet",
+      "board": "Small Space Reading Nooks",
+      "kicker": "Closet nook",
+      "title": "A Closet Reading Nook for Grown-Ups",
+      "short": "Closet Reading Nook",
+      "story": "The spare closet was full of things nobody missed. Doors off, a floor cushion in, a little plug-in light on the wall. It's now the quietest spot in a very loud house.",
+      "tip": "Take the doors off, go soft on the floor and add a light you can switch on from where you sit.",
+      "pexels_query": "cozy reading corner pillows",
+      "keywords": "closet reading nook, adult reading nook, floor cushion",
+      "picks": [
+        {
+          "name": "Large floor cushion",
+          "why": "The base of the whole nook.",
+          "amazon_query": "large floor cushion"
+        },
+        {
+          "name": "Plug-in wall sconce",
+          "why": "Reading light without rewiring.",
+          "amazon_query": "plug in wall sconce"
+        },
+        {
+          "name": "Wall-mounted book ledge",
+          "why": "Slim storage that keeps the floor clear.",
+          "amazon_query": "picture ledge shelf"
+        },
+        {
+          "name": "Curtain on a tension rod",
+          "why": "Close it off when you want quiet.",
+          "amazon_query": "tension rod curtain"
+        },
+        {
+          "name": "Battery LED strip light",
+          "why": "Soft glow along the top shelf.",
+          "amazon_query": "battery led strip light warm"
+        }
+      ]
+    },
+    {
+      "slug": "rainy-day",
+      "board": "Seasonal & Outdoor Reading Nooks",
+      "kicker": "Rainy day",
+      "title": "The Rainy Day Reading Corner",
+      "short": "Rainy Day Reading Corner",
+      "story": "Rain on the glass, a pot of tea, a thick throw and absolutely nowhere to be. This corner only gets used when the forecast is bad, which, honestly, is most weekends.",
+      "tip": "Pull the chair to the window, keep a throw within reach and make tea part of the ritual.",
+      "pexels_query": "rainy window reading",
+      "keywords": "rainy day reading, cozy throw, reading by the window",
+      "picks": [
+        {
+          "name": "Chunky knit throw",
+          "why": "The heavy, cozy layer rainy days need.",
+          "amazon_query": "chunky knit throw blanket"
+        },
+        {
+          "name": "Teapot for one",
+          "why": "A pot and cup that sit on the windowsill.",
+          "amazon_query": "teapot for one"
+        },
+        {
+          "name": "Window seat cushion",
+          "why": "Turns a deep sill into a seat.",
+          "amazon_query": "window seat cushion"
+        },
+        {
+          "name": "Warm reading lamp",
+          "why": "For dark afternoons.",
+          "amazon_query": "floor lamp reading warm"
+        },
+        {
+          "name": "Fleece socks",
+          "why": "Small, but they complete the scene.",
+          "amazon_query": "fluffy fleece socks"
+        }
+      ]
+    },
+    {
+      "slug": "toddler",
+      "board": "Kids & Teen Reading Nooks",
+      "kicker": "Little readers",
+      "title": "A Toddler Reading Corner at Their Height",
+      "short": "Toddler Reading Corner",
+      "story": "Front-facing shelves so they can see the covers, a soft mat and a tiny armchair. Bedtime stories moved out of the bedroom and became the best part of the day.",
+      "tip": "Keep everything at their height: covers facing out, a soft floor and a seat that's theirs.",
+      "pexels_query": "child reading books",
+      "keywords": "toddler reading corner, front facing bookshelf, kids book nook",
+      "picks": [
+        {
+          "name": "Front-facing kids bookshelf",
+          "why": "Little ones pick books by the cover.",
+          "amazon_query": "kids front facing bookshelf"
+        },
+        {
+          "name": "Toddler armchair",
+          "why": "A seat just their size.",
+          "amazon_query": "toddler armchair"
+        },
+        {
+          "name": "Soft play mat",
+          "why": "Comfy for floor reading.",
+          "amazon_query": "soft play mat"
+        },
+        {
+          "name": "Fabric book bin",
+          "why": "Easy tidy-up for board books.",
+          "amazon_query": "fabric book bin kids"
+        },
+        {
+          "name": "Plush animal pillow",
+          "why": "A reading buddy.",
+          "amazon_query": "animal floor pillow kids"
+        }
+      ]
+    },
+    {
+      "slug": "cottagecore",
+      "board": "Reading Nooks by Aesthetic",
+      "kicker": "Cottagecore",
+      "title": "A Cottagecore Reading Nook",
+      "short": "Cottagecore Reading Nook",
+      "story": "Floral cushions, dried flowers in a jar and a window that opens onto the garden. She swears the books read slower in here, in the best way.",
+      "tip": "Florals, natural textures and something from the garden in a jar.",
+      "pexels_query": "cottagecore room",
+      "keywords": "cottagecore reading nook, floral decor, cottage style",
+      "picks": [
+        {
+          "name": "Floral cushion covers",
+          "why": "The quickest way into the look.",
+          "amazon_query": "floral cushion covers cottage"
+        },
+        {
+          "name": "Rattan side table",
+          "why": "Natural texture for the tea cup.",
+          "amazon_query": "rattan side table"
+        },
+        {
+          "name": "Linen throw",
+          "why": "Soft, washed and a little rumpled.",
+          "amazon_query": "linen throw blanket"
+        },
+        {
+          "name": "Glass bud vases",
+          "why": "A few stems from the garden.",
+          "amazon_query": "glass bud vases"
+        },
+        {
+          "name": "Woven book basket",
+          "why": "Holds the current pile.",
+          "amazon_query": "woven basket with handles"
+        }
+      ]
+    },
+    {
+      "slug": "romance",
+      "board": "Reading Nooks for Every Reader",
+      "kicker": "For romance readers",
+      "title": "The Romance Reader's Cozy Corner",
+      "short": "Romance Reader's Reading Nook",
+      "story": "Blush velvet chair, fairy lights and a shelf colour-coded by trope. Enemies to lovers gets the top row. Nobody is allowed to judge.",
+      "tip": "Soft pinks, a velvet chair and shelves arranged so your favourites face out.",
+      "pexels_query": "pink cozy room reading",
+      "keywords": "romance reader nook, velvet chair, bookshelf aesthetic",
+      "picks": [
+        {
+          "name": "Blush velvet accent chair",
+          "why": "The centrepiece of the corner.",
+          "amazon_query": "blush velvet accent chair"
+        },
+        {
+          "name": "Heart fairy lights",
+          "why": "A playful glow over the shelf.",
+          "amazon_query": "heart fairy lights"
+        },
+        {
+          "name": "Faux fur throw",
+          "why": "Soft and a little indulgent.",
+          "amazon_query": "faux fur throw pink"
+        },
+        {
+          "name": "Acrylic book display stand",
+          "why": "Shows off the special editions.",
+          "amazon_query": "acrylic book display stand"
+        },
+        {
+          "name": "Scented candle",
+          "why": "Sets the mood for a big chapter.",
+          "amazon_query": "rose scented candle"
+        }
+      ]
+    },
+    {
+      "slug": "window-seat",
+      "board": "Small Space Reading Nooks",
+      "kicker": "Window seat",
+      "title": "Turn a Window Into a Reading Seat",
+      "short": "Window Seat Reading Nook",
+      "story": "Every rainy afternoon he ended up by the window anyway. A long cushion, two pillows and a basket of books turned the sill into the best seat in the house.",
+      "tip": "A long cushion and a stack of pillows turn any deep window into the best seat in the house.",
+      "pexels_query": "window seat reading",
+      "keywords": "window seat, reading nook ideas, window bench cushion",
+      "picks": [
+        {
+          "name": "Custom-size bench cushion",
+          "why": "Fits the sill or a storage bench.",
+          "amazon_query": "window seat cushion custom"
+        },
+        {
+          "name": "Throw pillow set",
+          "why": "Layer three or four for back support.",
+          "amazon_query": "throw pillow covers set"
+        },
+        {
+          "name": "Storage bench",
+          "why": "Adds a seat where there's no sill.",
+          "amazon_query": "storage bench window seat"
+        },
+        {
+          "name": "Clip-on book light",
+          "why": "For when the daylight goes.",
+          "amazon_query": "clip on book light warm"
+        },
+        {
+          "name": "Café curtains",
+          "why": "Privacy without losing the light.",
+          "amazon_query": "cafe curtains"
+        }
+      ]
+    },
+    {
+      "slug": "snow-day",
+      "board": "Seasonal & Outdoor Reading Nooks",
+      "kicker": "Snow day",
+      "title": "A Snow Day Reading Nook",
+      "short": "Snow Day Reading Nook",
+      "story": "School's cancelled, the roads are white and the kettle's on. A sheepskin, a hot drink and the longest book on the shelf. Snow days were made for this corner.",
+      "tip": "Make it warm first: a heavy blanket, a hot drink and the longest book you own.",
+      "pexels_query": "snow window reading",
+      "keywords": "snow day reading, winter reading nook, cozy blanket",
+      "picks": [
+        {
+          "name": "Plaid wool blanket",
+          "why": "Classic snowy-day warmth.",
+          "amazon_query": "plaid wool blanket"
+        },
+        {
+          "name": "Faux sheepskin rug",
+          "why": "Warm underfoot by the window.",
+          "amazon_query": "faux sheepskin rug"
+        },
+        {
+          "name": "Insulated mug with lid",
+          "why": "Keeps the cocoa hot for chapters.",
+          "amazon_query": "insulated mug with lid"
+        },
+        {
+          "name": "Heated throw",
+          "why": "Plugs in for the coldest days.",
+          "amazon_query": "electric heated throw blanket"
+        },
+        {
+          "name": "Lantern with LED candle",
+          "why": "A soft glow on a grey day.",
+          "amazon_query": "lantern led candle"
+        }
+      ]
+    },
+    {
+      "slug": "teen",
+      "board": "Kids & Teen Reading Nooks",
+      "kicker": "Teen space",
+      "title": "A Bean Bag Reading Corner for Teens",
+      "short": "Teen Reading Corner",
+      "story": "He refused a 'cute' corner. A giant bean bag and a shelf for his manga, and the bedroom door stays open a little more these days.",
+      "tip": "Give them a big, slouchy seat and storage for what they actually read, comics and manga included.",
+      "pexels_query": "teen reading bean bag",
+      "keywords": "teen reading corner, bean bag chair, manga shelf",
+      "picks": [
+        {
+          "name": "Giant bean bag chair",
+          "why": "The seat teens actually use.",
+          "amazon_query": "giant bean bag chair"
+        },
+        {
+          "name": "Manga bookshelf",
+          "why": "Fits small paperbacks neatly.",
+          "amazon_query": "manga bookshelf"
+        },
+        {
+          "name": "LED strip lights",
+          "why": "Their room, their colours.",
+          "amazon_query": "led strip lights bedroom"
+        },
+        {
+          "name": "Clip-on reading light",
+          "why": "For late nights.",
+          "amazon_query": "clip on reading light"
+        },
+        {
+          "name": "Lap desk",
+          "why": "Doubles for homework.",
+          "amazon_query": "lap desk with cushion"
+        }
+      ]
+    },
+    {
+      "slug": "boho",
+      "board": "Reading Nooks by Aesthetic",
+      "kicker": "Boho",
+      "title": "A Boho Reading Nook With a Hanging Chair",
+      "short": "Boho Reading Nook",
+      "story": "Rattan, macramé and a hanging egg chair in the bedroom corner. Saturday mornings haven't been the same since.",
+      "tip": "Rattan, macramé, plants and a hanging chair: relaxed, layered and full of texture.",
+      "pexels_query": "hanging chair boho",
+      "keywords": "boho reading nook, hanging chair, rattan decor",
+      "picks": [
+        {
+          "name": "Hanging egg chair",
+          "why": "The statement piece of a boho nook.",
+          "amazon_query": "hanging egg chair indoor"
+        },
+        {
+          "name": "Macramé wall hanging",
+          "why": "Texture behind the chair.",
+          "amazon_query": "macrame wall hanging"
+        },
+        {
+          "name": "Jute rug",
+          "why": "Grounds the corner.",
+          "amazon_query": "round jute rug"
+        },
+        {
+          "name": "Faux plant in basket",
+          "why": "Green without the watering.",
+          "amazon_query": "faux plant in basket"
+        },
+        {
+          "name": "Tassel throw",
+          "why": "Finishes the look.",
+          "amazon_query": "boho throw blanket tassels"
+        }
+      ]
+    },
+    {
+      "slug": "mystery",
+      "board": "Reading Nooks for Every Reader",
+      "kicker": "For mystery readers",
+      "title": "A Moody Nook for Mystery & Thriller Fans",
+      "short": "Mystery Reader's Reading Nook",
+      "story": "Low light, a wingback chair and the curtains half drawn. Perfect for the chapter where you finally work out who did it, three pages before the detective.",
+      "tip": "Low light, a high-backed chair and dark colours make every twist hit harder.",
+      "pexels_query": "moody reading lamp",
+      "keywords": "mystery reader nook, wingback chair, moody decor",
+      "picks": [
+        {
+          "name": "Wingback chair",
+          "why": "A high back for a hidden-away feel.",
+          "amazon_query": "wingback chair"
+        },
+        {
+          "name": "Green banker's lamp",
+          "why": "Classic detective-desk lighting.",
+          "amazon_query": "green bankers lamp"
+        },
+        {
+          "name": "Blackout curtains",
+          "why": "Darken the room for the big reveal.",
+          "amazon_query": "blackout curtains"
+        },
+        {
+          "name": "Leather-look footstool",
+          "why": "Feet up for the final chapter.",
+          "amazon_query": "leather footstool"
+        },
+        {
+          "name": "Bookmark set",
+          "why": "For the clues you want to flick back to.",
+          "amazon_query": "leather bookmark set"
+        }
+      ]
+    },
+    {
+      "slug": "under-stairs",
+      "board": "Small Space Reading Nooks",
+      "kicker": "Under the stairs",
+      "title": "A Reading Nook Under the Stairs",
+      "short": "Under Stairs Reading Nook",
+      "story": "The space under the stairs was just collecting shoes. Now it has a mattress cushion, fairy lights and a curtain the kids have to knock before opening.",
+      "tip": "A mattress-style cushion, soft lights and a curtain turn wasted space into a hideaway.",
+      "pexels_query": "cozy nook lights reading",
+      "keywords": "under stairs nook, hidden reading space, nook cushion",
+      "picks": [
+        {
+          "name": "Foldable floor mattress",
+          "why": "Fits awkward sloped spaces.",
+          "amazon_query": "foldable floor mattress"
+        },
+        {
+          "name": "Battery fairy lights",
+          "why": "No socket needed.",
+          "amazon_query": "battery fairy lights"
+        },
+        {
+          "name": "Tension rod curtain",
+          "why": "Close the nook off.",
+          "amazon_query": "tension rod curtain"
+        },
+        {
+          "name": "Wall-mounted book ledges",
+          "why": "Books where there's no floor space.",
+          "amazon_query": "floating book ledge"
+        },
+        {
+          "name": "Pillow set",
+          "why": "Lean-back comfort.",
+          "amazon_query": "decorative pillows set"
+        }
+      ]
+    },
+    {
+      "slug": "sunroom",
+      "board": "Seasonal & Outdoor Reading Nooks",
+      "kicker": "Sunroom",
+      "title": "Sunroom Reading Nook Inspiration",
+      "short": "Sunroom Reading Nook",
+      "story": "Morning coffee, a paperback and the sun on her feet. The sunroom used to be for plants; now the plants share.",
+      "tip": "Light, natural materials and a chair angled toward the view.",
+      "pexels_query": "sunroom reading chair",
+      "keywords": "sunroom reading nook, rattan chair, bright reading space",
+      "picks": [
+        {
+          "name": "Rattan armchair",
+          "why": "Made for bright rooms.",
+          "amazon_query": "rattan armchair"
+        },
+        {
+          "name": "Outdoor-friendly cushion",
+          "why": "Handles the sun.",
+          "amazon_query": "outdoor chair cushion"
+        },
+        {
+          "name": "Small side table",
+          "why": "For coffee and the book.",
+          "amazon_query": "small round side table"
+        },
+        {
+          "name": "Sheer curtains",
+          "why": "Soften the midday glare.",
+          "amazon_query": "sheer curtains"
+        },
+        {
+          "name": "Plant stand",
+          "why": "Share the space with the plants.",
+          "amazon_query": "plant stand indoor"
+        }
+      ]
+    },
+    {
+      "slug": "kids",
+      "board": "Kids & Teen Reading Nooks",
+      "kicker": "For kids",
+      "title": "A Reading Tent Kids Actually Want to Use",
+      "short": "Kids Reading Tent Nook",
+      "story": "One teepee, a pile of cushions and a torch. Reading time stopped being a chore the day it became an adventure.",
+      "tip": "A tent, a pile of cushions and a torch make reading feel like an adventure.",
+      "pexels_query": "child reading tent",
+      "keywords": "kids reading tent, teepee, children's reading corner",
+      "picks": [
+        {
+          "name": "Kids play teepee",
+          "why": "The cozy hideout.",
+          "amazon_query": "kids teepee tent"
+        },
+        {
+          "name": "Floor cushion set",
+          "why": "Fills the tent.",
+          "amazon_query": "kids floor cushions"
+        },
+        {
+          "name": "Kids torch",
+          "why": "Reading after lights out.",
+          "amazon_query": "kids flashlight"
+        },
+        {
+          "name": "Star fairy lights",
+          "why": "Magic inside the tent.",
+          "amazon_query": "star fairy lights"
+        },
+        {
+          "name": "Book sling shelf",
+          "why": "Covers on show beside the tent.",
+          "amazon_query": "book sling shelf kids"
+        }
+      ]
+    },
+    {
+      "slug": "japandi",
+      "board": "Reading Nooks by Aesthetic",
+      "kicker": "Japandi",
+      "title": "A Calm Japandi Reading Corner",
+      "short": "Japandi Reading Corner",
+      "story": "Pale wood, a low chair, one plant and nothing else. After a busy day, the emptiness is the point.",
+      "tip": "Pale wood, one comfortable chair, one plant and nothing else.",
+      "pexels_query": "minimalist armchair reading",
+      "keywords": "japandi reading nook, minimalist decor, calm corner",
+      "picks": [
+        {
+          "name": "Low wooden lounge chair",
+          "why": "Simple lines, real comfort.",
+          "amazon_query": "japandi lounge chair wood"
+        },
+        {
+          "name": "Paper floor lamp",
+          "why": "Soft, even light.",
+          "amazon_query": "paper floor lamp"
+        },
+        {
+          "name": "Linen cushion",
+          "why": "Natural texture.",
+          "amazon_query": "linen cushion cover"
+        },
+        {
+          "name": "Small wooden stool",
+          "why": "A side table that's also a seat.",
+          "amazon_query": "wooden stool small"
+        },
+        {
+          "name": "Ceramic vase",
+          "why": "One stem, no clutter.",
+          "amazon_query": "ceramic vase minimalist"
+        }
+      ]
+    },
+    {
+      "slug": "classics",
+      "board": "Reading Nooks for Every Reader",
+      "kicker": "For classic lit lovers",
+      "title": "A Nook for Classic Literature Lovers",
+      "short": "Classic Literature Reading Nook",
+      "story": "Clothbound classics, a ladder shelf and a little brass reading light. He's been 'nearly finished' with War and Peace for a year, and he's in no hurry.",
+      "tip": "Rows of clothbound books, a ladder shelf and warm brass light.",
+      "pexels_query": "old books shelf",
+      "keywords": "classic books, ladder bookshelf, library corner",
+      "picks": [
+        {
+          "name": "Ladder bookshelf",
+          "why": "Holds the collection without eating floor space.",
+          "amazon_query": "ladder bookshelf"
+        },
+        {
+          "name": "Brass reading lamp",
+          "why": "Warm and timeless.",
+          "amazon_query": "brass floor lamp reading"
+        },
+        {
+          "name": "Clothbound classics set",
+          "why": "Beautiful spines on the shelf.",
+          "amazon_query": "penguin clothbound classics"
+        },
+        {
+          "name": "Leather armchair",
+          "why": "Settle in for long novels.",
+          "amazon_query": "leather armchair"
+        },
+        {
+          "name": "Brass bookends",
+          "why": "Finishing detail.",
+          "amazon_query": "brass bookends"
+        }
+      ]
+    },
+    {
+      "slug": "attic",
+      "board": "Small Space Reading Nooks",
+      "kicker": "Attic nook",
+      "title": "Attic Reading Nook Under the Eaves",
+      "short": "Attic Reading Nook",
+      "story": "The sloped ceiling made the attic useless for furniture. Mattress cushion, a few pillows and a low lamp, and it's the coziest room in the house.",
+      "tip": "Work with the slope: low seating, floor cushions and light from below.",
+      "pexels_query": "attic cozy room",
+      "keywords": "attic reading nook, loft reading corner, cozy attic",
+      "picks": [
+        {
+          "name": "Floor mattress cushion",
+          "why": "Fits under the eaves.",
+          "amazon_query": "floor mattress cushion"
+        },
+        {
+          "name": "Low floor lamp",
+          "why": "Light at sitting height.",
+          "amazon_query": "low floor lamp"
+        },
+        {
+          "name": "Rug",
+          "why": "Warms the boards.",
+          "amazon_query": "area rug soft"
+        },
+        {
+          "name": "Low bookshelf",
+          "why": "Fits under the slope.",
+          "amazon_query": "low bookshelf"
+        },
+        {
+          "name": "Skylight blind",
+          "why": "Controls the glare.",
+          "amazon_query": "skylight blind"
+        }
+      ]
+    },
+    {
+      "slug": "reading-shed",
+      "board": "Seasonal & Outdoor Reading Nooks",
+      "kicker": "Reading shed",
+      "title": "Garden Shed Turned Reading Room",
+      "short": "Reading Shed",
+      "story": "The old shed had a broken mower and a lot of spiders. A coat of paint, a comfy chair and a solar lantern later, it's his reading shed.",
+      "tip": "A weatherproof chair, a lantern and a blanket turn a garden shed into a reading room.",
+      "pexels_query": "garden shed cozy",
+      "keywords": "reading shed, garden room ideas, she shed reading",
+      "picks": [
+        {
+          "name": "Outdoor lounge chair",
+          "why": "Comfortable and weather-tough.",
+          "amazon_query": "outdoor lounge chair"
+        },
+        {
+          "name": "Solar lantern",
+          "why": "Light with no power cable.",
+          "amazon_query": "solar lantern"
+        },
+        {
+          "name": "Outdoor rug",
+          "why": "Softens the floor.",
+          "amazon_query": "outdoor rug"
+        },
+        {
+          "name": "Waterproof blanket",
+          "why": "For chilly evenings.",
+          "amazon_query": "waterproof outdoor blanket"
+        },
+        {
+          "name": "Folding side table",
+          "why": "For the mug and the book.",
+          "amazon_query": "folding side table outdoor"
+        }
+      ]
+    },
+    {
+      "slug": "hygge",
+      "board": "Reading Nooks by Aesthetic",
+      "kicker": "Hygge",
+      "title": "A Hygge Reading Corner for Long Evenings",
+      "short": "Hygge Reading Corner",
+      "story": "Sheepskin on the chair, candles on the sill and socks that are definitely too thick. It's dark by five, and she's never minded less.",
+      "tip": "Candles, sheepskin and thick socks: slow, warm and simple.",
+      "pexels_query": "candles book cozy",
+      "keywords": "hygge reading nook, sheepskin, candle decor",
+      "picks": [
+        {
+          "name": "Faux sheepskin throw",
+          "why": "The heart of hygge.",
+          "amazon_query": "faux sheepskin throw"
+        },
+        {
+          "name": "LED pillar candles",
+          "why": "The glow without the worry.",
+          "amazon_query": "led pillar candles"
+        },
+        {
+          "name": "Knitted cushion",
+          "why": "Texture on the chair.",
+          "amazon_query": "knitted cushion cover"
+        },
+        {
+          "name": "Wool socks",
+          "why": "Non-negotiable.",
+          "amazon_query": "wool socks"
+        },
+        {
+          "name": "Wooden tray",
+          "why": "Holds tea and candle together.",
+          "amazon_query": "wooden serving tray"
+        }
+      ]
+    },
+    {
+      "slug": "poetry",
+      "board": "Reading Nooks for Every Reader",
+      "kicker": "For poetry lovers",
+      "title": "A Tiny Poetry Corner by the Window",
+      "short": "Poetry Reading Corner",
+      "story": "Just a stool, a pile of slim books and the best light in the flat. Ten minutes of poems before work has replaced the morning scroll.",
+      "tip": "Small and quiet: one stool by the window, a book stand and good light.",
+      "pexels_query": "poetry book window",
+      "keywords": "poetry corner, book stand, morning reading",
+      "picks": [
+        {
+          "name": "Wooden book stand",
+          "why": "Holds the page open.",
+          "amazon_query": "wooden book stand"
+        },
+        {
+          "name": "Window stool",
+          "why": "A perch by the light.",
+          "amazon_query": "wooden stool"
+        },
+        {
+          "name": "Pocket notebook",
+          "why": "For lines worth keeping.",
+          "amazon_query": "pocket notebook"
+        },
+        {
+          "name": "Clip-on book light",
+          "why": "Early mornings and late nights.",
+          "amazon_query": "clip on book light"
+        },
+        {
+          "name": "Ceramic mug",
+          "why": "Coffee before the first poem.",
+          "amazon_query": "ceramic coffee mug"
+        }
+      ]
+    },
+    {
+      "slug": "bay-window",
+      "board": "Small Space Reading Nooks",
+      "kicker": "Bay window",
+      "title": "Reading Nook in a Bay Window",
+      "short": "Bay Window Reading Nook",
+      "story": "The bay window was always the 'nice bit' nobody used. A cushioned bench and stacked pillows later, it's booked every Sunday.",
+      "tip": "A fitted bench cushion and a stack of pillows make the bay the best seat in the house.",
+      "pexels_query": "bay window reading",
+      "keywords": "bay window seat, reading nook ideas, window cushions",
+      "picks": [
+        {
+          "name": "Bay window cushion",
+          "why": "Cut to fit the curve.",
+          "amazon_query": "bay window seat cushion"
+        },
+        {
+          "name": "Throw pillows",
+          "why": "Back support from every side.",
+          "amazon_query": "throw pillow set"
+        },
+        {
+          "name": "Roman blinds",
+          "why": "Light control for each pane.",
+          "amazon_query": "roman blinds"
+        },
+        {
+          "name": "Under-bench storage baskets",
+          "why": "Books within reach.",
+          "amazon_query": "storage baskets"
+        },
+        {
+          "name": "Throw blanket",
+          "why": "For colder evenings.",
+          "amazon_query": "throw blanket soft"
+        }
+      ]
+    },
+    {
+      "slug": "balcony",
+      "board": "Seasonal & Outdoor Reading Nooks",
+      "kicker": "Balcony",
+      "title": "A Balcony Reading Nook for Summer Evenings",
+      "short": "Balcony Reading Nook",
+      "story": "Two square metres, one folding chair and a string of solar lights. It's not big, but the sunsets come free.",
+      "tip": "One folding chair, a string of solar lights and a plant or two.",
+      "pexels_query": "balcony reading",
+      "keywords": "balcony reading nook, small outdoor space, solar lights",
+      "picks": [
+        {
+          "name": "Folding balcony chair",
+          "why": "Packs away when it rains.",
+          "amazon_query": "folding balcony chair"
+        },
+        {
+          "name": "Solar string lights",
+          "why": "Glow after sunset.",
+          "amazon_query": "solar string lights"
+        },
+        {
+          "name": "Balcony railing table",
+          "why": "A shelf for your drink.",
+          "amazon_query": "balcony railing table"
+        },
+        {
+          "name": "Outdoor cushion",
+          "why": "Comfort for longer reads.",
+          "amazon_query": "outdoor seat cushion"
+        },
+        {
+          "name": "Privacy screen",
+          "why": "Your own little hideaway.",
+          "amazon_query": "balcony privacy screen"
+        }
+      ]
+    },
+    {
+      "slug": "vintage",
+      "board": "Reading Nooks by Aesthetic",
+      "kicker": "Vintage",
+      "title": "A Vintage Reading Nook With Grandma Charm",
+      "short": "Vintage Reading Nook",
+      "story": "Floral armchair from a car boot sale, a lace lampshade and her nan's old books on the shelf. Everything in it has a story before you open a page.",
+      "tip": "A floral armchair, a fringed lamp and books with a past.",
+      "pexels_query": "vintage armchair room",
+      "keywords": "vintage reading nook, grandmillennial, floral armchair",
+      "picks": [
+        {
+          "name": "Floral armchair",
+          "why": "The grandma-chic centrepiece.",
+          "amazon_query": "vintage floral armchair"
+        },
+        {
+          "name": "Pleated lampshade lamp",
+          "why": "Soft, old-fashioned light.",
+          "amazon_query": "pleated lampshade table lamp"
+        },
+        {
+          "name": "Crochet throw",
+          "why": "Handmade charm.",
+          "amazon_query": "crochet throw blanket"
+        },
+        {
+          "name": "Vintage-style side table",
+          "why": "For the teacup.",
+          "amazon_query": "vintage side table"
+        },
+        {
+          "name": "Lace doily set",
+          "why": "The finishing touch.",
+          "amazon_query": "lace doilies"
+        }
+      ]
+    },
+    {
+      "slug": "cookbook",
+      "board": "Reading Nooks for Every Reader",
+      "kicker": "For cookbook collectors",
+      "title": "A Kitchen Reading Nook for Cookbook Lovers",
+      "short": "Kitchen Reading Nook for Cookbook Lovers",
+      "story": "A stool at the counter end, a shelf of cookbooks and a stand that holds the page open. She reads them like novels, and only sometimes cooks.",
+      "tip": "A stool, a shelf of cookbooks and a stand that holds the page.",
+      "pexels_query": "kitchen books shelf",
+      "keywords": "cookbook shelf, kitchen nook, cookbook stand",
+      "picks": [
+        {
+          "name": "Cookbook stand",
+          "why": "Keeps the page open.",
+          "amazon_query": "cookbook stand"
+        },
+        {
+          "name": "Counter stool",
+          "why": "A seat at the counter end.",
+          "amazon_query": "counter stool"
+        },
+        {
+          "name": "Wall-mounted cookbook shelf",
+          "why": "Cookbooks on show.",
+          "amazon_query": "floating shelf kitchen"
+        },
+        {
+          "name": "Under-cabinet light",
+          "why": "Light on the page.",
+          "amazon_query": "under cabinet light"
+        },
+        {
+          "name": "Linen tea towel set",
+          "why": "Because cooking happens too.",
+          "amazon_query": "linen tea towels"
+        }
+      ]
+    },
+    {
+      "slug": "apartment",
+      "board": "Small Space Reading Nooks",
+      "kicker": "Apartment corner",
+      "title": "A Reading Corner in a Tiny Apartment",
+      "short": "Small Apartment Reading Corner",
+      "story": "No spare room, no bay window, just one corner by the radiator. A slim chair, a plug-in wall light and a narrow shelf made it the best seat in the flat.",
+      "tip": "One slim chair, a wall light and a narrow shelf make the most of one corner.",
+      "pexels_query": "armchair corner apartment",
+      "keywords": "apartment reading corner, small space, plug in wall light",
+      "picks": [
+        {
+          "name": "Small-space accent chair",
+          "why": "Comfort without the bulk.",
+          "amazon_query": "small accent chair"
+        },
+        {
+          "name": "Plug-in wall sconce",
+          "why": "Frees up floor space.",
+          "amazon_query": "plug in wall sconce"
+        },
+        {
+          "name": "Narrow bookshelf",
+          "why": "Tall, not wide.",
+          "amazon_query": "narrow bookshelf"
+        },
+        {
+          "name": "C-shaped side table",
+          "why": "Slides under the chair.",
+          "amazon_query": "c shaped side table"
+        },
+        {
+          "name": "Small round rug",
+          "why": "Defines the corner.",
+          "amazon_query": "small round rug"
+        }
+      ]
+    },
+    {
+      "slug": "spring-refresh",
+      "board": "Seasonal & Outdoor Reading Nooks",
+      "kicker": "Spring refresh",
+      "title": "A Spring Refresh for Your Reading Nook",
+      "short": "Spring Reading Nook Refresh",
+      "story": "Same chair, new cushions, a jug of tulips and the curtains pulled right back. Ten minutes and twenty dollars, and the nook feels like a brand-new room.",
+      "tip": "New cushions, fresh flowers and the curtains pulled right back.",
+      "pexels_query": "spring flowers reading",
+      "keywords": "spring decor, reading nook refresh, throw pillows",
+      "picks": [
+        {
+          "name": "Spring throw pillow covers",
+          "why": "The quickest refresh.",
+          "amazon_query": "spring throw pillow covers"
+        },
+        {
+          "name": "Lightweight cotton throw",
+          "why": "Swap out the heavy wool.",
+          "amazon_query": "cotton throw blanket"
+        },
+        {
+          "name": "Faux tulips",
+          "why": "Spring that lasts.",
+          "amazon_query": "faux tulips"
+        },
+        {
+          "name": "Sheer curtains",
+          "why": "Let the light in.",
+          "amazon_query": "sheer white curtains"
+        },
+        {
+          "name": "Glass vase",
+          "why": "For real flowers on the sill.",
+          "amazon_query": "glass vase"
+        }
+      ]
+    },
+    {
+      "slug": "bedroom",
+      "board": "Small Space Reading Nooks",
+      "kicker": "Bedroom",
+      "title": "A Reading Nook in a Bedroom Corner",
+      "short": "Bedroom Reading Nook",
+      "story": "The corner by the wardrobe was dead space. One chair, one lamp, one small shelf. It's now where the day ends.",
+      "tip": "One chair, one lamp, one small shelf in the corner where the day ends.",
+      "pexels_query": "bedroom reading corner",
+      "keywords": "bedroom reading nook, accent chair, small bedroom ideas",
+      "picks": [
+        {
+          "name": "Bedroom accent chair",
+          "why": "Fits a small corner.",
+          "amazon_query": "bedroom accent chair small"
+        },
+        {
+          "name": "Arc floor lamp",
+          "why": "Light over the chair.",
+          "amazon_query": "arc floor lamp"
+        },
+        {
+          "name": "Corner shelf",
+          "why": "Uses dead space.",
+          "amazon_query": "corner shelf"
+        },
+        {
+          "name": "Throw blanket",
+          "why": "Over the chair arm.",
+          "amazon_query": "throw blanket"
+        },
+        {
+          "name": "Small side table",
+          "why": "For the bedtime tea.",
+          "amazon_query": "small side table"
+        }
+      ]
+    },
+    {
+      "slug": "coastal",
+      "board": "Reading Nooks by Aesthetic",
+      "kicker": "Coastal",
+      "title": "A Coastal Reading Nook",
+      "short": "Coastal Reading Nook",
+      "story": "Linen cushions, a woven basket of paperbacks and a blue-and-white throw. It's 200 miles from the sea, but you'd never know.",
+      "tip": "Linen, woven textures and blue-and-white throws.",
+      "pexels_query": "coastal room chair",
+      "keywords": "coastal reading nook, linen decor, beach house style",
+      "picks": [
+        {
+          "name": "Linen cushion covers",
+          "why": "Relaxed and beachy.",
+          "amazon_query": "linen cushion covers"
+        },
+        {
+          "name": "Woven basket",
+          "why": "Paperbacks within reach.",
+          "amazon_query": "woven seagrass basket"
+        },
+        {
+          "name": "Blue striped throw",
+          "why": "The coastal colour.",
+          "amazon_query": "blue striped throw blanket"
+        },
+        {
+          "name": "Rattan lamp",
+          "why": "Natural texture light.",
+          "amazon_query": "rattan table lamp"
+        },
+        {
+          "name": "Driftwood decor",
+          "why": "A piece of the shore.",
+          "amazon_query": "driftwood decor"
+        }
+      ]
+    },
+    {
+      "slug": "budget",
+      "board": "Small Space Reading Nooks",
+      "kicker": "Under $100",
+      "title": "A Reading Nook on a Budget",
+      "short": "Budget Reading Nook",
+      "story": "No room or money for another chair? A big floor cushion against the bookcase and a blanket on top. The living room has a reading corner that packs away in seconds.",
+      "tip": "A floor cushion, a blanket and a clip-on light, for less than one chair costs.",
+      "pexels_query": "floor cushion reading",
+      "keywords": "budget reading nook, floor cushion, cheap decor ideas",
+      "picks": [
+        {
+          "name": "Large floor cushion",
+          "why": "The seat and the nook in one.",
+          "amazon_query": "large floor cushion pouf"
+        },
+        {
+          "name": "Clip-on book light",
+          "why": "Light for a few dollars.",
+          "amazon_query": "clip on book light"
+        },
+        {
+          "name": "Fleece throw",
+          "why": "Cheap and cozy.",
+          "amazon_query": "fleece throw blanket"
+        },
+        {
+          "name": "Fabric storage cube",
+          "why": "A side table and book bin.",
+          "amazon_query": "fabric storage cube"
+        },
+        {
+          "name": "Fairy lights",
+          "why": "The cheapest mood upgrade.",
+          "amazon_query": "warm white fairy lights"
+        }
+      ]
+    }
+  ]
+}
