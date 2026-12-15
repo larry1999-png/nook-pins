@@ -50,6 +50,10 @@ def slugify(s):
     return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
 
 
+def page_path(g):
+    return g.get("path") or f"/guides/{g['slug']}/"
+
+
 def pin_titles(g):
     short = g["short"]
     second = f"5 Cozy Picks for Your {short}"
@@ -94,6 +98,8 @@ def ensure_media(guides, brand):
         slug = g["slug"]
         if slug in photos and not local:
             backfill_gallery(slug, photos[slug], api_key)
+            if g.get("version") == 3:
+                ensure_idea_photos(g, photos, api_key)
         done = all((DOCS / "pins" / f"{slug}-{i + 1}.jpg").exists() for i in range(DESIGNS)) and slug in photos
         if done:
             continue
@@ -119,6 +125,36 @@ def ensure_media(guides, brand):
     if not local:
         photos_path.write_text(json.dumps(photos, indent=2, ensure_ascii=False) + "\n")
     return photos
+
+
+def ensure_idea_photos(g, photos, api_key):
+    """v3 guides: one landscape photo per idea, cached in docs/img/<slug>/idea-N.jpg."""
+    import requests
+    ideas = g.get("ideas") or []
+    key = f"{g['slug']}:ideas"
+    meta = photos.get(key, [])
+    used = {str(p["id"]) for v in photos.values() for p in v}
+    for i, idea in enumerate(ideas):
+        out = DOCS / "img" / g["slug"] / f"idea-{i + 1}.jpg"
+        if out.exists() and i < len(meta):
+            continue
+        if not api_key:
+            sys.exit("Set PEXELS_API_KEY to fetch idea photos.")
+        r = requests.get("https://api.pexels.com/v1/search", params={"query": idea["pexels_query"], "orientation": "landscape", "per_page": 30},
+                         headers={"Authorization": api_key}, timeout=30)
+        r.raise_for_status()
+        p = next((x for x in r.json().get("photos", []) if str(x["id"]) not in used), None)
+        if p is None:
+            raise RuntimeError(f"No unused photo for idea '{idea['title']}'")
+        img = Image.open(io.BytesIO(requests.get(p["src"]["large2x"], timeout=60).content)).convert("RGB")
+        img.thumbnail((1400, 1400))
+        out.parent.mkdir(parents=True, exist_ok=True)
+        img.save(out, "JPEG", quality=84)
+        used.add(str(p["id"]))
+        entry = {"id": p["id"], "photographer": p["photographer"], "url": p["url"], "credit": f"Photo: {p['photographer']} / Pexels"}
+        meta = meta[:i] + [entry] + meta[i + 1:]
+        print(f"idea photo {g['slug']} {i + 1}")
+    photos[key] = meta
 
 
 def backfill_gallery(slug, meta, api_key):
@@ -193,6 +229,13 @@ footer{border-top:1px solid var(--line);margin-top:50px;padding:24px 0;font-size
 .gallery figcaption{font-size:12px;color:var(--muted);margin-top:4px}figure{margin:0}
 .faq details{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 16px;margin:10px 0}
 .faq summary{font-weight:600;cursor:pointer}.faq p{margin:8px 0 0;color:var(--muted)}
+.checklist{background:#fff;border:1px solid var(--line);border-radius:12px;padding:6px 22px 14px;margin:26px 0}
+.checklist h2{font-size:22px;margin:16px 0 8px}.checklist li{margin:4px 0}
+.toc{background:#f2e9dc;border-radius:12px;padding:14px 22px;margin:20px 0}.toc ol{margin:8px 0 0;padding-left:22px;columns:2;column-gap:28px}
+.toc a{text-decoration:none}.idea figure img{border-radius:12px;width:100%;max-height:520px;object-fit:cover}
+.idea figcaption{font-size:12px;color:var(--muted);margin-top:4px}.shop span{font-weight:600;margin-right:6px}
+.shop .btn{margin:4px 6px 4px 0}.shoplist li{margin:6px 0}.shoplist small{color:var(--muted);margin-left:6px}
+@media(max-width:600px){.toc ol{columns:1}}
 @media(max-width:600px){.gallery{grid-template-columns:1fr}}
 @media(max-width:600px){h1{font-size:31px}.hero img{height:380px}}
 """
@@ -265,7 +308,51 @@ def guide_page_v2(g, data, photos, tag):
     return page(f"{g['title']} | {data['brand']}", desc, body, data, f"/guides/{g['slug']}/", f"/img/{g['slug']}.jpg")
 
 
+def guide_page_v3(g, data, photos, tag):
+    meta = photos.get(f"{g['slug']}:ideas", [])
+    check = "".join(f"<li>{esc(c)}</li>" for c in g["checklist"])
+    toc = "".join(f'<li><a href="#idea-{i + 1}">{esc(x["title"])}</a></li>' for i, x in enumerate(g["ideas"]))
+    ideas = ""
+    for i, x in enumerate(g["ideas"]):
+        img = f"/img/{g['slug']}/idea-{i + 1}.jpg"
+        credit = meta[i]["credit"] if i < len(meta) else ""
+        links = " ".join(f'<a class="btn" href="{esc(amazon(p["amazon_query"], tag))}" target="_blank" rel="sponsored nofollow noopener">{esc(p["name"])} on Amazon</a>' for p in x["picks"])
+        ideas += (f'<section class="idea" id="idea-{i + 1}"><h2>{i + 1}. {esc(x["title"])}</h2>'
+                  f'<figure><img src="{img}" alt="{esc(x["title"])}" loading="lazy"><figcaption>{esc(credit)}</figcaption></figure>'
+                  f'<p>{esc(x["text"])}</p><p class="shop"><span>Get the look:</span> {links}</p></section>')
+    shop = "".join(f'<li><a href="{esc(amazon(p["amazon_query"], tag))}" target="_blank" rel="sponsored nofollow noopener">{esc(p["name"])}</a> <small>{esc(p["tier"])}</small></li>' for p in g["picks"])
+    faq = "".join(f'<details><summary>{esc(f["q"])}</summary><p>{esc(f["a"])}</p></details>' for f in g["faq"])
+    faq_ld = json.dumps({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+        {"@type": "Question", "name": f["q"], "acceptedAnswer": {"@type": "Answer", "text": f["a"]}} for f in g["faq"]]})
+    related = [x for x in data["guides"] if x["board"] == g["board"] and x["slug"] != g["slug"]][:3]
+    body = f"""
+<p class="note">This guide contains affiliate links. If you buy through them we may earn a small commission at no extra cost to you. {esc(DISCLOSURE)}</p>
+<p class="kicker">{esc(g['kicker'])}</p><h1>{esc(g['seo_title'])}</h1>
+<div class="hero"><img src="/img/{g['slug']}.jpg" alt="{esc(g['short'])} inspiration" loading="eager"></div>
+<p class="credit">{esc(photos[g['slug']][0]['credit'])}</p>
+<p class="story">{esc(g['story'])}</p><p>{esc(g['intro'])}</p>
+<div class="checklist"><h2>Dark academia nook essentials</h2><ul>{check}</ul></div>
+<nav class="toc"><strong>The {len(g['ideas'])} ideas</strong><ol>{toc}</ol></nav>
+{ideas}
+<h2>How much space you need</h2><p class="tip">{esc(g['sizing'])}</p>
+<h2>Shop the whole look</h2><ul class="shoplist">{shop}</ul>
+<h2>Questions</h2><div class="faq">{faq}</div>
+<h2>More nook ideas</h2><div class="grid">{''.join(card(x) for x in related)}</div>
+<script type="application/ld+json">{faq_ld}</script>"""
+    desc = f"{len(g['ideas'])} {g['short'].lower()} ideas, from dark walls and leather chairs to brass lamps and tartan throws, with an essentials checklist."
+    return page(f"{g['seo_title']} | {data['brand']}", desc, body, data, page_path(g), f"/img/{g['slug']}.jpg")
+
+
+def redirect_page(to):
+    return f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Moved</title>
+<link rel="canonical" href="{to}"><meta http-equiv="refresh" content="0; url={to}"><meta name="robots" content="noindex">
+<script>location.replace("{to}" + location.hash)</script></head><body><a href="{to}">Continue</a></body></html>
+'''
+
+
 def guide_page(g, data, photos, tag):
+    if g.get("version") == 3:
+        return guide_page_v3(g, data, photos, tag)
     if g.get("version") == 2:
         return guide_page_v2(g, data, photos, tag)
     credit = photos[g["slug"]][0]["credit"]
@@ -289,7 +376,7 @@ def guide_page(g, data, photos, tag):
 
 
 def card(g):
-    return (f'<a class="card" href="/guides/{g["slug"]}/"><img src="/img/{g["slug"]}.jpg" alt="" loading="lazy">'
+    return (f'<a class="card" href="{page_path(g)}"><img src="/img/{g["slug"]}.jpg" alt="" loading="lazy">'
             f'<div><small>{esc(g["kicker"])}</small><strong>{esc(g["title"])}</strong></div></a>')
 
 
@@ -324,7 +411,7 @@ def feeds(data, sched, today, photos):
             img = f"https://{domain}/pins/{g['slug']}-{d + 1}.jpg"
             pub = format_datetime(datetime.combine(s["date"], datetime.min.time(), tz).replace(hour=8 + 4 * d % 12))
             desc = f"{g['story']} See the 5 picks to create it."
-            items.append(f"""<item><title>{esc(title)}</title><link>https://{domain}/guides/{g['slug']}/</link>
+            items.append(f"""<item><title>{esc(title)}</title><link>https://{domain}{page_path(g)}</link>
 <guid isPermaLink="false">{g['slug']}-{d + 1}</guid><pubDate>{pub}</pubDate>
 <description>{esc(desc)}</description><enclosure url="{img}" type="image/jpeg" length="0"/>
 <media:content url="{img}" medium="image" type="image/jpeg"/></item>""")
@@ -350,9 +437,13 @@ def main():
     (DOCS / "style.css").write_text(CSS.strip() + "\n")
     (DOCS / "index.html").write_text(home(data))
     for g in data["guides"]:
-        p = DOCS / "guides" / g["slug"]
+        p = DOCS / page_path(g).strip("/")
         p.mkdir(parents=True, exist_ok=True)
         (p / "index.html").write_text(guide_page(g, data, photos, tag))
+        if page_path(g) != f"/guides/{g['slug']}/":
+            old = DOCS / "guides" / g["slug"]
+            old.mkdir(parents=True, exist_ok=True)
+            (old / "index.html").write_text(redirect_page(page_path(g)))
     for path, title, text in [
         ("disclosure", "Affiliate disclosure", f"<p>{esc(data['brand'])} is a participant in the Amazon Services LLC Associates Program, an affiliate advertising program designed to provide a means for sites to earn advertising fees by advertising and linking to Amazon.com. {esc(DISCLOSURE)}</p><p>Some links on this site are affiliate links. If you buy through them we may earn a small commission at no extra cost to you. We only suggest the kinds of products we'd put in our own reading nooks.</p>"),
         ("privacy", "Privacy", "<p>This site doesn't use accounts, forms or its own tracking cookies. Shops we link to, such as Amazon, use their own cookies to record affiliate referrals; their privacy policies apply once you leave this site. Fonts are loaded from Google Fonts.</p>"),
@@ -362,7 +453,7 @@ def main():
 
     sched = schedule(data)
     feeds(data, sched, today, photos)
-    urls = ["/"] + [f"/guides/{g['slug']}/" for g in data["guides"]]
+    urls = ["/"] + [page_path(g) for g in data["guides"]]
     (DOCS / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
                                       + "".join(f"<url><loc>https://{data['domain']}{u}</loc></url>" for u in urls) + "</urlset>\n")
     (DOCS / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: https://{data['domain']}/sitemap.xml\n")

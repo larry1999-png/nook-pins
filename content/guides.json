@@ -67,8 +67,8 @@
           "amazon_query": "faux leather club chair brown"
         }
       ],
-      "version": 2,
-      "intro": "Dark academia is the look of an old university library: deep colours, worn leather, warm brass light and more books than shelf space. It suits a corner, a box room or a whole den, and it works best in winter, when the lamps go on at four.",
+      "version": 3,
+      "intro": "Dark academia is the look of an old university library: deep colours, worn leather, warm brass light and more books than shelf space. You don't need a whole room. These 12 ideas work in a corner, a box room or a full den, and most of them are renter-friendly.",
       "steps": [
         {
           "title": "Go dark behind the chair",
@@ -100,6 +100,162 @@
         {
           "q": "How small can a reading nook be?",
           "a": "A corner about 5 feet square fits a chair, a lamp and a stack of books. That's all a nook needs."
+        }
+      ],
+      "path": "/dark-academia-reading-nook-ideas/",
+      "seo_title": "12 Dark Academia Reading Nook Ideas for a Moody Library Corner",
+      "checklist": [
+        "A deep, comfortable chair (leather or velvet)",
+        "Warm, low light: 2700K bulbs, never the big ceiling light",
+        "A dark backdrop: green, oxblood, navy or dark wood",
+        "Books on show, stacked as well as upright",
+        "Heavy textiles: tartan, wool, a worn-looking rug",
+        "One or two old-world objects: a globe, brass, a painting"
+      ],
+      "ideas": [
+        {
+          "title": "Paint one wall forest green",
+          "text": "A deep green wall behind the chair does most of the work. It makes the space feel enclosed and old-fashioned, and leather and brass glow against it. Renting? Dark peel-and-stick wallpaper gives the same effect and peels off when you leave.",
+          "pexels_query": "dark green wall interior",
+          "picks": [
+            {
+              "name": "Dark green peel-and-stick wallpaper",
+              "amazon_query": "dark green peel and stick wallpaper"
+            }
+          ]
+        },
+        {
+          "title": "Make a leather chair the centrepiece",
+          "text": "Everything else in the nook is built around one deep chair. A brown leather or faux-leather club chair with rolled arms looks like it's been in a college library for fifty years, even when it arrived last week.",
+          "pexels_query": "leather armchair library",
+          "picks": [
+            {
+              "name": "Faux leather club chair",
+              "amazon_query": "faux leather club chair brown"
+            }
+          ]
+        },
+        {
+          "title": "Light it like a library",
+          "text": "Swap the ceiling light for low, warm pools of light. A brass swing-arm lamp over the chair and a green banker's lamp on a side table are the two classics, both with 2700K bulbs.",
+          "pexels_query": "brass lamp dark room",
+          "picks": [
+            {
+              "name": "Brass swing-arm wall lamp (plug-in)",
+              "amazon_query": "brass swing arm wall lamp plug in"
+            },
+            {
+              "name": "Green banker's lamp",
+              "amazon_query": "green bankers lamp"
+            }
+          ]
+        },
+        {
+          "title": "Stack books sideways as well as upright",
+          "text": "Library shelves are never perfectly neat. Lay some books flat in piles of three or four, then use the piles as bookends or as a stand for a candle.",
+          "pexels_query": "stacked old books",
+          "picks": [
+            {
+              "name": "Vintage-look wooden bookends",
+              "amazon_query": "vintage wooden bookends"
+            }
+          ]
+        },
+        {
+          "title": "Add a globe and an old map",
+          "text": "An antique-style globe on the side table and a framed vintage map on the wall instantly read as a study.",
+          "pexels_query": "antique globe",
+          "picks": [
+            {
+              "name": "Antique-style desk globe",
+              "amazon_query": "antique style desk globe"
+            },
+            {
+              "name": "Vintage map print",
+              "amazon_query": "vintage world map print framed"
+            }
+          ]
+        },
+        {
+          "title": "Throw tartan over the arm",
+          "text": "Heavy wool textures soften all the dark wood and leather. A tartan or plaid throw folded over the chair arm is the dark academia signature.",
+          "pexels_query": "plaid blanket chair",
+          "picks": [
+            {
+              "name": "Tartan throw blanket",
+              "amazon_query": "tartan plaid throw blanket green"
+            }
+          ]
+        },
+        {
+          "title": "Use candlelight (the safe kind)",
+          "text": "Candles make the nook feel like a late-night study session. Use flameless LED tapers near books: same flicker, no risk.",
+          "pexels_query": "candles books dark",
+          "picks": [
+            {
+              "name": "Flameless LED taper candles",
+              "amazon_query": "flameless led taper candles remote"
+            }
+          ]
+        },
+        {
+          "title": "Hang a small gallery of old paintings",
+          "text": "Oil-painting style prints, botanical studies or portraits in gold frames, hung close together, finish the walls.",
+          "pexels_query": "vintage paintings wall",
+          "picks": [
+            {
+              "name": "Vintage oil painting print set",
+              "amazon_query": "vintage oil painting prints set"
+            }
+          ]
+        },
+        {
+          "title": "Squeeze in a small writing desk",
+          "text": "If there's room, a little wooden writing desk beside the chair turns a reading nook into a study for journalling and letter writing.",
+          "pexels_query": "vintage writing desk",
+          "picks": [
+            {
+              "name": "Small wooden writing desk",
+              "amazon_query": "small wooden writing desk vintage"
+            }
+          ]
+        },
+        {
+          "title": "Ground it with a Persian-style rug",
+          "text": "A faded, Persian-style rug in reds and blues makes the corner feel lived in and warms bare floorboards.",
+          "pexels_query": "persian rug room",
+          "picks": [
+            {
+              "name": "Vintage Persian-style rug",
+              "amazon_query": "vintage persian style area rug"
+            }
+          ]
+        },
+        {
+          "title": "Choose dark wood shelving",
+          "text": "Dark wood bookcases or a ladder shelf keep the books as part of the décor rather than storage.",
+          "pexels_query": "dark wood bookshelf",
+          "picks": [
+            {
+              "name": "Dark wood bookcase",
+              "amazon_query": "dark wood bookcase"
+            }
+          ]
+        },
+        {
+          "title": "Finish with brass and glass details",
+          "text": "Small curiosities make the nook personal: a brass magnifying glass, an hourglass or an old-style inkwell on the shelf.",
+          "pexels_query": "brass decor desk",
+          "picks": [
+            {
+              "name": "Brass magnifying glass",
+              "amazon_query": "brass magnifying glass decor"
+            },
+            {
+              "name": "Vintage hourglass",
+              "amazon_query": "vintage hourglass decor"
+            }
+          ]
         }
       ]
     },
