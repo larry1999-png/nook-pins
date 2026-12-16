@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+<circle cx="200" cy="200" r="200" fill="#965c3e"/><circle cx="200" cy="200" r="182" fill="none" stroke="#faf5ec" stroke-width="5"/>
+<path d="M118 262 V168 A82 82 0 0 1 282 168 V262" fill="none" stroke="#faf5ec" stroke-width="8"/>
+<path d="M134 262 V172 A66 66 0 0 1 266 172 V262 Z" fill="#faf5ec"/>
+<path d="M200 106 V262 M134 190 H266" stroke="#965c3e" stroke-width="4" opacity=".22"/>
+<text x="200" y="232" text-anchor="middle" font-family="PF" font-size="104" font-weight="700" fill="#965c3e">N</text>
+<rect x="104" y="262" width="192" height="9" rx="4.5" fill="#2b241f"/>
+<text x="200" y="318" text-anchor="middle" font-family="IN" font-size="19" letter-spacing="6" font-weight="600" fill="#faf5ec">READING NOOK</text></svg>

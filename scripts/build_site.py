@@ -210,7 +210,7 @@ a{color:var(--accent)}img{max-width:100%;display:block}
 .wrap{max-width:760px;margin:0 auto;padding:0 20px}
 header{border-bottom:1px solid var(--line);background:#fff8}
 header .wrap{display:flex;justify-content:space-between;align-items:center;padding:14px 20px}
-.brand{font:600 24px 'Playfair Display',Georgia,serif;color:var(--ink);text-decoration:none}
+.brand{font:600 24px 'Playfair Display',Georgia,serif;color:var(--ink);text-decoration:none;display:flex;align-items:center;gap:10px}.brand img{width:40px;height:40px;border-radius:50%}
 nav a{margin-left:18px;color:var(--muted);text-decoration:none;font-size:15px}
 .note{font-size:13px;color:var(--muted);background:#f2e9dc;padding:8px 12px;border-radius:8px;margin:18px 0}
 .kicker{text-transform:uppercase;letter-spacing:.12em;font-size:13px;font-weight:600;color:var(--accent);margin:26px 0 4px}
@@ -266,8 +266,9 @@ def page(title, desc, body, data, path, image=None):
 <meta property="og:site_name" content="{esc(data['brand'])}">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon.png"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="stylesheet" href="/style.css"></head><body>
-<header><div class="wrap"><a class="brand" href="/">{esc(data['brand'])}</a>
+<header><div class="wrap"><a class="brand" href="/"><img src="/logo.png" alt="" width="40" height="40">{esc(data['brand'])}</a>
 <nav><a href="/#guides">Nook ideas</a><a href="/about/">About</a></nav></div></header>
 <main class="wrap">{body}</main>
 <footer><div class="wrap">{esc(data['brand'])} shares cozy reading nook ideas. {esc(DISCLOSURE)}
