@@ -4109,7 +4109,7 @@
         {
           "title": "Use a lantern",
           "text": "Soft light for the table.",
-          "pexels_query": "lantern balcony night",
+          "pexels_query": "candle lantern outdoor table",
           "picks": [
             {
               "name": "Solar lantern",
@@ -5154,7 +5154,7 @@
         {
           "title": "Add ocean art",
           "text": "A seascape print.",
-          "pexels_query": "ocean painting living room",
+          "pexels_query": "seascape art print wall",
           "picks": [
             {
               "name": "Ocean art prints",
