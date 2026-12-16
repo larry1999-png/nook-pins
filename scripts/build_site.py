@@ -400,9 +400,9 @@ def home(data):
         items = "".join(card(g) for g in data["guides"] if g["board"] == b)
         boards.append(f'<h2>{esc(b)}</h2><div class="grid">{items}</div>')
     body = f"""<p class="kicker">Cozy reading nook ideas</p><h1>A new reading nook idea for every reader and every space</h1>
-<p class="story">Dark academia corners, closet hideaways, window seats, reading tents for the kids and sheds at the bottom of the garden. Each guide has the idea, five picks to create it, and one styling tip.</p>
+<p class="story">Dark academia corners, closet hideaways, window seats, reading tents for the kids and sheds at the bottom of the garden. Each guide gives you around ten ideas to copy, the pieces that make it work, and answers to the questions people ask most.</p>
 <div id="guides">{''.join(boards)}</div>"""
-    return page(f"{data['brand']} | Cozy Reading Nook Ideas", "Cozy reading nook ideas for every reader and every space, with five picks to create each one.", body, data, "/")
+    return page(f"{data['brand']} | Cozy Reading Nook Ideas", "Cozy reading nook ideas for every reader and every space, with ten ideas and shopping picks in every guide.", body, data, "/")
 
 
 def simple(title, text, data, path):
