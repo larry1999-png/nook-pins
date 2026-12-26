@@ -13,6 +13,7 @@ import html
 import json
 import re
 import urllib.parse
+import hashlib
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -102,7 +103,7 @@ CSS = r"""
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:84px}
 body{margin:0;background:var(--parchment);color:var(--ink);font:18.5px/1.7 var(--text);-webkit-font-smoothing:antialiased}
 img{max-width:100%;display:block}a{color:var(--oxblood)}a:hover{color:var(--oxblood-2)}
-.wrap{max-width:1180px;margin:0 auto;padding:0 24px}.narrow{max-width:760px;margin:0 auto}
+.wrap{max-width:1360px;margin:0 auto;padding:0 32px}.wrap.wide{max-width:1880px}.narrow{max-width:760px;margin:0 auto}
 .eyebrow{font:600 12.5px/1 var(--text);letter-spacing:.2em;text-transform:uppercase;color:var(--brass)}
 h1,h2,h3,h4{font-family:var(--serif);color:var(--ink);line-height:1.15;margin:0}
 h1{font-size:clamp(34px,5vw,56px);font-weight:700}h2{font-size:clamp(27px,3.2vw,36px);font-weight:700}h3{font-size:22px;font-weight:600}
@@ -127,7 +128,7 @@ h1{font-size:clamp(34px,5vw,56px);font-weight:700}h2{font-size:clamp(27px,3.2vw,
 .hero{position:relative;min-height:min(86vh,720px);display:flex;align-items:flex-end;color:var(--parchment);overflow:hidden;background:var(--forest)}
 .hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,27,22,.35) 0%,rgba(18,27,22,.15) 40%,rgba(18,27,22,.92) 100%)}
 .hero .wrap{position:relative;z-index:2;padding-bottom:72px;width:100%}
-.hero h1{color:#fff;max-width:760px;margin:16px 0 18px}.hero p{max-width:600px;font-size:20px;color:#eadfc8;margin:0 0 30px}
+.hero h1{color:#fff;max-width:900px;margin:16px 0 18px;font-size:clamp(36px,4.4vw,80px)}.hero p{max-width:680px;font-size:clamp(18px,1.2vw,22px);color:#eadfc8;margin:0 0 30px}
 .hero .ctas{display:flex;gap:14px;flex-wrap:wrap}
 .stats{background:var(--forest-2);color:#e9dfca;border-top:1px solid rgba(184,149,90,.35)}
 .stats .wrap{display:flex;justify-content:center;gap:56px;padding:20px 24px;flex-wrap:wrap;font-size:15.5px}
@@ -141,11 +142,11 @@ h1{font-size:clamp(34px,5vw,56px);font-weight:700}h2{font-size:clamp(27px,3.2vw,
 .tabs{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:0 0 34px}
 .tab{font:600 15px/1 var(--text);background:transparent;border:1px solid var(--line);color:var(--ink);padding:12px 20px;border-radius:40px;cursor:pointer;transition:.15s}
 .tab:hover{border-color:var(--brass)}.tab[aria-selected=true]{background:var(--forest);border-color:var(--forest);color:var(--parchment)}
-.panel{display:grid;grid-template-columns:repeat(auto-fill,minmax(145px,1fr));gap:14px}.js .panel[hidden]{display:none}
-.tile{position:relative;aspect-ratio:3/4;border-radius:6px;overflow:hidden;text-decoration:none;color:#fff;background:var(--forest)}
+.panel{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:28px}.js .panel[hidden]{display:none}
+.tile{position:relative;aspect-ratio:3/4;border-radius:8px;overflow:hidden;text-decoration:none;color:#fff;background:var(--forest);outline:1px solid rgba(184,149,90,.55);outline-offset:5px}
 .tile img{width:100%;height:100%;object-fit:cover;transition:transform .5s}.tile:hover img{transform:scale(1.05)}
 .tile:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(18,27,22,.88))}
-.tile span{position:absolute;left:14px;right:14px;bottom:13px;z-index:2;font:600 17px/1.2 var(--serif)}
+.tile span{position:absolute;left:18px;right:18px;bottom:18px;z-index:2;font:600 clamp(19px,1.5vw,24px)/1.2 var(--serif)}.tile em{display:block;font:400 13.5px/1.4 var(--text);font-style:normal;color:var(--brass-2);margin-top:6px;letter-spacing:.04em}
 /* cards */
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:26px}
 .card{display:flex;flex-direction:column;text-decoration:none;color:var(--ink);background:var(--paper);border-radius:6px;overflow:hidden;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s}
@@ -242,6 +243,11 @@ footer .brand{margin-bottom:16px}
 .prod:hover{transform:translateY(-3px);box-shadow:var(--shadow)}.also:hover{transform:translateY(-3px)}
 .card .ph img,.tile img{transition:transform .9s cubic-bezier(.2,.7,.2,1)}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}.js .reveal{opacity:1;transform:none}}
+.js .tile.in,.js .feature .card.in{animation:float 7s ease-in-out infinite;animation-delay:var(--loop,0s)}
+@keyframes float{0%,100%{transform:translateY(0);outline-color:rgba(184,149,90,.45);box-shadow:0 0 0 rgba(214,189,140,0)}
+ 50%{transform:translateY(-7px);outline-color:rgba(214,189,140,1);box-shadow:0 18px 34px rgba(18,27,22,.22),0 0 22px rgba(214,189,140,.35)}}
+.tile:hover,.feature .card:hover{animation-play-state:paused}
+.feature .card{outline:1px solid rgba(184,149,90,.4);outline-offset:6px}
 /* responsive */
 @media(max-width:1000px){.gbody{grid-template-columns:1fr}.side{display:none}.feature{grid-template-columns:1fr 1fr}.feature .card:first-child{grid-column:span 2;grid-row:auto}.feature .card:first-child .ph{min-height:0;aspect-ratio:16/10}}
 @media(max-width:860px){
@@ -261,6 +267,8 @@ footer .brand{margin-bottom:16px}
 }
 """
 
+CSS_VERSION = hashlib.md5(CSS.encode()).hexdigest()[:8]
+
 JS = """<script>
 document.documentElement.classList.add('js');
 (function(){var b=document.querySelector('.burger'),m=document.querySelector('.menu');if(b)b.onclick=function(){m.classList.toggle('open');b.setAttribute('aria-expanded',m.classList.contains('open'))};
@@ -271,7 +279,7 @@ if(bar&&hero&&'IntersectionObserver'in window){var past=false,atShop=false,u=fun
 new IntersectionObserver(function(e){past=!e[0].isIntersecting;u()}).observe(hero);if(shop)new IntersectionObserver(function(e){atShop=e[0].isIntersecting;u()}).observe(shop)}
 var rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
 document.querySelectorAll('.sec-head,.grid,.feature,.panel:not([hidden]),.picks,.checklist,.idea,.also,.note,.faq,.band q,.prods').forEach(function(el){
- if(el.classList.contains('grid')||el.classList.contains('feature')||el.classList.contains('prods')||el.classList.contains('panel')){[].forEach.call(el.children,function(c,i){c.classList.add('reveal');c.style.setProperty('--d',(Math.min(i,6)*0.08)+'s')})}else el.classList.add('reveal')});
+ if(el.classList.contains('grid')||el.classList.contains('feature')||el.classList.contains('prods')||el.classList.contains('panel')){[].forEach.call(el.children,function(c,i){c.classList.add('reveal');c.style.setProperty('--d',(Math.min(i,6)*0.08)+'s');c.style.setProperty('--loop',(1+i*0.9)+'s')})}else el.classList.add('reveal')});
 var io='IntersectionObserver'in window?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'}):null;
 document.querySelectorAll('.reveal').forEach(function(el){io?io.observe(el):el.classList.add('in')});
 document.querySelectorAll('[data-tabs] .tab').forEach(function(t){t.addEventListener('click',function(){document.querySelectorAll('.panel:not([hidden]) .reveal').forEach(function(x){x.classList.add('in')})})});
@@ -308,7 +316,7 @@ def page(title, desc, body, data, path, image=None, ld=None, og_type="website", 
 <meta property="og:site_name" content="{esc(data['brand'])}"><meta name="twitter:card" content="summary_large_image">
 {FONTS}
 <link rel="icon" type="image/png" sizes="48x48" href="/favicon.png"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="stylesheet" href="/style.css?v=2">{lds}</head><body>
+<link rel="stylesheet" href="/style.css?v={CSS_VERSION}">{lds}</head><body>
 {'<div class="progress"></div>' if progress else ''}
 <header class="top"><div class="wrap"><a class="brand" href="/">{emblem()}<span><b>{esc(data['brand'])}</b><small>Cozy reading nook ideas</small></span></a>
 <button class="burger" aria-expanded="false" aria-label="Menu">Menu</button><nav class="menu">{nav_links()}</nav></div></header>
@@ -340,7 +348,7 @@ def card(g, blurb=True):
 
 def tile(g):
     return (f'<a class="tile" href="{page_path(g)}"><img src="/img/{g["slug"]}.jpg" alt="" loading="lazy">'
-            f'<span>{esc(g["short"])}</span></a>')
+            f'<span>{esc(g["short"])}<em>{len(g.get("ideas") or [])} ideas &rarr;</em></span></a>')
 
 
 def tier_class(t):
@@ -414,12 +422,12 @@ def home(data):
 </div></section>
 <div class="stats"><div class="wrap"><span><b data-count="{len(guides)}">{len(guides)}</b>nook guides</span><span><b><span data-count="{n_ideas}">{n_ideas}</span>+</b>ideas to copy</span><span><b>&#10003;</b>renter-friendly picks</span></div></div>
 
-<section class="sec" id="find"><div class="wrap" data-tabs>
+<section class="sec" id="find"><div class="wrap wide" data-tabs>
 <div class="sec-head"><p class="rule eyebrow">Start here</p><h2>What kind of nook are you dreaming of?</h2><p>Pick a starting point. Every tile opens a full guide.</p></div>
 <div class="tabs" role="tablist">{tabs}</div>{panels}
 </div></section>
 
-<section class="sec alt" id="loved"><div class="wrap">
+<section class="sec alt" id="loved"><div class="wrap wide">
 <div class="sec-head"><p class="rule eyebrow">Most loved</p><h2>The nooks readers are saving right now</h2></div>
 <div class="feature">{''.join(card(g) for g in featured)}</div></div></section>
 
