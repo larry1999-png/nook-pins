@@ -100,7 +100,7 @@ CSS = r"""
  --serif:'Playfair Display',Georgia,serif;--text:'Source Serif 4',Georgia,serif;
  --shadow:0 1px 2px rgba(36,30,25,.06),0 8px 24px rgba(36,30,25,.08);
 }
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:84px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:84px;overflow-x:clip}body{overflow-x:clip}
 body{margin:0;background:var(--parchment);color:var(--ink);font:18.5px/1.7 var(--text);-webkit-font-smoothing:antialiased}
 img{max-width:100%;display:block}a{color:var(--oxblood)}a:hover{color:var(--oxblood-2)}
 .wrap{max-width:1360px;margin:0 auto;padding:0 32px}.wrap.wide{max-width:1880px}.narrow{max-width:760px;margin:0 auto}
@@ -186,7 +186,7 @@ h1{font-size:clamp(34px,5vw,56px);font-weight:700}h2{font-size:clamp(27px,3.2vw,
 .disc{font-size:14px;color:var(--muted);border-bottom:1px solid var(--line);padding:14px 0;margin:0}
 /* guide body */
 .gbody{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:60px;padding-top:46px}
-.gmain>p{margin:0 0 20px}.gmain h2{margin:58px 0 18px}
+.gmain{min-width:0}.gmain>p{margin:0 0 20px}.gmain h2{margin:58px 0 18px}
 .side{position:sticky;top:96px;align-self:start}
 .side .box{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:20px 22px}
 .side h4{font-size:18px;margin:0 0 10px}.side ol{margin:0;padding-left:20px;font-size:15px;line-height:1.55}.side li{margin:6px 0}
@@ -318,8 +318,24 @@ footer .brand{margin-bottom:16px}
 }
 .mistakes{list-style:none;padding:0;margin:0 0 10px}.mistakes li{position:relative;padding:12px 0 12px 34px;border-bottom:1px solid var(--line)}
 .mistakes li:before{content:"\2715";position:absolute;left:4px;top:12px;color:var(--oxblood);font-weight:700}
+@media(max-width:700px){
+ .tier{font-size:12px}.card small,.also small{font-size:12.5px}.credit,.ghero figcaption{font-size:13px}
+ .jump a,.tab,.getlook a,.chip{min-height:42px;display:inline-flex;align-items:center}
+ .see{padding:12px 0;display:inline-block}.pinsave{padding:13px 16px}
+ .crumbs{font-size:15px}.crumbs a{padding:8px 0;display:inline-block}
+}
+.cats-h{display:none}
+@media(max-width:700px){
+ .stats .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:18px 12px}
+ .stat{flex-direction:column;justify-content:center;padding:12px 6px!important;gap:8px!important;text-align:center}
+ .stat .lbl{font-size:12.5px!important;line-height:1.3}.flap{gap:3px}.ft{width:21px!important;height:30px!important;font-size:18px!important}
+ #find{display:none}.cats-h{display:flex;margin-bottom:14px}
+ .ctas{gap:10px}.ctas .btn{padding:13px 16px;font-size:14px}
+ .rail .card .ph,.feature.rail .card:first-child .ph{aspect-ratio:4/3!important}.rail .card strong{font-size:18px}.rail .card .tx{padding:12px 14px 14px}
+ .sec{padding:44px 0}.sec-head{margin-bottom:22px}.band{padding:52px 20px}.feature .card:first-child strong{font-size:18px!important}
+}
 /* responsive */
-@media(max-width:1000px){.gbody{grid-template-columns:1fr}.side{display:none}.feature{grid-template-columns:1fr 1fr}.feature .card:first-child{grid-column:span 2;grid-row:auto}.feature .card:first-child .ph{min-height:0;aspect-ratio:16/10}}
+@media(max-width:1000px){.gbody{grid-template-columns:minmax(0,1fr)}.side{display:none}.feature{grid-template-columns:1fr 1fr}.feature .card:first-child{grid-column:span 2;grid-row:auto}.feature .card:first-child .ph{min-height:0;aspect-ratio:16/10}}
 @media(max-width:860px){
  .menu{display:none;position:absolute;top:70px;left:0;right:0;background:var(--forest);flex-direction:column;gap:0;padding:6px 24px 18px;border-bottom:1px solid #0e1612}
  .menu.open{display:flex}.menu a{padding:13px 0;border-bottom:1px solid var(--forest-3)}
@@ -538,10 +554,10 @@ def home(data):
 <h1>Find the reading nook you'll never want to leave</h1>
 <p>Dark academia corners, closet hideaways, window seats and reading tents. Every guide gives you the ideas to copy and the pieces that make them work.</p>
 <a class="hsearch" href="#" role="button"><span>Search {len(guides)} nook guides...</span><b>Search</b></a>
-<div class="ctas"><a class="btn btn-brass" href="#find">Find your nook <span class="arrow"></span></a><a class="btn btn-ghost" href="#loved">Most-loved ideas</a></div>
+<div class="ctas"><a class="btn btn-brass" href="#cats">Find your nook <span class="arrow"></span></a><a class="btn btn-ghost" href="#loved">Most-loved ideas</a></div>
 </div></section>
 <div class="stats"><div class="wrap"><div class="stat"><span class="flap" data-flap="{len(guides)}">{len(guides)}</span><span class="lbl">nook guides</span></div><div class="stat"><span class="flap" data-flap="{n_ideas}+">{n_ideas}+</span><span class="lbl">ideas to copy</span></div><div class="stat"><span class="flap" data-flap="&#10003;">&#10003;</span><span class="lbl">renter-friendly picks</span></div></div></div>
-<section class="catstrip"><div class="wrap wide"><div class="cats rail">{''.join(f'<a class="oc" href="{hub_path(b)}"><img src="{hub_img(data, b)}" alt="" loading="lazy"><span>{esc(HUBS[b][0])}<em>{sum(1 for g in guides if g["board"] == b)} guides</em></span></a>' for b in HUB_ORDER)}</div></div></section>
+<section class="catstrip" id="cats"><div class="wrap wide"><p class="rule eyebrow cats-h">Browse by category</p><div class="cats rail">{''.join(f'<a class="oc" href="{hub_path(b)}"><img src="{hub_img(data, b)}" alt="" loading="lazy"><span>{esc(HUBS[b][0])}<em>{sum(1 for g in guides if g["board"] == b)} guides</em></span></a>' for b in HUB_ORDER)}</div></div></section>
 
 <section class="sec" id="find"><div class="wrap wide" data-tabs>
 <div class="sec-head"><p class="rule eyebrow">Start here</p><h2>What kind of nook are you dreaming of?</h2><p>Pick a starting point. Every tile opens a full guide.</p></div>
