@@ -8,10 +8,10 @@
     "src": "https://images.pexels.com/photos/6198655/pexels-photo-6198655.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
    },
    "2": {
-    "id": 28197797,
-    "photographer": "Dmitry Zvolskiy",
-    "url": "https://www.pexels.com/photo/aesthetic-interior-with-glass-wall-28197797/",
-    "src": "https://images.pexels.com/photos/28197797/pexels-photo-28197797.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    "id": 30710413,
+    "photographer": "Mehtap Değirmenci Demir",
+    "url": "https://www.pexels.com/photo/cozy-reading-nook-with-armchair-and-bookshelf-30710413/",
+    "src": "https://images.pexels.com/photos/30710413/pexels-photo-30710413.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
    },
    "3": {
     "id": 40501976,
@@ -1178,16 +1178,16 @@
  "fantasy": {
   "pins": {
    "2": {
-    "id": 3922111,
-    "photographer": "Ferdinand Studio",
-    "url": "https://www.pexels.com/photo/woman-in-a-costume-reading-a-book-3922111/",
-    "src": "https://images.pexels.com/photos/3922111/pexels-photo-3922111.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
-   },
-   "3": {
     "id": 18160122,
     "photographer": "V Marin",
     "url": "https://www.pexels.com/photo/bride-in-wedding-dress-sitting-at-table-in-dark-room-18160122/",
     "src": "https://images.pexels.com/photos/18160122/pexels-photo-18160122.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   },
+   "3": {
+    "id": 3922111,
+    "photographer": "Ferdinand Studio",
+    "url": "https://www.pexels.com/photo/woman-in-a-costume-reading-a-book-3922111/",
+    "src": "https://images.pexels.com/photos/3922111/pexels-photo-3922111.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
    }
   }
  },
@@ -1208,6 +1208,26 @@
     "photographer": "Saliha  Sevim",
     "url": "https://www.pexels.com/photo/lighted-candles-by-the-window-10829021/",
     "src": "https://images.pexels.com/photos/10829021/pexels-photo-10829021.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   }
+  },
+  "ideas": {
+   "7": {
+    "id": 29508374,
+    "photographer": "Bahram BP",
+    "url": "https://www.pexels.com/photo/cozy-modern-armchair-in-minimalist-living-room-29508374/",
+    "src": "https://images.pexels.com/photos/29508374/pexels-photo-29508374.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   },
+   "4": {
+    "id": 4802775,
+    "photographer": "Leonardo Pavão",
+    "url": "https://www.pexels.com/photo/woman-in-white-long-sleeve-shirt-looking-out-the-window-4802775/",
+    "src": "https://images.pexels.com/photos/4802775/pexels-photo-4802775.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   },
+   "9": {
+    "id": 4790471,
+    "photographer": "Anete Lusina",
+    "url": "https://www.pexels.com/photo/burning-candle-in-bowl-on-windowsill-in-evening-4790471/",
+    "src": "https://images.pexels.com/photos/4790471/pexels-photo-4790471.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
    }
   }
  },
@@ -1244,6 +1264,718 @@
     "photographer": "cottonbro studio",
     "url": "https://www.pexels.com/photo/a-girl-in-yellow-shirt-reading-a-book-7128175/",
     "src": "https://images.pexels.com/photos/7128175/pexels-photo-7128175.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   }
+  },
+  "ideas": {
+   "1": {
+    "id": 6209069,
+    "photographer": "cottonbro studio",
+    "url": "https://www.pexels.com/photo/a-girl-sitting-on-a-yellow-bean-bag-chair-while-smiling-6209069/",
+    "src": "https://images.pexels.com/photos/6209069/pexels-photo-6209069.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   }
+  }
+ },
+ "sunroom": {
+  "pins": {
+   "3": {
+    "id": 28865272,
+    "photographer": "Natalia S",
+    "url": "https://www.pexels.com/photo/cozy-indoor-garden-with-elegant-vintage-furniture-28865272/",
+    "src": "https://images.pexels.com/photos/28865272/pexels-photo-28865272.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   }
+  },
+  "ideas": {
+   "10": {
+    "id": 20780451,
+    "photographer": "butfirstcaphesuada",
+    "url": "https://www.pexels.com/photo/fan-and-plant-table-by-window-20780451/",
+    "src": "https://images.pexels.com/photos/20780451/pexels-photo-20780451.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   }
+  }
+ },
+ "under-stairs": {
+  "pins": {
+   "2": {
+    "id": 1565245,
+    "photographer": "Vika Glitter",
+    "url": "https://www.pexels.com/photo/book-lots-on-wooden-shelf-1565245/",
+    "src": "https://images.pexels.com/photos/1565245/pexels-photo-1565245.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   },
+   "3": {
+    "id": 39613591,
+    "photographer": "Sóc Năng Động",
+    "url": "https://www.pexels.com/photo/cozy-wooden-staircase-in-home-library-39613591/",
+    "src": "https://images.pexels.com/photos/39613591/pexels-photo-39613591.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   }
+  }
+ },
+ "japandi": {
+  "pins": {
+   "3": {
+    "id": 8251248,
+    "photographer": "PNW Production",
+    "url": "https://www.pexels.com/photo/brown-wooden-cabinet-beside-white-wall-8251248/",
+    "src": "https://images.pexels.com/photos/8251248/pexels-photo-8251248.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   }
+  },
+  "ideas": {
+   "2": {
+    "id": 33617649,
+    "photographer": "Sóc Năng Động",
+    "url": "https://www.pexels.com/photo/elegant-paper-lantern-in-warm-interior-setting-33617649/",
+    "src": "https://images.pexels.com/photos/33617649/pexels-photo-33617649.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   }
+  }
+ },
+ "classics": {
+  "pins": {
+   "3": {
+    "id": 16079131,
+    "photographer": "Josh Withers",
+    "url": "https://www.pexels.com/photo/a-bookcase-in-a-room-16079131/",
+    "src": "https://images.pexels.com/photos/16079131/pexels-photo-16079131.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   }
+  }
+ },
+ "reading-shed": {
+  "pins": {
+   "2": {
+    "id": 10688245,
+    "photographer": "Neslihan Ercan",
+    "url": "https://www.pexels.com/photo/a-wooden-house-near-the-trees-10688245/",
+    "src": "https://images.pexels.com/photos/10688245/pexels-photo-10688245.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   },
+   "3": {
+    "id": 33363961,
+    "photographer": "Hala O",
+    "url": "https://www.pexels.com/photo/rustic-garden-shed-with-tools-and-vegetation-33363961/",
+    "src": "https://images.pexels.com/photos/33363961/pexels-photo-33363961.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   }
+  },
+  "ideas": {
+   "3": {
+    "id": 35483160,
+    "photographer": "🇻🇳🇻🇳 Việt Anh Nguyễn 🇻🇳🇻🇳",
+    "url": "https://www.pexels.com/photo/cozy-rustic-living-room-with-festive-decor-35483160/",
+    "src": "https://images.pexels.com/photos/35483160/pexels-photo-35483160.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   },
+   "4": {
+    "id": 37894249,
+    "photographer": "Onur",
+    "url": "https://www.pexels.com/photo/colorful-vintage-patterned-rugs-displayed-outdoors-37894249/",
+    "src": "https://images.pexels.com/photos/37894249/pexels-photo-37894249.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   },
+   "9": {
+    "id": 18842943,
+    "photographer": "Elina Volkova",
+    "url": "https://www.pexels.com/photo/pitcher-and-cups-on-table-18842943/",
+    "src": "https://images.pexels.com/photos/18842943/pexels-photo-18842943.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   }
+  }
+ },
+ "poetry": {
+  "pins": {
+   "2": {
+    "id": 25182688,
+    "photographer": "Rahime Gül",
+    "url": "https://www.pexels.com/photo/coffee-cup-near-book-25182688/",
+    "src": "https://images.pexels.com/photos/25182688/pexels-photo-25182688.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   }
+  },
+  "ideas": {
+   "5": {
+    "id": 6789634,
+    "photographer": "cottonbro studio",
+    "url": "https://www.pexels.com/photo/a-desk-lamp-beside-an-indoor-plant-6789634/",
+    "src": "https://images.pexels.com/photos/6789634/pexels-photo-6789634.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   }
+  }
+ },
+ "balcony": {
+  "pins": {
+   "2": {
+    "id": 37267794,
+    "photographer": "Lydia Griva",
+    "url": "https://www.pexels.com/photo/cozy-patio-with-hammock-and-wicker-chair-37267794/",
+    "src": "https://images.pexels.com/photos/37267794/pexels-photo-37267794.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   },
+   "3": {
+    "id": 37548082,
+    "photographer": "Hert Niks",
+    "url": "https://www.pexels.com/photo/cozy-balcony-with-plants-and-decor-in-turku-37548082/",
+    "src": "https://images.pexels.com/photos/37548082/pexels-photo-37548082.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   }
+  },
+  "ideas": {
+   "2": {
+    "id": 37587583,
+    "photographer": "mouad simou",
+    "url": "https://www.pexels.com/photo/colorful-moroccan-terrace-with-mountain-view-37587583/",
+    "src": "https://images.pexels.com/photos/37587583/pexels-photo-37587583.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   },
+   "4": {
+    "id": 4881659,
+    "photographer": "cottonbro studio",
+    "url": "https://www.pexels.com/photo/lighted-string-lights-during-night-time-4881659/",
+    "src": "https://images.pexels.com/photos/4881659/pexels-photo-4881659.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   },
+   "9": {
+    "id": 12860984,
+    "photographer": "Sam Jotham Sutharson",
+    "url": "https://www.pexels.com/photo/close-up-shot-of-dusty-small-chests-12860984/",
+    "src": "https://images.pexels.com/photos/12860984/pexels-photo-12860984.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   }
+  }
+ },
+ "cookbook": {
+  "pins": {
+   "2": {
+    "id": 8715587,
+    "photographer": "Katya Wolf",
+    "url": "https://www.pexels.com/photo/a-woman-writing-on-black-notebook-8715587/",
+    "src": "https://images.pexels.com/photos/8715587/pexels-photo-8715587.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   }
+  }
+ },
+ "apartment": {
+  "pins": {
+   "2": {
+    "id": 28097533,
+    "photographer": "tiago alves",
+    "url": "https://www.pexels.com/photo/a-living-room-with-a-chair-bookshelf-and-a-plant-28097533/",
+    "src": "https://images.pexels.com/photos/28097533/pexels-photo-28097533.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   }
+  },
+  "ideas": {
+   "5": {
+    "id": 18858733,
+    "photographer": "Fritz Jaspers",
+    "url": "https://www.pexels.com/photo/fireplace-in-a-cozy-living-room-18858733/",
+    "src": "https://images.pexels.com/photos/18858733/pexels-photo-18858733.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   },
+   "6": {
+    "id": 6947285,
+    "photographer": "Max Vakhtbovych",
+    "url": "https://www.pexels.com/photo/modern-room-interior-with-furniture-and-tv-set-6947285/",
+    "src": "https://images.pexels.com/photos/6947285/pexels-photo-6947285.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   },
+   "8": {
+    "id": 4968355,
+    "photographer": "kaboompics",
+    "url": "https://www.pexels.com/photo/macbook-air-on-brown-wooden-table-and-notebook-on-gray-couch-4968355/",
+    "src": "https://images.pexels.com/photos/4968355/pexels-photo-4968355.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   },
+   "10": {
+    "id": 14751277,
+    "photographer": "Anna Tarazevich",
+    "url": "https://www.pexels.com/photo/young-woman-reading-a-book-on-the-living-room-14751277/",
+    "src": "https://images.pexels.com/photos/14751277/pexels-photo-14751277.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   }
+  }
+ },
+ "budget": {
+  "pins": {
+   "2": {
+    "id": 7703300,
+    "photographer": "cottonbro studio",
+    "url": "https://www.pexels.com/photo/brown-towel-on-black-chair-7703300/",
+    "src": "https://images.pexels.com/photos/7703300/pexels-photo-7703300.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   }
+  },
+  "ideas": {
+   "2": {
+    "id": 41142421,
+    "photographer": "rumeysabostan_ pürmelâl",
+    "url": "https://www.pexels.com/photo/cozy-reading-nook-with-book-and-coffee-41142421/",
+    "src": "https://images.pexels.com/photos/41142421/pexels-photo-41142421.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   },
+   "5": {
+    "id": 6370032,
+    "photographer": "Skylar Kang",
+    "url": "https://www.pexels.com/photo/stack-of-magazines-placed-on-wooden-crate-6370032/",
+    "src": "https://images.pexels.com/photos/6370032/pexels-photo-6370032.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   },
+   "9": {
+    "id": 8123130,
+    "photographer": "Faruk Tokluoğlu",
+    "url": "https://www.pexels.com/photo/wooden-sofa-chairs-inside-a-room-8123130/",
+    "src": "https://images.pexels.com/photos/8123130/pexels-photo-8123130.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   }
+  }
+ },
+ "gothic": {
+  "pins": {
+   "2": {
+    "id": 13423716,
+    "photographer": "Noe De Angelis",
+    "url": "https://www.pexels.com/photo/candle-holder-on-a-wooden-table-top-13423716/",
+    "src": "https://images.pexels.com/photos/13423716/pexels-photo-13423716.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   }
+  },
+  "ideas": {
+   "2": {
+    "id": 39966133,
+    "photographer": "Yasin Onuş",
+    "url": "https://www.pexels.com/photo/elegant-armchairs-in-vintage-room-setting-39966133/",
+    "src": "https://images.pexels.com/photos/39966133/pexels-photo-39966133.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   },
+   "4": {
+    "id": 16381149,
+    "photographer": "Müşerref İkizoğlu",
+    "url": "https://www.pexels.com/photo/a-candlestick-in-a-dark-room-16381149/",
+    "src": "https://images.pexels.com/photos/16381149/pexels-photo-16381149.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   },
+   "7": {
+    "id": 14097874,
+    "photographer": "Boys in Bristol Photography",
+    "url": "https://www.pexels.com/photo/black-bird-perched-on-the-gravestone-14097874/",
+    "src": "https://images.pexels.com/photos/14097874/pexels-photo-14097874.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   },
+   "9": {
+    "id": 6766462,
+    "photographer": "KATRIN  BOLOVTSOVA",
+    "url": "https://www.pexels.com/photo/a-wooden-mortar-and-pestle-on-a-wooden-table-6766462/",
+    "src": "https://images.pexels.com/photos/6766462/pexels-photo-6766462.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   },
+   "10": {
+    "id": 38545693,
+    "photographer": "Brett A",
+    "url": "https://www.pexels.com/photo/elegant-vintage-library-interior-with-classic-decor-38545693/",
+    "src": "https://images.pexels.com/photos/38545693/pexels-photo-38545693.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   }
+  }
+ },
+ "bunk-bed": {
+  "pins": {
+   "1": {
+    "id": 6157221,
+    "photographer": "cottonbro studio",
+    "url": "https://www.pexels.com/photo/a-girl-talking-to-her-brother-6157221/",
+    "src": "https://images.pexels.com/photos/6157221/pexels-photo-6157221.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   },
+   "2": {
+    "id": 6157285,
+    "photographer": "cottonbro studio",
+    "url": "https://www.pexels.com/photo/a-wooden-double-deck-bed-6157285/",
+    "src": "https://images.pexels.com/photos/6157285/pexels-photo-6157285.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   },
+   "3": {
+    "id": 39725941,
+    "photographer": "Anil  Sharma",
+    "url": "https://www.pexels.com/photo/modern-kids-room-with-bunk-beds-and-playful-decor-39725941/",
+    "src": "https://images.pexels.com/photos/39725941/pexels-photo-39725941.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   }
+  },
+  "ideas": {
+   "3": {
+    "id": 5951842,
+    "photographer": "Tima Miroshnichenko",
+    "url": "https://www.pexels.com/photo/mother-and-kids-reading-a-book-5951842/",
+    "src": "https://images.pexels.com/photos/5951842/pexels-photo-5951842.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   }
+  }
+ },
+ "minimalist": {
+  "pins": {
+   "3": {
+    "id": 6373508,
+    "photographer": "Monstera Production",
+    "url": "https://www.pexels.com/photo/chair-near-a-marble-wall-6373508/",
+    "src": "https://images.pexels.com/photos/6373508/pexels-photo-6373508.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   }
+  },
+  "ideas": {
+   "5": {
+    "id": 6707628,
+    "photographer": "Mikhail Nilov",
+    "url": "https://www.pexels.com/photo/beige-sofa-chair-near-a-table-6707628/",
+    "src": "https://images.pexels.com/photos/6707628/pexels-photo-6707628.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   },
+   "8": {
+    "id": 20649915,
+    "photographer": "Willy Arisky",
+    "url": "https://www.pexels.com/photo/plant-in-flowerpot-on-floor-20649915/",
+    "src": "https://images.pexels.com/photos/20649915/pexels-photo-20649915.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   }
+  }
+ },
+ "scifi": {
+  "pins": {
+   "1": {
+    "id": 40489671,
+    "photographer": "Daniil Kondrashin",
+    "url": "https://www.pexels.com/photo/young-man-reading-in-neon-lit-room-40489671/",
+    "src": "https://images.pexels.com/photos/40489671/pexels-photo-40489671.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   }
+  },
+  "ideas": {
+   "6": {
+    "id": 12638482,
+    "photographer": "Marek Piwnicki",
+    "url": "https://www.pexels.com/photo/blue-and-white-sky-with-stars-12638482/",
+    "src": "https://images.pexels.com/photos/12638482/pexels-photo-12638482.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   },
+   "7": {
+    "id": 9331326,
+    "photographer": "Arturo A",
+    "url": "https://www.pexels.com/photo/a-globe-in-between-books-9331326/",
+    "src": "https://images.pexels.com/photos/9331326/pexels-photo-9331326.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   },
+   "8": {
+    "id": 7476134,
+    "photographer": "Kindel Media",
+    "url": "https://www.pexels.com/photo/a-space-themed-illustration-7476134/",
+    "src": "https://images.pexels.com/photos/7476134/pexels-photo-7476134.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   }
+  }
+ },
+ "cabin": {
+  "pins": {
+   "1": {
+    "id": 4344533,
+    "photographer": "ArtHouse Studio",
+    "url": "https://www.pexels.com/photo/interior-with-wooden-decoration-of-room-and-leather-armchair-4344533/",
+    "src": "https://images.pexels.com/photos/4344533/pexels-photo-4344533.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   }
+  },
+  "ideas": {
+   "7": {
+    "id": 18124995,
+    "photographer": "Musa Ortaç",
+    "url": "https://www.pexels.com/photo/wooden-furniture-in-cozy-home-interior-design-18124995/",
+    "src": "https://images.pexels.com/photos/18124995/pexels-photo-18124995.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   },
+   "1": {
+    "id": 7539830,
+    "photographer": "ROMAN ODINTSOV",
+    "url": "https://www.pexels.com/photo/interior-of-a-living-room-7539830/",
+    "src": "https://images.pexels.com/photos/7539830/pexels-photo-7539830.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   }
+  }
+ },
+ "classroom": {
+  "pins": {
+   "3": {
+    "id": 8613091,
+    "photographer": "Yan Krukau",
+    "url": "https://www.pexels.com/photo/school-teacher-showing-a-book-to-the-children-8613091/",
+    "src": "https://images.pexels.com/photos/8613091/pexels-photo-8613091.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   }
+  }
+ },
+ "garden": {
+  "pins": {
+   "3": {
+    "id": 32356452,
+    "photographer": "Aslı Yeşilkaya",
+    "url": "https://www.pexels.com/photo/cozy-outdoor-relaxation-with-snacks-and-drink-32356452/",
+    "src": "https://images.pexels.com/photos/32356452/pexels-photo-32356452.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   }
+  }
+ },
+ "horror": {
+  "pins": {
+   "3": {
+    "id": 5614387,
+    "photographer": "Yaroslav Shuraev",
+    "url": "https://www.pexels.com/photo/spell-book-with-lighted-black-candles-5614387/",
+    "src": "https://images.pexels.com/photos/5614387/pexels-photo-5614387.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   }
+  },
+  "ideas": {
+   "3": {
+    "id": 8135274,
+    "photographer": "Max Vakhtbovych",
+    "url": "https://www.pexels.com/photo/dark-blue-chair-wrapped-with-suede-material-8135274/",
+    "src": "https://images.pexels.com/photos/8135274/pexels-photo-8135274.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   }
+  }
+ },
+ "romance": {
+  "ideas": {
+   "5": {
+    "id": 14188395,
+    "photographer": "Luke de Moura",
+    "url": "https://www.pexels.com/photo/throw-pillows-and-a-fur-blanket-on-a-couch-14188395/",
+    "src": "https://images.pexels.com/photos/14188395/pexels-photo-14188395.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   }
+  }
+ },
+ "cottagecore": {
+  "ideas": {
+   "2": {
+    "id": 30221124,
+    "photographer": "Arturo A",
+    "url": "https://www.pexels.com/photo/cozy-indoor-plant-setup-with-woven-chairs-30221124/",
+    "src": "https://images.pexels.com/photos/30221124/pexels-photo-30221124.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   },
+   "4": {
+    "id": 3965534,
+    "photographer": "Ksenia Chernaya",
+    "url": "https://www.pexels.com/photo/white-towel-on-white-wooden-sofa-3965534/",
+    "src": "https://images.pexels.com/photos/3965534/pexels-photo-3965534.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   }
+  }
+ },
+ "boho": {
+  "ideas": {
+   "7": {
+    "id": 27515201,
+    "photographer": "SlipcoverKAS .COM",
+    "url": "https://www.pexels.com/photo/code-ca242-and-link-in-bio-dandelion-blanket-throw-for-sofas-27515201/",
+    "src": "https://images.pexels.com/photos/27515201/pexels-photo-27515201.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   },
+   "3": {
+    "id": 8112998,
+    "photographer": "Rachel Claire",
+    "url": "https://www.pexels.com/photo/woman-sitting-in-a-living-room-reading-a-book-8112998/",
+    "src": "https://images.pexels.com/photos/8112998/pexels-photo-8112998.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   }
+  }
+ },
+ "kids": {
+  "ideas": {
+   "4": {
+    "id": 8342202,
+    "photographer": "Mikhail Nilov",
+    "url": "https://www.pexels.com/photo/boy-in-a-sweater-turning-a-book-page-8342202/",
+    "src": "https://images.pexels.com/photos/8342202/pexels-photo-8342202.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   },
+   "8": {
+    "id": 7606225,
+    "photographer": "RDNE Stock project",
+    "url": "https://www.pexels.com/photo/yellow-and-white-hello-kitty-print-board-7606225/",
+    "src": "https://images.pexels.com/photos/7606225/pexels-photo-7606225.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   }
+  }
+ },
+ "attic": {
+  "ideas": {
+   "3": {
+    "id": 20771870,
+    "photographer": "Алан",
+    "url": "https://www.pexels.com/photo/studio-apartment-interior-20771870/",
+    "src": "https://images.pexels.com/photos/20771870/pexels-photo-20771870.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   },
+   "10": {
+    "id": 1146568,
+    "photographer": "Jason  Villanueva",
+    "url": "https://www.pexels.com/photo/black-pendant-lamps-1146568/",
+    "src": "https://images.pexels.com/photos/1146568/pexels-photo-1146568.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   }
+  }
+ },
+ "built-in": {
+  "ideas": {
+   "4": {
+    "id": 40479058,
+    "photographer": "Zülfü Demir📸",
+    "url": "https://www.pexels.com/photo/ornate-ottoman-interior-with-luxurious-sofa-40479058/",
+    "src": "https://images.pexels.com/photos/40479058/pexels-photo-40479058.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   },
+   "5": {
+    "id": 18110013,
+    "photographer": "ASR Design Studio",
+    "url": "https://www.pexels.com/photo/kitchen-table-and-couch-in-modern-house-18110013/",
+    "src": "https://images.pexels.com/photos/18110013/pexels-photo-18110013.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   },
+   "1": {
+    "id": 18893259,
+    "photographer": "Uyen Nguyen",
+    "url": "https://www.pexels.com/photo/rustic-decor-with-wooden-bench-floral-pillows-old-cupboard-and-shelves-full-of-books-18893259/",
+    "src": "https://images.pexels.com/photos/18893259/pexels-photo-18893259.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   },
+   "2": {
+    "id": 9572664,
+    "photographer": "Tima Miroshnichenko",
+    "url": "https://www.pexels.com/photo/books-in-wooden-bookshelves-9572664/",
+    "src": "https://images.pexels.com/photos/9572664/pexels-photo-9572664.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   }
+  }
+ },
+ "home-office": {
+  "ideas": {
+   "4": {
+    "id": 9887645,
+    "photographer": "Roman Tymochko",
+    "url": "https://www.pexels.com/photo/a-person-reading-a-book-9887645/",
+    "src": "https://images.pexels.com/photos/9887645/pexels-photo-9887645.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   }
+  }
+ },
+ "dorm": {
+  "ideas": {
+   "6": {
+    "id": 7034073,
+    "photographer": "George Milton",
+    "url": "https://www.pexels.com/photo/woman-reading-book-on-plaid-in-spare-time-7034073/",
+    "src": "https://images.pexels.com/photos/7034073/pexels-photo-7034073.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   },
+   "4": {
+    "id": 9565780,
+    "photographer": "Taryn Elliott",
+    "url": "https://www.pexels.com/photo/lamp-on-the-bedside-table-9565780/",
+    "src": "https://images.pexels.com/photos/9565780/pexels-photo-9565780.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   },
+   "9": {
+    "id": 439227,
+    "photographer": "Medhat Ayad",
+    "url": "https://www.pexels.com/photo/white-and-black-desk-beside-bed-and-window-439227/",
+    "src": "https://images.pexels.com/photos/439227/pexels-photo-439227.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   }
+  }
+ },
+ "autumn": {
+  "ideas": {
+   "4": {
+    "id": 28914336,
+    "photographer": "Gundula Vogel",
+    "url": "https://www.pexels.com/photo/autumn-still-life-with-pumpkin-and-lantern-28914336/",
+    "src": "https://images.pexels.com/photos/28914336/pexels-photo-28914336.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   }
+  }
+ },
+ "farmhouse": {
+  "ideas": {
+   "1": {
+    "id": 30330481,
+    "photographer": "SlipcoverKAS .COM",
+    "url": "https://www.pexels.com/photo/minimalist-living-room-with-cozy-white-sofa-30330481/",
+    "src": "https://images.pexels.com/photos/30330481/pexels-photo-30330481.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   },
+   "2": {
+    "id": 8031898,
+    "photographer": "Curtis Adams",
+    "url": "https://www.pexels.com/photo/round-wooden-table-near-window-8031898/",
+    "src": "https://images.pexels.com/photos/8031898/pexels-photo-8031898.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   },
+   "3": {
+    "id": 14248104,
+    "photographer": "Яна Леоненко",
+    "url": "https://www.pexels.com/photo/two-wicker-chairs-by-bookcase-14248104/",
+    "src": "https://images.pexels.com/photos/14248104/pexels-photo-14248104.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   }
+  }
+ },
+ "living-room": {
+  "ideas": {
+   "5": {
+    "id": 15580489,
+    "photographer": "Curtis Adams",
+    "url": "https://www.pexels.com/photo/living-room-with-fireplace-15580489/",
+    "src": "https://images.pexels.com/photos/15580489/pexels-photo-15580489.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   }
+  }
+ },
+ "nursery": {
+  "ideas": {
+   "1": {
+    "id": 7167274,
+    "photographer": "Gustavo Galeano Maz",
+    "url": "https://www.pexels.com/photo/interior-of-a-childrens-room-7167274/",
+    "src": "https://images.pexels.com/photos/7167274/pexels-photo-7167274.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   },
+   "6": {
+    "id": 7946394,
+    "photographer": "kaboompics",
+    "url": "https://www.pexels.com/photo/man-in-blue-plaid-shirt-sitting-on-a-white-armchair-with-a-baby-7946394/",
+    "src": "https://images.pexels.com/photos/7946394/pexels-photo-7946394.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   },
+   "7": {
+    "id": 4964482,
+    "photographer": "kaboompics",
+    "url": "https://www.pexels.com/photo/baby-playing-with-wooden-blocks-4964482/",
+    "src": "https://images.pexels.com/photos/4964482/pexels-photo-4964482.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   },
+   "2": {
+    "id": 12285884,
+    "photographer": "dada _design",
+    "url": "https://www.pexels.com/photo/white-sofa-beside-a-wooden-bench-12285884/",
+    "src": "https://images.pexels.com/photos/12285884/pexels-photo-12285884.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   }
+  }
+ },
+ "valentines": {
+  "ideas": {
+   "1": {
+    "id": 4759721,
+    "photographer": "Ketut Subiyanto",
+    "url": "https://www.pexels.com/photo/two-women-sitting-with-a-book-4759721/",
+    "src": "https://images.pexels.com/photos/4759721/pexels-photo-4759721.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   },
+   "10": {
+    "id": 35204044,
+    "photographer": "Damian Santos",
+    "url": "https://www.pexels.com/photo/diverse-group-relaxing-and-reading-together-35204044/",
+    "src": "https://images.pexels.com/photos/35204044/pexels-photo-35204044.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   }
+  }
+ },
+ "victorian": {
+  "ideas": {
+   "7": {
+    "id": 6186513,
+    "photographer": "Max Vakhtbovych",
+    "url": "https://www.pexels.com/photo/interior-of-room-with-vintage-furniture-6186513/",
+    "src": "https://images.pexels.com/photos/6186513/pexels-photo-6186513.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   },
+   "8": {
+    "id": 9268659,
+    "photographer": "Erik Mclean",
+    "url": "https://www.pexels.com/photo/a-teapot-and-teacups-on-a-table-9268659/",
+    "src": "https://images.pexels.com/photos/9268659/pexels-photo-9268659.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   }
+  }
+ },
+ "witchy": {
+  "ideas": {
+   "2": {
+    "id": 7213906,
+    "photographer": "Alina Vilchenko",
+    "url": "https://www.pexels.com/photo/magical-herbs-and-artifacts-in-home-interior-7213906/",
+    "src": "https://images.pexels.com/photos/7213906/pexels-photo-7213906.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   }
+  }
+ },
+ "hammock": {
+  "ideas": {
+   "8": {
+    "id": 24827074,
+    "photographer": "Алан",
+    "url": "https://www.pexels.com/photo/living-room-with-a-fireplace-24827074/",
+    "src": "https://images.pexels.com/photos/24827074/pexels-photo-24827074.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   }
+  }
+ },
+ "parisian": {
+  "ideas": {
+   "5": {
+    "id": 8958701,
+    "photographer": "Dagmara Dombrovska",
+    "url": "https://www.pexels.com/photo/pink-peony-flowers-in-clear-glass-vase-8958701/",
+    "src": "https://images.pexels.com/photos/8958701/pexels-photo-8958701.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   },
+   "8": {
+    "id": 27926548,
+    "photographer": "Hert Niks",
+    "url": "https://www.pexels.com/photo/a-fireplace-with-a-marble-top-and-a-cup-on-it-27926548/",
+    "src": "https://images.pexels.com/photos/27926548/pexels-photo-27926548.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   }
+  }
+ },
+ "eclectic": {
+  "ideas": {
+   "8": {
+    "id": 12440893,
+    "photographer": "Melike  B",
+    "url": "https://www.pexels.com/photo/photo-of-folded-blankets-lying-on-the-wooden-table-12440893/",
+    "src": "https://images.pexels.com/photos/12440893/pexels-photo-12440893.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+   },
+   "2": {
+    "id": 36684790,
+    "photographer": "Josh Hild",
+    "url": "https://www.pexels.com/photo/modern-office-atrium-with-stylish-seating-area-36684790/",
+    "src": "https://images.pexels.com/photos/36684790/pexels-photo-36684790.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
    }
   }
  }
