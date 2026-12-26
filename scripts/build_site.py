@@ -452,6 +452,7 @@ def main():
     (DOCS / "style.css").write_text(theme.CSS.strip() + "\n")
     (DOCS / "logo-source.svg").write_text(theme.LOGO_SVG_FILE)
     (DOCS / "index.html").write_text(theme.home(data))
+    (DOCS / "search.json").write_text(theme.search_index(data))
     for b in theme.HUB_ORDER:
         hp = DOCS / theme.hub_path(b).strip("/")
         hp.mkdir(parents=True, exist_ok=True)

@@ -150,7 +150,7 @@ h1{font-size:clamp(34px,5vw,56px);font-weight:700}h2{font-size:clamp(27px,3.2vw,
 .tabs{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:0 0 34px}
 .tab{font:600 15px/1 var(--text);background:transparent;border:1px solid var(--line);color:var(--ink);padding:12px 20px;border-radius:40px;cursor:pointer;transition:.15s}
 .tab:hover{border-color:var(--brass)}.tab[aria-selected=true]{background:var(--forest);border-color:var(--forest);color:var(--parchment)}
-.panel{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:28px}.js .panel[hidden]{display:none}
+.panel{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:28px}.js .panel[hidden]{display:none!important}
 .tile{position:relative;aspect-ratio:3/4;border-radius:8px;overflow:hidden;text-decoration:none;color:#fff;background:var(--forest);outline:1px solid rgba(184,149,90,.55);outline-offset:5px}
 .tile img{width:100%;height:100%;object-fit:cover;transition:transform .5s}.tile:hover img{transform:scale(1.05)}
 .tile:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(18,27,22,.88))}
@@ -256,6 +256,60 @@ footer .brand{margin-bottom:16px}
  50%{transform:translateY(-7px);outline-color:rgba(214,189,140,1);box-shadow:0 18px 34px rgba(18,27,22,.22),0 0 22px rgba(214,189,140,.35)}}
 .tile:hover,.feature .card:hover{animation-play-state:paused}
 .feature .card{outline:1px solid rgba(184,149,90,.4);outline-offset:6px}
+/* nav v2 */
+.top .wrap{gap:18px}.menu{flex:1;justify-content:flex-end}.mi{position:static}.ml{display:block;padding:24px 0 22px}
+.mega{position:absolute;left:0;right:0;top:70px;background:var(--forest);border-top:1px solid rgba(184,149,90,.35);box-shadow:0 30px 60px rgba(0,0,0,.35);opacity:0;visibility:hidden;transform:translateY(-6px);transition:.2s}
+.mi:hover .mega,.mi:focus-within .mega{opacity:1;visibility:visible;transform:none}
+.mega-in{max-width:1360px;margin:0 auto;padding:32px;display:grid;grid-template-columns:300px 1fr;gap:40px}
+.mega-txt h3{color:#fff;font-size:28px;margin:10px 0 10px}.mega-txt p{color:#cfc3aa;font-size:15.5px;line-height:1.55;margin:0 0 20px}
+.mega-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}
+.mt{position:relative;aspect-ratio:3/4;border-radius:6px;overflow:hidden;color:#fff;text-decoration:none;outline:1px solid rgba(184,149,90,.45);outline-offset:3px}
+.mt img{width:100%;height:100%;object-fit:cover;transition:transform .6s}.mt:hover img{transform:scale(1.06)}
+.mt:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(18,27,22,.9))}
+.mt span{position:absolute;left:10px;right:10px;bottom:10px;z-index:2;font:600 15px/1.2 var(--serif)}
+.hbtns{display:flex;gap:10px;align-items:center}.sbtn{background:none;border:1px solid var(--forest-3);color:var(--parchment);width:42px;height:42px;border-radius:50%;display:flex;align-items:center;justify-content:center;cursor:pointer}
+.sbtn:hover{border-color:var(--brass);color:var(--brass-2)}
+.ov{position:fixed;inset:0;z-index:100;background:rgba(18,27,22,.97);backdrop-filter:blur(6px);overflow-y:auto}
+.ov[hidden]{display:none}.ov-in{max-width:960px;margin:0 auto;padding:22px 24px 60px}
+.ov-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}.ov-x{background:none;border:1px solid var(--forest-3);color:#fff;font-size:30px;width:48px;height:48px;border-radius:50%;cursor:pointer;line-height:1}
+.ov-s{display:flex;align-items:center;gap:12px;background:var(--parchment);color:var(--forest);border-radius:40px;padding:0 20px;border:2px solid var(--brass)}
+.ov-s input{flex:1;border:0;background:none;font:500 18px var(--text);padding:16px 0;outline:none;color:var(--ink)}
+.ov-res{display:grid;gap:10px;margin:16px 0 0}.ov-r{display:flex;gap:14px;align-items:center;text-decoration:none;color:#fff;background:var(--forest-2);border-radius:8px;padding:8px;border:1px solid rgba(184,149,90,.25)}
+.ov-r img{width:56px;height:70px;object-fit:cover;border-radius:5px}.ov-r small{display:block;color:var(--brass-2);font-size:12px;letter-spacing:.15em;text-transform:uppercase}.ov-r b{font:600 17px/1.25 var(--serif)}
+.ov-h{margin:30px 0 14px;color:var(--brass)}.ov-cats{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.oc{position:relative;aspect-ratio:4/5;border-radius:8px;overflow:hidden;color:#fff;text-decoration:none;outline:1px solid rgba(184,149,90,.5);outline-offset:4px}
+.oc img{width:100%;height:100%;object-fit:cover}.oc:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,rgba(18,27,22,.9))}
+.oc span{position:absolute;left:14px;bottom:12px;right:14px;z-index:2;font:600 20px/1.2 var(--serif)}.oc em{display:block;font:400 13px var(--text);font-style:normal;color:var(--brass-2);margin-top:4px}
+.ov-links{margin-top:30px;color:#a99c84;text-align:center}.ov-links a{color:#e2d7c0}
+.ov-empty{color:#cfc3aa;padding:8px 4px}
+/* hero search + category strip */
+.hsearch{text-decoration:none;display:flex;align-items:center;gap:10px;max-width:520px;background:rgba(245,239,226,.95);border-radius:40px;padding:6px 6px 6px 20px;margin:0 0 22px;color:var(--forest);cursor:text;border:1px solid var(--brass)}
+.hsearch span{flex:1;color:var(--muted);font-size:16.5px}.hsearch b{background:var(--forest);color:var(--parchment);font:600 14px var(--text);padding:11px 18px;border-radius:30px}
+.catstrip{background:var(--parchment);padding:46px 0 0}.cats{display:grid;grid-template-columns:repeat(5,1fr);gap:20px}
+.cats .oc span{font-size:21px}
+/* guide extras */
+.ts{display:none}.jump{display:none}
+.frame,.idea figure{position:relative}
+.pinsave{position:absolute;top:12px;right:12px;z-index:3;display:inline-flex;align-items:center;gap:6px;background:#e60023;color:#fff;font:700 14px/1 var(--text);padding:10px 14px;border-radius:30px;text-decoration:none;box-shadow:0 4px 12px rgba(0,0,0,.25);opacity:.95}
+.pinsave:hover{color:#fff;opacity:1;transform:scale(1.04)}
+.totop{position:fixed;right:18px;bottom:22px;z-index:45;width:48px;height:48px;border-radius:50%;background:var(--forest);color:var(--brass-2);display:flex;align-items:center;justify-content:center;text-decoration:none;font-size:22px;border:1px solid var(--brass);box-shadow:0 6px 16px rgba(0,0,0,.25);opacity:0;pointer-events:none;transition:.25s}
+.totop.on{opacity:1;pointer-events:auto}
+.endcard{display:flex;align-items:center;justify-content:center;text-align:center;background:var(--forest);color:var(--parchment);border-radius:6px;text-decoration:none;font:600 20px/1.3 var(--serif);padding:20px;outline:1px solid rgba(184,149,90,.5);outline-offset:5px}
+.endcard:hover{color:#fff}.grid .endcard,.feature .endcard{display:none}
+@media(max-width:1100px){.mega-grid{grid-template-columns:repeat(3,1fr)}.mega-in{grid-template-columns:240px 1fr}}
+@media(max-width:860px){.menu,.menu.open{display:none!important}.mega{display:none}.ov-cats{grid-template-columns:repeat(2,1fr)}.ov-cats .oc:first-child{grid-column:span 2;aspect-ratio:16/9}}
+@media(max-width:700px){
+ .hero{min-height:74vh}.hsearch{max-width:none}
+ .rail{display:grid!important;grid-auto-flow:column;grid-auto-columns:74%;grid-template-columns:none!important;grid-template-rows:none!important;overflow-x:auto;scroll-snap-type:x mandatory;gap:16px!important;margin-right:-18px;padding:6px 18px 12px 2px;scrollbar-width:none}
+ .rail::-webkit-scrollbar{display:none}.rail>*{scroll-snap-align:start}
+ .rail.tiles{grid-auto-columns:46%}.feature.rail .card:first-child{grid-row:auto;grid-column:auto}.feature.rail .card:first-child .ph{min-height:0;aspect-ratio:4/3}
+ .rail .endcard{display:flex}.cats{grid-auto-columns:40%}.catstrip{padding-top:34px}
+ .prods.rail{grid-auto-columns:80%}
+ .tl{display:none}.ts{display:inline}
+ .jump{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:0 -18px;padding:14px 18px;border-bottom:1px solid var(--line);position:sticky;top:70px;z-index:30;background:var(--parchment)}
+ .jump::-webkit-scrollbar{display:none}.jump a{flex:none;font:600 14px var(--text);color:var(--forest);text-decoration:none;border:1px solid var(--line);background:var(--paper);border-radius:30px;padding:8px 14px}
+ .totop{bottom:84px}
+}
 /* responsive */
 @media(max-width:1000px){.gbody{grid-template-columns:1fr}.side{display:none}.feature{grid-template-columns:1fr 1fr}.feature .card:first-child{grid-column:span 2;grid-row:auto}.feature .card:first-child .ph{min-height:0;aspect-ratio:16/10}}
 @media(max-width:860px){
@@ -270,7 +324,7 @@ footer .brand{margin-bottom:16px}
  body{font-size:18px}.wrap{padding:0 18px}.sec{padding:58px 0}.hero .wrap{padding-bottom:48px}.hero p{font-size:18px}
  .feature{grid-template-columns:1fr}.feature .card:first-child{grid-column:auto}.checklist{grid-template-columns:1fr}
  .panel{grid-template-columns:repeat(2,1fr);gap:12px}.idea-n{font-size:40px;min-width:42px}.idea-h h2{font-size:25px}
- .also img{width:104px;height:120px}.also strong{font-size:18px}.brand b{font-size:18px}.brand small{display:none}
+ .also img{width:104px;height:120px}.also strong{font-size:18px}.brand b{font-size:16.5px;white-space:nowrap}.brand small{display:none}
  .picks{padding:20px 18px}.tabs{justify-content:flex-start;flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px;margin-left:-18px;margin-right:-18px;padding-left:18px}
  .tab{white-space:nowrap}
 }
@@ -280,15 +334,25 @@ CSS_VERSION = hashlib.md5(CSS.encode()).hexdigest()[:8]
 
 JS = """<script>
 document.documentElement.classList.add('js');
-(function(){var b=document.querySelector('.burger'),m=document.querySelector('.menu');if(b)b.onclick=function(){m.classList.toggle('open');b.setAttribute('aria-expanded',m.classList.contains('open'))};
+(function(){
 document.querySelectorAll('[data-tabs]').forEach(function(w){var t=w.querySelectorAll('.tab'),p=w.querySelectorAll('.panel');t.forEach(function(x,i){x.onclick=function(){t.forEach(function(y,j){y.setAttribute('aria-selected',i==j);p[j].hidden=i!=j})}})});
 var pr=document.querySelector('.progress');if(pr)addEventListener('scroll',function(){var h=document.documentElement;pr.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'},{passive:true});
 var bar=document.querySelector('.shopbar'),hero=document.querySelector('.ghero'),shop=document.getElementById('shop');
 if(bar&&hero&&'IntersectionObserver'in window){var past=false,atShop=false,u=function(){bar.classList.toggle('on',past&&!atShop)};
 new IntersectionObserver(function(e){past=!e[0].isIntersecting;u()}).observe(hero);if(shop)new IntersectionObserver(function(e){atShop=e[0].isIntersecting;u()}).observe(shop)}
-var rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+var rm=matchMedia('(prefers-reduced-motion: reduce)').matches,small=matchMedia('(max-width:700px)').matches;
+var ov=document.querySelector('.ov'),oi=ov&&ov.querySelector('input'),res=ov&&ov.querySelector('.ov-res'),idx=null;
+function openOv(q){ov.hidden=false;document.body.style.overflow='hidden';if(q!=null){oi.value=q;srch()}setTimeout(function(){oi.focus()},50)}
+function closeOv(){ov.hidden=true;document.body.style.overflow=''}
+function srch(){var q=oi.value.trim().toLowerCase();if(!q){res.innerHTML='';return}
+ (idx?Promise.resolve(idx):fetch('/search.json').then(function(r){return r.json()}).then(function(j){idx=j;return j})).then(function(d){
+ var ws=q.split(/\s+/),hits=d.filter(function(g){var h=(g.t+' '+g.s+' '+g.k+' '+g.w).toLowerCase();return ws.every(function(w){return h.indexOf(w)>-1})}).slice(0,8);
+ res.innerHTML=hits.length?hits.map(function(g){return '<a class="ov-r" href="'+g.u+'"><img src="'+g.i+'" alt=""><span><small>'+g.k+'</small><b>'+g.t+'</b></span></a>'}).join(''):'<p class="ov-empty">No guides match that yet. Try a room, style or reader type.</p>'})}
+if(ov){document.querySelectorAll('.sbtn,.burger,.hsearch').forEach(function(b){b.addEventListener('click',function(e){e.preventDefault();openOv()})});
+ ov.querySelector('.ov-x').onclick=closeOv;oi.addEventListener('input',srch);document.addEventListener('keydown',function(e){if(e.key==='Escape')closeOv()})}
+var tt=document.querySelector('.totop');if(tt)addEventListener('scroll',function(){tt.classList.toggle('on',scrollY>900)},{passive:true});
 document.querySelectorAll('.sec-head,.grid,.feature,.panel:not([hidden]),.picks,.checklist,.idea,.also,.note,.faq,.band q,.prods').forEach(function(el){
- if(el.classList.contains('grid')||el.classList.contains('feature')||el.classList.contains('prods')||el.classList.contains('panel')){[].forEach.call(el.children,function(c,i){c.classList.add('reveal');c.style.setProperty('--d',(Math.min(i,6)*0.08)+'s');c.style.setProperty('--loop',(1+i*0.9)+'s')})}else el.classList.add('reveal')});
+ if(small&&el.classList.contains('rail'))return;if(el.classList.contains('grid')||el.classList.contains('feature')||el.classList.contains('prods')||el.classList.contains('panel')){[].forEach.call(el.children,function(c,i){c.classList.add('reveal');c.style.setProperty('--d',(Math.min(i,6)*0.08)+'s');c.style.setProperty('--loop',(1+i*0.9)+'s')})}else el.classList.add('reveal')});
 var io='IntersectionObserver'in window?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'}):null;
 document.querySelectorAll('.reveal').forEach(function(el){io?io.observe(el):el.classList.add('in')});
 document.querySelectorAll('[data-tabs] .tab').forEach(function(t){t.addEventListener('click',function(){document.querySelectorAll('.panel:not([hidden]) .reveal').forEach(function(x){x.classList.add('in')})})});
@@ -315,6 +379,36 @@ def nav_links():
     return "".join(f'<a href="{hub_path(b)}">{esc(HUBS[b][0])}</a>' for b in HUB_ORDER)
 
 
+def hub_img(data, board):
+    g = next(x for x in data["guides"] if x["board"] == board)
+    return f"/img/{g['slug']}.jpg"
+
+
+def mega_menu(data):
+    out = ""
+    for b in HUB_ORDER:
+        items = [g for g in data["guides"] if g["board"] == b]
+        tiles = "".join(f'<a class="mt" href="{page_path(g)}"><img src="/img/{g["slug"]}.jpg" alt="" loading="lazy"><span>{esc(g["short"])}</span></a>' for g in items[:6])
+        out += (f'<div class="mi"><a class="ml" href="{hub_path(b)}">{esc(HUBS[b][0])}</a>'
+                f'<div class="mega"><div class="mega-in"><div class="mega-txt"><p class="eyebrow">{esc(HUBS[b][0])}</p><h3>{esc(b)}</h3><p>{esc(HUBS[b][2])}</p>'
+                f'<a class="btn btn-brass" href="{hub_path(b)}">See all {len(items)} <span class="arrow"></span></a></div><div class="mega-grid">{tiles}</div></div></div></div>')
+    return out
+
+
+def overlay(data):
+    cats = "".join(f'<a class="oc" href="{hub_path(b)}"><img src="{hub_img(data, b)}" alt="" loading="lazy"><span>{esc(HUBS[b][0])}<em>{sum(1 for g in data["guides"] if g["board"] == b)} guides</em></span></a>' for b in HUB_ORDER)
+    return f"""<div class="ov" hidden><div class="ov-in"><div class="ov-top"><span class="eyebrow">Find your nook</span><button class="ov-x" aria-label="Close">&times;</button></div>
+<label class="ov-s"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input type="search" placeholder="Search {len(data['guides'])} guides: closet, cozy, kids..." autocomplete="off" aria-label="Search guides"></label>
+<div class="ov-res"></div><p class="ov-h eyebrow">Browse by category</p><div class="ov-cats">{cats}</div>
+<p class="ov-links"><a href="/about/">About</a> &middot; <a href="https://www.pinterest.com/thereadingnookedit/">Pinterest</a></p></div></div>"""
+
+
+def search_index(data):
+    return json.dumps([{"t": g["title"], "s": g["short"], "k": g["kicker"], "u": page_path(g), "i": f"/img/{g['slug']}.jpg",
+                        "w": " ".join([g.get("keywords", ""), g["board"], " ".join(x["title"] for x in g.get("ideas") or [])]).lower()}
+                       for g in data["guides"]], ensure_ascii=False)
+
+
 def page(title, desc, body, data, path, image=None, ld=None, og_type="website", progress=False):
     domain = data["domain"]
     url = f"https://{domain}{path}"
@@ -335,8 +429,9 @@ def page(title, desc, body, data, path, image=None, ld=None, og_type="website", 
 <link rel="stylesheet" href="/style.css?v={CSS_VERSION}">{lds}</head><body>
 {'<div class="progress"></div>' if progress else ''}
 <header class="top"><div class="wrap"><a class="brand" href="/">{emblem()}<span><b>{esc(data['brand'])}</b><small>Cozy reading nook ideas</small></span></a>
-<button class="burger" aria-expanded="false" aria-label="Menu">Menu</button><nav class="menu">{nav_links()}</nav></div></header>
-<main>{body}</main>
+<nav class="menu">{mega_menu(data)}</nav><div class="hbtns"><button class="sbtn" aria-label="Search"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button><button class="burger" aria-expanded="false" aria-label="Menu">Menu</button></div></div></header>
+{overlay(data)}
+<main id="top">{body}</main><a class="totop" href="#top" aria-label="Back to top">&uarr;</a>
 <footer><div class="wrap"><div class="cols">
 <div><a class="brand" href="/">{emblem(40)}<span><b>{esc(data['brand'])}</b></span></a>
 <p>Reading nook ideas for every reader and every space, from closet hideaways to dark academia libraries. New ideas every day on <a href="https://www.pinterest.com/thereadingnookedit/">Pinterest</a>.</p></div>
@@ -419,7 +514,7 @@ def home(data):
 
     tabs = "".join(f'<button class="tab" role="tab" aria-selected="{"true" if i == 0 else "false"}">{esc(HUBS[b][0])}</button>'
                    for i, b in enumerate(HUB_ORDER))
-    panels = "".join(f'<div class="panel" role="tabpanel"{"" if i == 0 else " hidden"}>{"".join(tile(g) for g in guides if g["board"] == b)}</div>'
+    panels = "".join(f'<div class="panel rail tiles" role="tabpanel"{"" if i == 0 else " hidden"}>{"".join(tile(g) for g in guides if g["board"] == b)}</div>'
                      for i, b in enumerate(HUB_ORDER))
     sections = ""
     for i, b in enumerate(HUB_ORDER):
@@ -427,16 +522,18 @@ def home(data):
         sections += f"""<section class="sec{' alt' if i % 2 == 0 else ''}"><div class="wrap">
 <div class="sec-head left"><div><p class="rule left eyebrow">{esc(HUBS[b][0])}</p><h2>{esc(b)}</h2></div>
 <a class="see arrow" href="{hub_path(b)}">See all {len(items)} </a></div>
-<div class="grid">{''.join(card(g) for g in items[:4])}</div></div></section>"""
+<div class="grid rail">{''.join(card(g) for g in items[:6])}<a class="endcard" href="{hub_path(b)}">See all {len(items)} {esc(HUBS[b][0].lower())} guides &rarr;</a></div></div></section>"""
 
     body = f"""
 <section class="hero">{hero_media}<div class="wrap">
 <p class="eyebrow">The Reading Nook Edit</p>
 <h1>Find the reading nook you'll never want to leave</h1>
 <p>Dark academia corners, closet hideaways, window seats and reading tents. Every guide gives you the ideas to copy and the pieces that make them work.</p>
+<a class="hsearch" href="#" role="button"><span>Search {len(guides)} nook guides...</span><b>Search</b></a>
 <div class="ctas"><a class="btn btn-brass" href="#find">Find your nook <span class="arrow"></span></a><a class="btn btn-ghost" href="#loved">Most-loved ideas</a></div>
 </div></section>
 <div class="stats"><div class="wrap"><div class="stat"><span class="flap" data-flap="{len(guides)}">{len(guides)}</span><span class="lbl">nook guides</span></div><div class="stat"><span class="flap" data-flap="{n_ideas}+">{n_ideas}+</span><span class="lbl">ideas to copy</span></div><div class="stat"><span class="flap" data-flap="&#10003;">&#10003;</span><span class="lbl">renter-friendly picks</span></div></div></div>
+<section class="catstrip"><div class="wrap wide"><div class="cats rail">{''.join(f'<a class="oc" href="{hub_path(b)}"><img src="{hub_img(data, b)}" alt="" loading="lazy"><span>{esc(HUBS[b][0])}<em>{sum(1 for g in guides if g["board"] == b)} guides</em></span></a>' for b in HUB_ORDER)}</div></div></section>
 
 <section class="sec" id="find"><div class="wrap wide" data-tabs>
 <div class="sec-head"><p class="rule eyebrow">Start here</p><h2>What kind of nook are you dreaming of?</h2><p>Pick a starting point. Every tile opens a full guide.</p></div>
@@ -445,7 +542,7 @@ def home(data):
 
 <section class="sec alt" id="loved"><div class="wrap wide">
 <div class="sec-head"><p class="rule eyebrow">Most loved</p><h2>The nooks readers are saving right now</h2></div>
-<div class="feature">{''.join(card(g) for g in featured)}</div></div></section>
+<div class="feature rail">{''.join(card(g) for g in featured)}</div></div></section>
 
 <section class="band"><p class="eyebrow" style="color:#e6c7a0">Why we do this</p>
 <q>Every reader deserves one corner of the house that's just for them: a good light, a soft seat and nowhere else to be.</q>
@@ -489,6 +586,8 @@ def guide(g, data, photos, tag):
     inline_rel = [x for x in guides if x["board"] == board and x["slug"] != slug] or rel
 
     picks_top = top_picks(g)
+    hero_pin = f"/pins/{slug}-1.jpg" if img_exists(f"/pins/{slug}-1.jpg") else f"/img/{slug}.jpg"
+    jump = "".join(f'<a href="#idea-{i + 1}">{i + 1}. {esc(x["title"])}</a>' for i, x in enumerate(ideas))
     picks_html = "".join(prod_card(p, tag) for p in picks_top)
     checklist = "".join(f"<li>{esc(c)}</li>" for c in g.get("checklist", []))
     toc = "".join(f'<li><a href="#idea-{i + 1}">{esc(x["title"])}</a></li>' for i, x in enumerate(ideas))
@@ -497,7 +596,7 @@ def guide(g, data, photos, tag):
     for i, x in enumerate(ideas):
         rel_img = f"/img/{slug}/idea-{i + 1}.jpg"
         credit = meta[i]["credit"] if i < len(meta) and meta[i] else ""
-        fig = (f'<figure><img src="{rel_img}" alt="{esc(x["title"])} - {esc(g["short"].lower())} idea" loading="lazy">'
+        fig = (f'<figure><img src="{rel_img}" alt="{esc(x["title"])} - {esc(g["short"].lower())} idea" loading="lazy">{pin_btn(data, path, rel_img, x["title"] + " | " + g["short"])}'
                f'<figcaption class="credit">{esc(credit)}</figcaption></figure>') if img_exists(rel_img) else ""
         paras = "".join(f"<p>{esc(t)}</p>" for t in re.split(r"\n\s*\n", x["text"]) if t.strip())
         looks = "".join(f'<a href="{esc(product_url(p, tag))}" {buy_attrs()}>{esc(p["name"])} <span class="arrow"></span></a>' for p in x.get("picks", []))
@@ -522,7 +621,7 @@ def guide(g, data, photos, tag):
     groups = {}
     for p in tiered:
         groups.setdefault(p["tier"], []).append(p)
-    shop = "".join(f'<p class="tierhead">{esc(t)}</p><div class="prods">{"".join(prod_card(p, tag) for p in ps)}</div>' for t, ps in groups.items())
+    shop = "".join(f'<p class="tierhead">{esc(t)}</p><div class="prods rail">{"".join(prod_card(p, tag) for p in ps)}</div>' for t, ps in groups.items())
     if extras:
         links = "".join(f'<a href="{esc(product_url(p, tag))}" {buy_attrs()}>{esc(p["name"])} <span class="arrow"></span></a>' for p in extras)
         shop += f'<p class="tierhead">Everything else from the ideas</p><div class="getlook extras">{links}</div>'
@@ -543,15 +642,15 @@ def guide(g, data, photos, tag):
     body = f"""
 <section class="ghero"><div class="wrap"><div>
 <p class="crumbs"><a href="/">Home</a> &rsaquo; <a href="{hub_path(board)}">{esc(HUBS[board][0])}</a> &rsaquo; {esc(g['short'])}</p>
-<p class="eyebrow">{esc(g['kicker'])}</p><h1>{esc(title)}</h1>
+<p class="eyebrow">{esc(g['kicker'])}</p><h1><span class="tl">{esc(title)}</span><span class="ts">{esc(g['title'])}</span></h1>
 <p class="lead">{esc(g['story'])}</p>
 <div class="chips"><span class="chip">{n} ideas to copy</span><span class="chip">Budget to splurge picks</span><span class="chip">Renter-friendly options</span></div>
 <a class="btn btn-brass" href="#idea-1">See the ideas <span class="arrow"></span></a>
-</div><figure><div class="frame"><img src="/img/{slug}.jpg" alt="{esc(g['short'])} inspiration" fetchpriority="high"></div><figcaption>{esc(hero_credit)}</figcaption></figure></div></section>
-<div class="wrap"><p class="disc">This guide contains affiliate links. If you buy through them we may earn a small commission at no extra cost to you.</p>
+</div><figure><div class="frame"><img src="/img/{slug}.jpg" alt="{esc(g['short'])} inspiration" fetchpriority="high">{pin_btn(data, path, hero_pin, g['title'])}</div><figcaption>{esc(hero_credit)}</figcaption></figure></div></section>
+<div class="wrap"><nav class="jump" aria-label="Jump to idea">{jump}</nav><p class="disc">This guide contains affiliate links. If you buy through them we may earn a small commission at no extra cost to you.</p>
 <div class="gbody"><article class="gmain">
 {intro_paras}
-<div class="picks"><h2>Our top picks for this look</h2><p>Short on time? These are the pieces that do the most work.</p><div class="prods">{picks_html}</div></div>
+<div class="picks"><h2>Our top picks for this look</h2><p>Short on time? These are the pieces that do the most work.</p><div class="prods rail">{picks_html}</div></div>
 <div class="checklist-wrap"><h3>{esc(g['short'])} essentials</h3><ul class="checklist">{checklist}</ul></div>
 {idea_html}
 <h2 id="shop">Shop the whole look</h2><p>Everything from this guide in one place, from the small finishing touches to the statement pieces.</p>{shop}
@@ -561,7 +660,7 @@ def guide(g, data, photos, tag):
 <aside class="side"><div class="box"><h4>The {n} ideas</h4><ol>{toc}</ol>
 <a class="btn btn-ox" href="#shop">Shop this look</a></div></aside></div></div>
 <section class="next"><div class="wrap"><div class="sec-head"><p class="rule eyebrow">Your next nook</p><h2>Keep exploring</h2><p>More ideas readers loved after this one.</p></div>
-<div class="grid">{''.join(card(x) for x in rel)}</div></div></section>
+<div class="grid rail">{''.join(card(x) for x in rel)}</div></div></section>
 <div class="shopbar"><a class="btn btn-brass" href="#shop">Shop this look &middot; {len(all_picks)} picks <span class="arrow"></span></a></div>"""
 
     url = f"https://{data['domain']}{path}"
@@ -579,6 +678,11 @@ def guide(g, data, photos, tag):
             {"@type": "Question", "name": f["q"], "acceptedAnswer": {"@type": "Answer", "text": f["a"]}} for f in g["faq"]]})
     desc = g.get("meta_desc") or f"{n} {g['short'].lower()} ideas with photos, an essentials checklist and the picks to get the look, from budget to splurge."
     return page(f"{title} | {data['brand']}", desc, body, data, path, f"/img/{slug}.jpg", ld, "article", progress=True)
+
+
+def pin_btn(data, path, media, desc):
+    q = urllib.parse.urlencode({"url": f"https://{data['domain']}{path}", "media": f"https://{data['domain']}{media}", "description": desc})
+    return f'<a class="pinsave" href="https://www.pinterest.com/pin/create/button/?{q}" target="_blank" rel="noopener" data-pin-do="none">&#9733; Save</a>'
 
 
 def simple(title, text, data, path):
