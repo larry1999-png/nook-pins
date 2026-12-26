@@ -3208,5 +3208,125 @@
       "url": "https://www.pexels.com/photo/christmas-decorations-on-studio-background-5485123/",
       "credit": "Photo: kaboompics / Pexels"
     }
+  ],
+  "living-room": [
+    {
+      "id": 13343254,
+      "photographer": "GirlvsGlobe86",
+      "url": "https://www.pexels.com/photo/table-and-chairs-inside-a-room-13343254/",
+      "credit": "Photo: GirlvsGlobe86 / Pexels"
+    },
+    {
+      "id": 31199128,
+      "photographer": "Nazlı Isguven",
+      "url": "https://www.pexels.com/photo/cozy-corner-with-armchair-and-warm-lighting-31199128/",
+      "credit": "Photo: Nazlı Isguven / Pexels"
+    },
+    {
+      "id": 1148955,
+      "photographer": "EVG Kowalievska",
+      "url": "https://www.pexels.com/photo/brown-and-white-armchair-1148955/",
+      "credit": "Photo: EVG Kowalievska / Pexels"
+    }
+  ],
+  "classroom": [
+    {
+      "id": 8364640,
+      "photographer": "RDNE Stock project",
+      "url": "https://www.pexels.com/photo/books-on-brown-wooden-shelves-8364640/",
+      "credit": "Photo: RDNE Stock project / Pexels"
+    },
+    {
+      "id": 10643456,
+      "photographer": "Ron Lach",
+      "url": "https://www.pexels.com/photo/a-student-reading-a-book-10643456/",
+      "credit": "Photo: Ron Lach / Pexels"
+    },
+    {
+      "id": 34708274,
+      "photographer": "Caleb Oquendo",
+      "url": "https://www.pexels.com/photo/halloween-ghost-decoration-in-library-setting-34708274/",
+      "credit": "Photo: Caleb Oquendo / Pexels"
+    }
+  ],
+  "nursery": [
+    {
+      "id": 41111542,
+      "photographer": "Beatriz Bellini",
+      "url": "https://www.pexels.com/photo/cozy-nursery-room-with-crib-and-armchair-41111542/",
+      "credit": "Photo: Beatriz Bellini / Pexels"
+    },
+    {
+      "id": 4964287,
+      "photographer": "kaboompics",
+      "url": "https://www.pexels.com/photo/plush-elephant-in-wicker-bag-in-child-room-4964287/",
+      "credit": "Photo: kaboompics / Pexels"
+    },
+    {
+      "id": 4964281,
+      "photographer": "kaboompics",
+      "url": "https://www.pexels.com/photo/a-toy-and-a-baby-blanket-on-a-chair-4964281/",
+      "credit": "Photo: kaboompics / Pexels"
+    }
+  ],
+  "home-office": [
+    {
+      "id": 20388126,
+      "photographer": "Brunxs",
+      "url": "https://www.pexels.com/photo/armchair-in-darkness-in-room-20388126/",
+      "credit": "Photo: Brunxs / Pexels"
+    },
+    {
+      "id": 7279312,
+      "photographer": "Anastasia  Shuraeva",
+      "url": "https://www.pexels.com/photo/silver-macbook-on-brown-chair-7279312/",
+      "credit": "Photo: Anastasia  Shuraeva / Pexels"
+    },
+    {
+      "id": 4939652,
+      "photographer": "Vlada Karpovich",
+      "url": "https://www.pexels.com/photo/armchair-with-footstool-4939652/",
+      "credit": "Photo: Vlada Karpovich / Pexels"
+    }
+  ],
+  "garden": [
+    {
+      "id": 7903175,
+      "photographer": "Vlada Karpovich",
+      "url": "https://www.pexels.com/photo/woman-reading-a-book-while-lying-on-a-hammock-7903175/",
+      "credit": "Photo: Vlada Karpovich / Pexels"
+    },
+    {
+      "id": 8448268,
+      "photographer": "Ioana Motoc",
+      "url": "https://www.pexels.com/photo/pink-flowers-on-a-hammock-8448268/",
+      "credit": "Photo: Ioana Motoc / Pexels"
+    },
+    {
+      "id": 8448269,
+      "photographer": "Ioana Motoc",
+      "url": "https://www.pexels.com/photo/pink-flowers-on-a-hammock-8448269/",
+      "credit": "Photo: Ioana Motoc / Pexels"
+    }
+  ],
+  "cabin": [
+    {
+      "id": 5321481,
+      "photographer": "seyfi durmaz",
+      "url": "https://www.pexels.com/photo/top-view-of-person-wearing-socks-5321481/",
+      "credit": "Photo: seyfi durmaz / Pexels"
+    },
+    {
+      "id": 27872073,
+      "photographer": "Alexander Mass",
+      "url": "https://www.pexels.com/photo/a-kitchen-with-a-window-and-a-table-27872073/",
+      "credit": "Photo: Alexander Mass / Pexels"
+    },
+    {
+      "id": 39784926,
+      "photographer": "Iryna Varanovich",
+      "url": "https://www.pexels.com/photo/cozy-cabin-view-to-serene-forest-trail-39784926/",
+      "credit": "Photo: Iryna Varanovich / Pexels"
+    }
   ]
 }
