@@ -56,6 +56,8 @@ def page_path(g):
 
 
 def pin_titles(g):
+    if g.get("pin_titles"):  # guides whose name doesn't fit the standard wording
+        return g["pin_titles"]
     short = g["short"]
     second = f"5 Cozy Picks for Your {short}"
     article = "an" if short[0].lower() in "aeiou" else "a"
@@ -87,6 +89,56 @@ def fetch_photos(g, n, used, api_key):
     return found
 
 
+def picked_photo(p):
+    """Download a hand-picked photo straight from its saved address (no Pexels search needed)."""
+    import requests
+    r = requests.get(p["src"], timeout=60)
+    r.raise_for_status()
+    return Image.open(io.BytesIO(r.content)).convert("RGB")
+
+
+def apply_picks(guides, brand, photos):
+    """content/photo_picks.json holds photos chosen by eye: {"slug": {"pins": {"2": photo}, "ideas": {"5": photo}}}.
+    Anything listed there replaces what is on the site; anything not listed is left alone."""
+    f = CONTENT / "photo_picks.json"
+    if not f.exists():
+        return
+    picks = json.loads(f.read_text())
+
+    def entry(p):
+        return {"id": p["id"], "photographer": p["photographer"], "url": p["url"], "credit": f"Photo: {p['photographer']} / Pexels"}
+
+    for g in guides:
+        slug, mine = g["slug"], picks.get(g["slug"], {})
+        for n, p in sorted(mine.get("pins", {}).items()):
+            i = int(n) - 1
+            hero = DOCS / "img" / (f"{slug}.jpg" if i == 0 else f"{slug}-{n}.jpg")
+            pin = DOCS / "pins" / f"{slug}-{n}.jpg"
+            meta = photos.setdefault(slug, [])
+            meta += [None] * (i + 1 - len(meta))
+            if meta[i] and meta[i]["id"] == p["id"] and hero.exists() and pin.exists():
+                continue
+            img = picked_photo(p)
+            render(img, pin_titles(g)[i], g["kicker"], brand, entry(p)["credit"], ["top", "bottom", "center"][i % 3]).save(pin, "JPEG", quality=86)
+            img.thumbnail((1400, 1400))
+            img.save(hero, "JPEG", quality=84)
+            meta[i] = entry(p)
+            print(f"picked pin photo {slug}-{n}")
+        for n, p in sorted(mine.get("ideas", {}).items(), key=lambda t: int(t[0])):
+            i = int(n) - 1
+            out = DOCS / "img" / slug / f"idea-{n}.jpg"
+            meta = photos.setdefault(f"{slug}:ideas", [])
+            meta += [None] * (i + 1 - len(meta))
+            if meta[i] and meta[i]["id"] == p["id"] and out.exists():
+                continue
+            img = picked_photo(p)
+            img.thumbnail((1400, 1400))
+            out.parent.mkdir(parents=True, exist_ok=True)
+            img.save(out, "JPEG", quality=84)
+            meta[i] = entry(p)
+            print(f"picked idea photo {slug} {n}")
+
+
 def ensure_media(guides, brand):
     photos_path = CONTENT / "photos.json"
     photos = json.loads(photos_path.read_text()) if photos_path.exists() else {}
@@ -95,6 +147,9 @@ def ensure_media(guides, brand):
     local = os.environ.get("LOCAL_PHOTO")
     (DOCS / "img").mkdir(parents=True, exist_ok=True)
     (DOCS / "pins").mkdir(parents=True, exist_ok=True)
+    if not local:
+        apply_picks(guides, brand, photos)
+        used = {str(p["id"]) for v in photos.values() for p in v if p}
     for g in guides:
         slug = g["slug"]
         if slug in photos and not local:
@@ -186,20 +241,45 @@ def backfill_gallery(slug, meta, api_key):
 # ---------- release schedule ----------
 
 def schedule(data):
-    """Order every pin (design 1 of every guide, then design 2, then 3) and give each a date."""
-    order = [(g, d) for d in range(DESIGNS) for g in data["guides"]]
+    """Order every pin (design 1 of every guide, then design 2, then 3) and give each a date.
+    A guide's "pin_dates" ({"2": "2027-01-20"}) fixes a seasonal pin to its own day instead."""
+    fixed = {}
+    for g in data["guides"]:
+        for n, when in (g.get("pin_dates") or {}).items():
+            fixed.setdefault(date.fromisoformat(when), []).append((g, int(n) - 1))
+    held = {(g["slug"], d) for v in fixed.values() for g, d in v}
+    order = [(g, d) for d in range(DESIGNS) for g in data["guides"] if (g["slug"], d) not in held]
     rules = sorted(data["schedule"], key=lambda r: r["from"])
     day = date.fromisoformat(rules[0]["from"])
     out, i = [], 0
     while i < len(order):
         per_day = [r for r in rules if date.fromisoformat(r["from"]) <= day][-1]["per_day"]
-        for _ in range(per_day):
+        today_fixed = fixed.pop(day, [])
+        out += [{"guide": g, "design": d, "date": day} for g, d in today_fixed]
+        for _ in range(max(0, per_day - len(today_fixed))):
             if i < len(order):
                 g, d = order[i]
                 out.append({"guide": g, "design": d, "date": day})
                 i += 1
         day += timedelta(days=1)
+    for when in sorted(fixed):  # seasonal pins after the main run ends
+        out += [{"guide": g, "design": d, "date": when} for g, d in fixed[when]]
     return out
+
+
+def last_modified(data, photos, today):
+    """Date each guide's own content last changed, so the sitemap doesn't claim every page changed today."""
+    import hashlib
+    f = DOCS / ".lastmod.json"
+    seen = json.loads(f.read_text()) if f.exists() else {}
+    for g in data["guides"]:
+        content = {k: v for k, v in g.items() if k not in ("pin_dates", "pin_titles", "pin_desc")}
+        blob = json.dumps([content, photos.get(g["slug"]), photos.get(f"{g['slug']}:ideas")], sort_keys=True)
+        h = hashlib.sha256(blob.encode()).hexdigest()[:16]
+        if seen.get(g["slug"], {}).get("hash") != h:
+            seen[g["slug"]] = {"hash": h, "date": today.isoformat()}
+    f.write_text(json.dumps(seen, indent=1) + "\n")
+    return {s: v["date"] for s, v in seen.items()}
 
 
 # ---------- HTML ----------
@@ -425,7 +505,7 @@ def feeds(data, sched, today, photos):
             title = pin_titles(g)[d]
             img = f"https://{domain}/pins/{g['slug']}-{d + 1}.jpg"
             pub = format_datetime(datetime.combine(s["date"], datetime.min.time(), tz).replace(hour=8 + 4 * d % 12))
-            desc = f"{g['story']} See the 5 picks to create it."
+            desc = f"{g['story']} {g.get('pin_desc') or 'See the 5 picks to create it.'}"
             items.append(f"""<item><title>{esc(title)}</title><link>https://{domain}{page_path(g)}</link>
 <guid isPermaLink="false">{g['slug']}-{d + 1}</guid><pubDate>{pub}</pubDate>
 <description>{esc(desc)}</description><enclosure url="{img}" type="image/jpeg" length="0"/>
@@ -471,6 +551,8 @@ def main():
     today = date.fromisoformat(os.environ["TODAY"]) if os.environ.get("TODAY") else datetime.now(ZoneInfo("Europe/London")).date()
     photos = ensure_media(data["guides"], data["brand"])
 
+    lastmod = last_modified(data, photos, today)
+    data["lastmod"] = lastmod
     (DOCS / "style.css").write_text(theme.CSS.strip() + "\n")
     (DOCS / "logo-source.svg").write_text(theme.LOGO_SVG_FILE)
     (DOCS / "index.html").write_text(theme.home(data))
@@ -501,15 +583,20 @@ def main():
 
     sched = schedule(data)
     feeds(data, sched, today, photos)
-    urls = ["/", "/about/"] + [theme.hub_path(b) for b in theme.HUB_ORDER] + [page_path(g) for g in data["guides"]]
+    newest = max(lastmod.values())
+    dates = {"/": newest, "/about/": None}
+    for b in theme.HUB_ORDER:
+        dates[theme.hub_path(b)] = max(lastmod[g["slug"]] for g in data["guides"] if g["board"] == b)
+    dates.update({page_path(g): lastmod[g["slug"]] for g in data["guides"]})
+    urls = list(dates)
     (DOCS / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
-                                      + "".join(f"<url><loc>https://{data['domain']}{u}</loc><lastmod>{today.isoformat()}</lastmod></url>" for u in urls) + "</urlset>\n")
+                                      + "".join(f"<url><loc>https://{data['domain']}{u}</loc>" + (f"<lastmod>{d}</lastmod>" if d else "") + "</url>" for u, d in dates.items()) + "</urlset>\n")
     (DOCS / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: https://{data['domain']}/sitemap.xml\n")
     (DOCS / "CNAME").write_text(data["domain"] + "\n")
     (DOCS / ".nojekyll").write_text("")
     (DOCS / f"{INDEXNOW_KEY}.txt").write_text(INDEXNOW_KEY + "\n")
     indexnow(data, urls)
-    print(f"built {len(data['guides'])} guides; last pin goes out on {sched[-1]['date']}")
+    print(f"built {len(data['guides'])} guides; last pin goes out on {max(s['date'] for s in sched if not (s['guide'].get('pin_dates') or {}).get(str(s['design'] + 1)))}")
 
 
 if __name__ == "__main__":

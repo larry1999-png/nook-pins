@@ -509,7 +509,7 @@ def tier_class(t):
 
 
 BAG = '<svg class="bag" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 7h12l-1 13H7L6 7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>'
-TIER_BADGE = {"": "Budget favourite", "mid": "Best value", "splurge": "Worth the splurge"}
+TIER_BADGE = {"": "Budget favorite", "mid": "Best value", "splurge": "Worth the splurge"}
 
 
 def prod_card(p, tag, featured=False):
@@ -536,8 +536,23 @@ def top_picks(g):
     return picks[:3]
 
 
+PROPER = {"christmas", "valentine's", "victorian", "parisian", "japandi", "sci-fi", "mid-century"}
+
+
+def low(s):
+    """Lower-case a guide name for use mid-sentence, keeping names like Victorian capitalised."""
+    return " ".join(w if w.lower() in PROPER else w.lower() for w in s.split())
+
+
+def same_board(g, guides):
+    """Other guides on the same board, starting with the one after this guide, so every guide gets linked to."""
+    same = [x for x in guides if x["board"] == g["board"]]
+    i = next(k for k, x in enumerate(same) if x["slug"] == g["slug"])
+    return same[i + 1:] + same[:i]
+
+
 def related(g, guides, n=3):
-    same = [x for x in guides if x["board"] == g["board"] and x["slug"] != g["slug"]]
+    same = same_board(g, guides)[2:] + same_board(g, guides)[:2]  # the first two are linked inside the guide
     other = [x for x in guides if x["board"] != g["board"]]
     i = guides.index(g)
     pool = same[:n - 1] + [other[i % len(other)]] if other else same[:n]
@@ -630,11 +645,12 @@ def guide(g, data, photos, tag):
     hero_credit = (photos.get(slug) or [{}])[0].get("credit", "")
     ideas = g.get("ideas") or []
     rel = related(g, guides, 4)
-    inline_rel = [x for x in guides if x["board"] == board and x["slug"] != slug] or rel
+    inline_rel = same_board(g, guides) or rel
 
     picks_top = top_picks(g)
-    plan_html = (f'<h2>How to plan your {esc(g["short"].lower())}</h2>' + "".join(f"<p>{esc(t)}</p>" for t in g["plan"])) if g.get("plan") else ""
+    plan_html = (f'<h2>{esc(g.get("plan_heading") or "How to plan your " + low(g["short"]))}</h2>' + "".join(f"<p>{esc(t)}</p>" for t in g["plan"])) if g.get("plan") else ""
     mistakes_html = (f'<h2>Mistakes to avoid</h2><ul class="mistakes">' + "".join(f"<li>{esc(m)}</li>" for m in g["mistakes"]) + "</ul>") if g.get("mistakes") else ""
+    extra_html = "".join(f'<h2>{esc(x["title"])}</h2>' + "".join(f"<p>{esc(t)}</p>" for t in re.split(r"\n\s*\n", x["text"]) if t.strip()) for x in g.get("sections") or [])
     hero_pin = f"/pins/{slug}-1.jpg" if img_exists(f"/pins/{slug}-1.jpg") else f"/img/{slug}.jpg"
     jump = "".join(f'<a href="#idea-{i + 1}">{i + 1}. {esc(x["title"])}</a>' for i, x in enumerate(ideas))
     picks_html = "".join(prod_card(p, tag, i == 0) for i, p in enumerate(picks_top))
@@ -645,7 +661,7 @@ def guide(g, data, photos, tag):
     for i, x in enumerate(ideas):
         rel_img = f"/img/{slug}/idea-{i + 1}.jpg"
         credit = meta[i]["credit"] if i < len(meta) and meta[i] else ""
-        fig = (f'<figure><img src="{rel_img}" alt="{esc(x["title"])} - {esc(g["short"].lower())} idea" loading="lazy">{pin_btn(data, path, rel_img, x["title"] + " | " + g["short"])}'
+        fig = (f'<figure><img src="{rel_img}" alt="{esc(x["title"])} - {esc(low(g["short"]))} idea" loading="lazy">{pin_btn(data, path, rel_img, x["title"] + " | " + g["short"])}'
                f'<figcaption class="credit">{esc(credit)}</figcaption></figure>') if img_exists(rel_img) else ""
         paras = "".join(f"<p>{esc(t)}</p>" for t in re.split(r"\n\s*\n", x["text"]) if t.strip())
         looks = "".join(f'<a href="{esc(product_url(p, tag))}" {buy_attrs()}>{BAG}{esc(p["name"])} <span class="arrow"></span></a>' for p in x.get("picks", []))
@@ -703,6 +719,7 @@ def guide(g, data, photos, tag):
 <div class="checklist-wrap"><h3>{esc(g['short'])} essentials</h3><ul class="checklist">{checklist}</ul></div>
 {plan_html}
 {idea_html}
+{extra_html}
 <h2 id="shop">Shop the whole look</h2><p>Everything from this guide in one place, from the small finishing touches to the statement pieces.</p>{shop}
 {f'<h2>Before you start</h2>{notes}' if notes else ''}
 {mistakes_html}
@@ -718,7 +735,7 @@ def guide(g, data, photos, tag):
     ld = [
         {"@context": "https://schema.org", "@type": "Article", "headline": title, "image": f"https://{data['domain']}/img/{slug}.jpg",
          "author": {"@type": "Organization", "name": data["brand"]}, "publisher": {"@type": "Organization", "name": data["brand"]},
-         "mainEntityOfPage": url},
+         "mainEntityOfPage": url, **({"dateModified": data["lastmod"][slug]} if data.get("lastmod", {}).get(slug) else {})},
         {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Home", "item": f"https://{data['domain']}/"},
             {"@type": "ListItem", "position": 2, "name": board, "item": f"https://{data['domain']}{hub_path(board)}"},
