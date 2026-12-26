@@ -8,8 +8,8 @@
       "per_day": 3
     },
     {
-      "from": "2027-02-01",
-      "per_day": 5
+      "from": "2026-12-27",
+      "per_day": 2
     }
   ],
   "guides": [
@@ -9134,6 +9134,1404 @@
         "$300+": "A leather armchair and a woodburning-style electric fireplace."
       },
       "meta_desc": "10 cabin reading nook ideas: wood walls, wool blankets, leather chairs, lanterns and plaid for a rustic lodge feel at home."
+    },
+    {
+      "slug": "valentines",
+      "board": "Seasonal & Outdoor Reading Nooks",
+      "kicker": "Valentine's",
+      "title": "A Valentine's Reading Nook for Two",
+      "short": "Valentine's Reading Nook",
+      "story": "Two mugs, one oversized blanket and a stack of love stories. Their Valentine's tradition is reading side by side by candlelight.",
+      "tip": "Soft pinks and reds, low warm light and a seat big enough for two turn any nook romantic.",
+      "pexels_query": "valentines cozy reading",
+      "keywords": "valentines reading nook, romantic reading corner, galentines book night",
+      "picks": [
+        {
+          "tier": "Budget",
+          "name": "Heart fairy lights",
+          "why": "Instant romance for the nook.",
+          "amazon_query": "heart fairy lights warm white battery"
+        },
+        {
+          "tier": "Budget",
+          "name": "Rose scented candle",
+          "why": "Soft floral scent for the evening.",
+          "amazon_query": "rose scented candle"
+        },
+        {
+          "tier": "Mid-range",
+          "name": "Oversized blush throw",
+          "why": "Big enough to share.",
+          "amazon_query": "oversized throw blanket blush"
+        },
+        {
+          "tier": "Mid-range",
+          "name": "Large floor cushions set",
+          "why": "Seating for two on the floor.",
+          "amazon_query": "large floor cushions set of 2"
+        },
+        {
+          "tier": "Splurge",
+          "name": "Velvet loveseat",
+          "why": "A reading seat built for two.",
+          "amazon_query": "velvet loveseat small"
+        },
+        {
+          "tier": "Splurge",
+          "name": "Faux rose arrangement",
+          "why": "Roses that last all February.",
+          "amazon_query": "faux roses arrangement red"
+        }
+      ],
+      "version": 3,
+      "path": "/valentines-reading-nook-ideas/",
+      "seo_title": "10 Valentine's Day Reading Nook Ideas (For Two or Just You)",
+      "intro": "Valentine's Day doesn't have to mean a crowded restaurant. A night in with a good book, someone you love (or just yourself) and a cozy corner can be far more romantic.\n\nThe ideas below turn your reading nook into a Valentine's retreat with soft color, warm light and a seat for two. Most are easy February swaps you can pack away afterwards, and they work just as well for a Galentine's book night with friends.",
+      "checklist": [
+        "A loveseat or floor cushions for two",
+        "Heart fairy lights or candlelight",
+        "A blush or red throw",
+        "Chocolates and two mugs",
+        "A stack of romance reads",
+        "Fresh or faux roses"
+      ],
+      "ideas": [
+        {
+          "title": "Make room for two",
+          "text": "A Valentine's nook needs a seat for two. A small loveseat is ideal, but two big floor cushions against the wall work just as well and cost much less.\n\nPush them close together so you can share a blanket.",
+          "pexels_query": "loveseat cozy room",
+          "picks": [
+            {
+              "name": "Velvet loveseat",
+              "amazon_query": "velvet loveseat small"
+            },
+            {
+              "name": "Large floor cushions",
+              "amazon_query": "large floor cushions set of 2"
+            }
+          ]
+        },
+        {
+          "title": "String heart lights",
+          "text": "Heart fairy lights over the nook give a soft, romantic glow. Battery lights with a timer avoid cords.\n\nWarm white looks softer than pink.",
+          "pexels_query": "heart lights romantic",
+          "picks": [
+            {
+              "name": "Heart fairy lights",
+              "amazon_query": "heart fairy lights warm white battery"
+            }
+          ]
+        },
+        {
+          "title": "Share an oversized throw",
+          "text": "One big blanket for two is half the romance. An oversized throw in blush or deep red keeps you both cozy.\n\nFaux fur or chunky knit feel the most indulgent.",
+          "pexels_query": "couple blanket cozy",
+          "picks": [
+            {
+              "name": "Oversized blush throw",
+              "amazon_query": "oversized throw blanket blush"
+            }
+          ]
+        },
+        {
+          "title": "Light candles",
+          "text": "Candlelight makes any corner romantic. Group a few on a tray, or use flameless candles near books and fabric.\n\nRose or vanilla scents suit the night.",
+          "pexels_query": "candles romantic evening",
+          "picks": [
+            {
+              "name": "Rose scented candle",
+              "amazon_query": "rose scented candle"
+            },
+            {
+              "name": "Flameless candles",
+              "amazon_query": "flameless led candles real wax"
+            }
+          ]
+        },
+        {
+          "title": "Add roses",
+          "text": "A vase of roses on the side table is the classic Valentine's touch. Faux roses last all month.\n\nA single stem in a bud vase is lovely too.",
+          "pexels_query": "roses vase table",
+          "picks": [
+            {
+              "name": "Faux roses",
+              "amazon_query": "faux roses arrangement red"
+            }
+          ]
+        },
+        {
+          "title": "Stack romance reads",
+          "text": "Keep a stack of love stories by the nook: classics, swoony new releases or a book you both want to read.\n\nTake turns reading favorite passages aloud.",
+          "pexels_query": "books stack romantic",
+          "picks": [
+            {
+              "name": "Book display stand",
+              "amazon_query": "book display stand wood set"
+            }
+          ]
+        },
+        {
+          "title": "Set out two mugs",
+          "text": "Matching mugs of hot chocolate or tea make the evening feel special.\n\nHeart-shaped or couple mugs add fun.",
+          "pexels_query": "two mugs cozy",
+          "picks": [
+            {
+              "name": "Couple mug set",
+              "amazon_query": "couple mug set"
+            }
+          ]
+        },
+        {
+          "title": "Add chocolates",
+          "text": "A box of good chocolates on a small tray is the perfect reading snack for Valentine's.\n\nA tiered tray holds treats and drinks together.",
+          "pexels_query": "chocolates box gift",
+          "picks": [
+            {
+              "name": "Small serving tray",
+              "amazon_query": "wooden serving tray with handles small"
+            }
+          ]
+        },
+        {
+          "title": "Swap in blush cushions",
+          "text": "Blush, rose or red velvet cushions turn your usual nook romantic for February.\n\nCovers pack away easily afterwards.",
+          "pexels_query": "pink cushions sofa",
+          "picks": [
+            {
+              "name": "Blush velvet cushion covers",
+              "amazon_query": "blush velvet cushion covers"
+            }
+          ]
+        },
+        {
+          "title": "Host a Galentine's book night",
+          "text": "Single or celebrating with friends? A Galentine's book swap is a lovely alternative: everyone brings a favorite book wrapped up, plus snacks.\n\nFloor cushions make room for a group.",
+          "pexels_query": "friends books cozy night",
+          "picks": [
+            {
+              "name": "Kraft wrapping paper",
+              "amazon_query": "kraft wrapping paper"
+            }
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "How do you make a romantic reading nook?",
+          "a": "Add a seat for two, heart lights or candlelight, an oversized throw, roses and a stack of romance books."
+        },
+        {
+          "q": "What is a Galentine's book night?",
+          "a": "A Valentine's-season get-together with friends where everyone brings a favorite book to swap, plus snacks."
+        },
+        {
+          "q": "How do you decorate for Valentine's on a budget?",
+          "a": "Heart fairy lights, a blush throw, one candle and a few faux roses go a long way."
+        },
+        {
+          "q": "What colors are best for Valentine's decor?",
+          "a": "Blush, rose, red and cream, with warm candlelight."
+        }
+      ],
+      "sizing": "A corner about 5 by 5 feet fits a loveseat or two big floor cushions and a small table.",
+      "costs": {
+        "Under $100": "Heart fairy lights, a blush throw, a rose candle and chocolates.",
+        "$100–$300": "Add big floor cushions, faux roses and a matching mug set.",
+        "$300+": "A velvet loveseat for two."
+      },
+      "meta_desc": "10 Valentine's reading nook ideas: a loveseat for two, heart lights, blush throws, candles and romance reads for a cozy February night in."
+    },
+    {
+      "slug": "dorm",
+      "board": "Small Space Reading Nooks",
+      "kicker": "Dorm room",
+      "title": "A Dorm Room Reading Nook",
+      "short": "Dorm Reading Nook",
+      "story": "Her roommate got the desk by the window, so she built a nook on the bed: backrest pillow, clip light, fairy lights. It's where she actually gets through her reading list.",
+      "tip": "Use the bed as the nook: a backrest pillow, a clip-on light and a caddy turn it into a reading spot.",
+      "pexels_query": "dorm room cozy bed",
+      "keywords": "dorm reading nook, dorm room reading corner, college reading spot",
+      "picks": [
+        {
+          "tier": "Budget",
+          "name": "Clip-on reading light",
+          "why": "Clips to the bed frame. No desk needed.",
+          "amazon_query": "clip on reading light rechargeable"
+        },
+        {
+          "tier": "Budget",
+          "name": "Bedside caddy",
+          "why": "Books and charger within reach.",
+          "amazon_query": "bedside caddy organizer"
+        },
+        {
+          "tier": "Mid-range",
+          "name": "Backrest reading pillow",
+          "why": "Turns the bed into a reading chair.",
+          "amazon_query": "reading pillow with arms backrest"
+        },
+        {
+          "tier": "Mid-range",
+          "name": "Soft throw",
+          "why": "Cozy without taking space.",
+          "amazon_query": "throw blanket soft knit"
+        },
+        {
+          "tier": "Splurge",
+          "name": "Folding floor chair",
+          "why": "A second reading spot that folds away.",
+          "amazon_query": "floor chair folding back support"
+        },
+        {
+          "tier": "Splurge",
+          "name": "Noise-cancelling headphones",
+          "why": "Quiet in a shared room.",
+          "amazon_query": "noise cancelling headphones"
+        }
+      ],
+      "version": 3,
+      "path": "/dorm-room-reading-nook-ideas/",
+      "seo_title": "10 Dorm Room Reading Nook Ideas (Small Space, No Drilling)",
+      "intro": "Dorm rooms are small, shared and usually come with strict rules about walls. But you can still have a reading nook, often right on your bed.\n\nThe ideas below are all damage-free and budget-friendly, so they work in a dorm, a shared flat or a tiny first apartment.",
+      "checklist": [
+        "A backrest pillow for the bed",
+        "A clip-on reading light",
+        "A bedside caddy",
+        "Fairy lights (if allowed)",
+        "A floor chair for a second spot",
+        "Headphones for shared rooms"
+      ],
+      "ideas": [
+        {
+          "title": "Make the bed your nook",
+          "text": "In a dorm, the bed is the biggest comfortable surface you have. Push it into a corner so two walls support pillows and it becomes a daybed for reading.\n\nLayer pillows against the wall for the sofa effect.",
+          "pexels_query": "bed corner pillows cozy",
+          "picks": [
+            {
+              "name": "Euro pillow inserts",
+              "amazon_query": "euro pillow insert 26x26"
+            }
+          ]
+        },
+        {
+          "title": "Get a backrest pillow",
+          "text": "A reading pillow with arms turns the bed into a proper reading chair with real back support.\n\nChoose a removable cover you can wash.",
+          "pexels_query": "reading pillow bed",
+          "picks": [
+            {
+              "name": "Backrest reading pillow",
+              "amazon_query": "reading pillow with arms backrest"
+            }
+          ]
+        },
+        {
+          "title": "Clip on a light",
+          "text": "Dorm lighting is harsh. A clip-on light on the bed frame gives proper light without needing a desk or drilling.\n\nWarm settings are easier on tired eyes.",
+          "pexels_query": "clip lamp bed reading",
+          "picks": [
+            {
+              "name": "Clip-on reading light",
+              "amazon_query": "clip on reading light rechargeable"
+            }
+          ]
+        },
+        {
+          "title": "Hang a bedside caddy",
+          "text": "A caddy that hangs on the bed frame holds books, glasses, chargers and snacks.\n\nPerfect for lofted dorm beds.",
+          "pexels_query": "bedside organizer",
+          "picks": [
+            {
+              "name": "Bedside caddy",
+              "amazon_query": "bedside caddy organizer"
+            }
+          ]
+        },
+        {
+          "title": "Add fairy lights",
+          "text": "If your dorm allows them, fairy lights make the space feel cozy. Removable hooks avoid wall damage.\n\nBattery lights avoid extra cables.",
+          "pexels_query": "fairy lights dorm",
+          "picks": [
+            {
+              "name": "Fairy lights",
+              "amazon_query": "fairy lights warm white battery timer"
+            },
+            {
+              "name": "Removable hooks",
+              "amazon_query": "removable adhesive hooks"
+            }
+          ]
+        },
+        {
+          "title": "Use a folding floor chair",
+          "text": "A folding floor chair gives you a second reading spot and folds flat under the bed.\n\nPick one with an adjustable back.",
+          "pexels_query": "floor chair room",
+          "picks": [
+            {
+              "name": "Folding floor chair",
+              "amazon_query": "floor chair folding back support"
+            }
+          ]
+        },
+        {
+          "title": "Add a soft throw",
+          "text": "A throw adds warmth and color without taking up space.\n\nChoose something that also brightens the room.",
+          "pexels_query": "throw blanket bed",
+          "picks": [
+            {
+              "name": "Soft throw",
+              "amazon_query": "throw blanket soft knit"
+            }
+          ]
+        },
+        {
+          "title": "Block out noise",
+          "text": "Shared rooms are noisy. Noise-cancelling headphones help you focus, with or without music.\n\nEarplugs are the budget option.",
+          "pexels_query": "headphones book",
+          "picks": [
+            {
+              "name": "Noise-cancelling headphones",
+              "amazon_query": "noise cancelling headphones"
+            }
+          ]
+        },
+        {
+          "title": "Use under-bed storage",
+          "text": "Keep books and blankets in under-bed boxes so the nook stays tidy.\n\nBoxes on wheels slide out easily.",
+          "pexels_query": "under bed storage",
+          "picks": [
+            {
+              "name": "Under-bed storage box",
+              "amazon_query": "under bed storage box with wheels"
+            }
+          ]
+        },
+        {
+          "title": "Add a small rug",
+          "text": "A small rug by the bed softens cold dorm floors and makes the space feel like yours.\n\nWashable rugs are practical.",
+          "pexels_query": "small rug bedroom",
+          "picks": [
+            {
+              "name": "Small washable rug",
+              "amazon_query": "washable rug 2x3 non slip"
+            }
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "How do you make a reading nook in a dorm?",
+          "a": "Push the bed into a corner, add a backrest pillow, clip a light to the frame and hang a caddy for books."
+        },
+        {
+          "q": "How do you decorate a dorm without damaging walls?",
+          "a": "Use removable adhesive hooks, clip-on lights, battery fairy lights and freestanding furniture."
+        },
+        {
+          "q": "What is the best reading light for a dorm?",
+          "a": "A rechargeable clip-on light with warm settings that attaches to the bed frame."
+        },
+        {
+          "q": "How do you read in a shared room?",
+          "a": "Noise-cancelling headphones or earplugs and a reading spot facing away from the rest of the room help a lot."
+        }
+      ],
+      "sizing": "The bed itself is the nook. A floor chair needs about 2 by 3 feet.",
+      "costs": {
+        "Under $50": "A clip light, bedside caddy and fairy lights.",
+        "$50–$100": "Add a backrest pillow and a soft throw.",
+        "$100+": "A folding floor chair and noise-cancelling headphones."
+      },
+      "meta_desc": "10 dorm room reading nook ideas: bed backrests, clip lights, floor chairs and renter-friendly decor that needs no drilling."
+    },
+    {
+      "slug": "minimalist",
+      "board": "Reading Nooks by Aesthetic",
+      "kicker": "Minimalist",
+      "title": "A Minimalist Reading Nook",
+      "short": "Minimalist Reading Nook",
+      "story": "One chair, one lamp, one small shelf with the three books she's reading. Nothing else, and it's the calmest corner she's ever had.",
+      "tip": "Keep only what you use: a good chair, a good lamp and a few books. Let empty space do the rest.",
+      "pexels_query": "minimalist chair room",
+      "keywords": "minimalist reading nook, simple reading corner, clutter free reading",
+      "picks": [
+        {
+          "tier": "Budget",
+          "name": "Slim wall shelf",
+          "why": "Holds just your current reads.",
+          "amazon_query": "small wall shelf wood"
+        },
+        {
+          "tier": "Budget",
+          "name": "Linen throw",
+          "why": "Soft, natural and neutral.",
+          "amazon_query": "linen throw blanket neutral"
+        },
+        {
+          "tier": "Mid-range",
+          "name": "Simple floor lamp",
+          "why": "Clean lines and warm light.",
+          "amazon_query": "minimalist floor lamp"
+        },
+        {
+          "tier": "Mid-range",
+          "name": "Neutral wool rug",
+          "why": "Quiet texture underfoot.",
+          "amazon_query": "neutral wool rug flat weave"
+        },
+        {
+          "tier": "Splurge",
+          "name": "Wood lounge chair",
+          "why": "The one piece worth investing in.",
+          "amazon_query": "low wooden lounge chair"
+        },
+        {
+          "tier": "Splurge",
+          "name": "Lidded storage box",
+          "why": "Everything else, out of sight.",
+          "amazon_query": "wooden storage box with lid"
+        }
+      ],
+      "version": 3,
+      "path": "/minimalist-reading-nook-ideas/",
+      "seo_title": "10 Minimalist Reading Nook Ideas: Calm, Simple, Clutter-Free",
+      "intro": "A minimalist reading nook is about doing more with less. One great chair, one good lamp and a small number of books, in a corner with room to breathe.\n\nIt's the easiest nook to keep tidy and one of the most restful to sit in. The ideas below focus on choosing a few things well and hiding everything else.",
+      "checklist": [
+        "One well-made chair",
+        "One lamp with warm light",
+        "A small shelf with only current reads",
+        "Neutral colors",
+        "Natural textures: wood, linen, wool",
+        "Hidden storage for everything else"
+      ],
+      "ideas": [
+        {
+          "title": "Choose one great chair",
+          "text": "In a minimalist nook, the chair is everything. Invest in one that's comfortable and beautifully made, with clean lines.\n\nWood frames with linen or wool cushions suit the look.",
+          "pexels_query": "minimalist lounge chair",
+          "picks": [
+            {
+              "name": "Wood lounge chair",
+              "amazon_query": "low wooden lounge chair"
+            }
+          ]
+        },
+        {
+          "title": "Use one good lamp",
+          "text": "A single floor lamp with a simple shade gives all the light you need.\n\nWarm bulbs stop a minimal space feeling cold.",
+          "pexels_query": "minimalist floor lamp",
+          "picks": [
+            {
+              "name": "Simple floor lamp",
+              "amazon_query": "minimalist floor lamp"
+            }
+          ]
+        },
+        {
+          "title": "Keep only current reads",
+          "text": "A slim shelf holds the two or three books you're reading now. Store the rest elsewhere.\n\nFewer books on show makes each one feel chosen.",
+          "pexels_query": "few books shelf minimal",
+          "picks": [
+            {
+              "name": "Slim wall shelf",
+              "amazon_query": "small wall shelf wood"
+            }
+          ]
+        },
+        {
+          "title": "Stick to neutrals",
+          "text": "White, oatmeal, grey and warm wood keep the corner calm.\n\nOne muted accent color is plenty.",
+          "pexels_query": "neutral interior calm",
+          "picks": [
+            {
+              "name": "Neutral cushion cover",
+              "amazon_query": "linen cushion covers set"
+            }
+          ]
+        },
+        {
+          "title": "Add texture, not stuff",
+          "text": "Minimal doesn't have to feel cold. A linen throw and a wool rug add warmth through texture.\n\nTexture replaces decoration.",
+          "pexels_query": "linen throw chair",
+          "picks": [
+            {
+              "name": "Linen throw",
+              "amazon_query": "linen throw blanket neutral"
+            }
+          ]
+        },
+        {
+          "title": "Lay a simple rug",
+          "text": "A flat-weave wool rug defines the nook quietly.\n\nAvoid busy patterns.",
+          "pexels_query": "wool rug minimal",
+          "picks": [
+            {
+              "name": "Neutral wool rug",
+              "amazon_query": "neutral wool rug flat weave"
+            }
+          ]
+        },
+        {
+          "title": "Hide everything else",
+          "text": "A lidded box keeps chargers, notebooks and stray books out of sight.\n\nIf you don't use it in the nook, it doesn't live there.",
+          "pexels_query": "storage box minimal",
+          "picks": [
+            {
+              "name": "Lidded storage box",
+              "amazon_query": "wooden storage box with lid"
+            }
+          ]
+        },
+        {
+          "title": "Use one plant",
+          "text": "A single plant adds life without clutter.\n\nA sculptural snake plant suits the look.",
+          "pexels_query": "single plant minimal room",
+          "picks": [
+            {
+              "name": "Snake plant",
+              "amazon_query": "snake plant live"
+            }
+          ]
+        },
+        {
+          "title": "Leave empty space",
+          "text": "Empty wall and floor around the chair is what makes minimalism restful.\n\nResist filling every gap.",
+          "pexels_query": "empty wall chair minimal",
+          "picks": [
+            {
+              "name": "Picture ledge",
+              "amazon_query": "picture ledge shelf set of 3 wood"
+            }
+          ]
+        },
+        {
+          "title": "Keep it phone-free",
+          "text": "A minimalist nook is a place to focus. Leave your phone in another room while you read.\n\nA small charging box elsewhere helps.",
+          "pexels_query": "reading book calm",
+          "picks": [
+            {
+              "name": "Charging box",
+              "amazon_query": "charging station box"
+            }
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "What is a minimalist reading nook?",
+          "a": "A simple reading corner with one great chair, one lamp, a few current books and neutral textures, with clutter hidden away."
+        },
+        {
+          "q": "How do you make a minimalist space feel cozy?",
+          "a": "Use warm light and natural textures like linen and wool instead of extra decoration."
+        },
+        {
+          "q": "How many books should be in a minimalist nook?",
+          "a": "Just the two or three you're reading now. Keep the rest on another shelf."
+        },
+        {
+          "q": "What colors suit a minimalist nook?",
+          "a": "White, oatmeal, grey and warm wood, with at most one muted accent."
+        }
+      ],
+      "sizing": "A corner about 3 by 4 feet. Leave empty space around the chair; it's part of the look.",
+      "costs": {
+        "Under $100": "A linen throw, a slim wall shelf and a simple lamp.",
+        "$100–$300": "Add a neutral wool rug and a lidded storage box.",
+        "$300+": "A quality wood-frame lounge chair."
+      },
+      "meta_desc": "10 minimalist reading nook ideas: one great chair, one lamp, a few books and neutral textures for a calm, clutter-free reading corner."
+    },
+    {
+      "slug": "victorian",
+      "board": "Reading Nooks by Aesthetic",
+      "kicker": "Victorian",
+      "title": "A Victorian Reading Nook",
+      "short": "Victorian Reading Nook",
+      "story": "A tufted velvet chair, a fringed lamp and a stack of Dickens. It feels like a parlour from 1880, with better heating.",
+      "tip": "Layer pattern, tassels and dark wood, then add a tufted chair and a fringed lamp.",
+      "pexels_query": "victorian interior parlor",
+      "keywords": "victorian reading nook, parlour reading corner, antique reading chair",
+      "picks": [
+        {
+          "tier": "Budget",
+          "name": "Ornate picture frames",
+          "why": "Gilded frames for portraits and prints.",
+          "amazon_query": "ornate gold picture frames vintage"
+        },
+        {
+          "tier": "Budget",
+          "name": "Tassel curtain tiebacks",
+          "why": "Victorian detail for your drapes.",
+          "amazon_query": "tassel curtain tiebacks"
+        },
+        {
+          "tier": "Mid-range",
+          "name": "Fringed table lamp",
+          "why": "The parlour classic.",
+          "amazon_query": "fringed table lamp vintage"
+        },
+        {
+          "tier": "Mid-range",
+          "name": "Damask wallpaper",
+          "why": "Rich pattern behind the chair.",
+          "amazon_query": "damask peel and stick wallpaper"
+        },
+        {
+          "tier": "Splurge",
+          "name": "Tufted velvet armchair",
+          "why": "The centrepiece of the parlour.",
+          "amazon_query": "tufted velvet armchair"
+        },
+        {
+          "tier": "Splurge",
+          "name": "Velvet footstool",
+          "why": "Feet up, Victorian style.",
+          "amazon_query": "tufted velvet footstool"
+        }
+      ],
+      "version": 3,
+      "path": "/victorian-reading-nook-ideas/",
+      "seo_title": "10 Victorian Reading Nook Ideas: Ornate, Romantic and Cozy",
+      "intro": "A Victorian reading nook feels like a parlour from another century: tufted velvet, fringed lamps, patterned wallpaper, dark wood and plenty of curious details. It's opulent, romantic and very cozy.\n\nThe ideas below capture the look without needing a period house, using a few key pieces and lots of rich texture.",
+      "checklist": [
+        "A tufted velvet chair",
+        "A fringed or tasselled lamp",
+        "Patterned wallpaper",
+        "Dark wood furniture",
+        "Ornate frames",
+        "Lace or heavy drapes"
+      ],
+      "ideas": [
+        {
+          "title": "Choose a tufted velvet chair",
+          "text": "A button-tufted velvet armchair in emerald, burgundy or plum is the heart of a Victorian nook.\n\nCurved arms and turned legs add authenticity.",
+          "pexels_query": "tufted velvet armchair",
+          "picks": [
+            {
+              "name": "Tufted velvet armchair",
+              "amazon_query": "tufted velvet armchair"
+            }
+          ]
+        },
+        {
+          "title": "Use a fringed lamp",
+          "text": "A fringed or beaded lampshade is pure Victorian parlour and gives a soft, warm light.\n\nPair with a warm bulb.",
+          "pexels_query": "fringe lamp vintage",
+          "picks": [
+            {
+              "name": "Fringed table lamp",
+              "amazon_query": "fringed table lamp vintage"
+            }
+          ]
+        },
+        {
+          "title": "Add patterned wallpaper",
+          "text": "Damask, floral or William Morris-style patterns set the scene. Peel-and-stick works for renters.\n\nOne wall behind the chair is enough.",
+          "pexels_query": "damask wallpaper",
+          "picks": [
+            {
+              "name": "Damask wallpaper",
+              "amazon_query": "damask peel and stick wallpaper"
+            }
+          ]
+        },
+        {
+          "title": "Bring in dark wood",
+          "text": "A dark wood side table or bookcase with carved details suits the period.\n\nSecondhand shops are full of them.",
+          "pexels_query": "antique wood table",
+          "picks": [
+            {
+              "name": "Antique-style side table",
+              "amazon_query": "antique style side table wood"
+            }
+          ]
+        },
+        {
+          "title": "Hang gilded frames",
+          "text": "Portraits, silhouettes and botanical prints in ornate gold frames create a parlour gallery.\n\nHang them close together.",
+          "pexels_query": "gilded frames wall",
+          "picks": [
+            {
+              "name": "Ornate picture frames",
+              "amazon_query": "ornate gold picture frames vintage"
+            }
+          ]
+        },
+        {
+          "title": "Dress the window",
+          "text": "Heavy drapes with tassel tiebacks, layered over lace, are classic Victorian.\n\nVelvet in a jewel tone looks richest.",
+          "pexels_query": "velvet drapes tassel",
+          "picks": [
+            {
+              "name": "Tassel curtain tiebacks",
+              "amazon_query": "tassel curtain tiebacks"
+            }
+          ]
+        },
+        {
+          "title": "Add a velvet footstool",
+          "text": "A tufted footstool matches the chair and lets you put your feet up.\n\nIt doubles as a seat for guests.",
+          "pexels_query": "velvet footstool",
+          "picks": [
+            {
+              "name": "Velvet footstool",
+              "amazon_query": "tufted velvet footstool"
+            }
+          ]
+        },
+        {
+          "title": "Use a lace runner",
+          "text": "A lace doily or runner on the side table is a delicate period touch.\n\nCream or ivory lace looks most authentic.",
+          "pexels_query": "lace table runner",
+          "picks": [
+            {
+              "name": "Lace table runner",
+              "amazon_query": "lace table runner"
+            }
+          ]
+        },
+        {
+          "title": "Display curiosities",
+          "text": "Victorians loved collections: shells, butterflies, old keys, a cloche. A few on the shelf add character.\n\nGroup them on a tray.",
+          "pexels_query": "curiosity cabinet",
+          "picks": [
+            {
+              "name": "Glass cloche",
+              "amazon_query": "glass cloche dome"
+            }
+          ]
+        },
+        {
+          "title": "Read the Victorians",
+          "text": "Keep Dickens, the Brontës and Wilkie Collins on the shelf beside you.\n\nClothbound editions suit the look.",
+          "pexels_query": "antique books",
+          "picks": [
+            {
+              "name": "Clothbound classics",
+              "amazon_query": "clothbound classics set"
+            }
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "What is a Victorian reading nook?",
+          "a": "A reading corner in 19th-century parlour style: tufted velvet chairs, fringed lamps, patterned wallpaper, dark wood and ornate frames."
+        },
+        {
+          "q": "What colors are Victorian decor?",
+          "a": "Deep jewel tones like emerald, burgundy and plum, with dark wood and gold."
+        },
+        {
+          "q": "How do you get the Victorian look on a budget?",
+          "a": "Secondhand dark wood furniture, peel-and-stick damask wallpaper and thrifted gilded frames."
+        },
+        {
+          "q": "Is Victorian decor the same as gothic?",
+          "a": "They overlap. Victorian is more romantic and ornate; gothic is darker and more dramatic."
+        }
+      ],
+      "sizing": "A corner about 5 by 5 feet fits a tufted chair, a small table and a lamp.",
+      "costs": {
+        "Under $100": "Tassel tiebacks, ornate frames and a lace runner.",
+        "$100–$300": "Add a fringed lamp, patterned wallpaper and a velvet footstool.",
+        "$300+": "A tufted velvet armchair."
+      },
+      "meta_desc": "10 Victorian reading nook ideas: tufted velvet chairs, fringed lamps, patterned wallpaper, dark wood and antique details."
+    },
+    {
+      "slug": "witchy",
+      "board": "Reading Nooks by Aesthetic",
+      "kicker": "Cottage witch",
+      "title": "A Cottage Witch Reading Nook",
+      "short": "Cottage Witch Nook",
+      "story": "Dried herbs over the window, a candle burning and a stack of old spellbook-looking hardbacks. It's her favorite place on a stormy evening.",
+      "tip": "Hang dried herbs, add candles and crystals, and stack old leather-look books.",
+      "pexels_query": "herbs candles books cozy",
+      "keywords": "witchy reading nook, cottage witch decor, cottagecore witch reading corner",
+      "picks": [
+        {
+          "tier": "Budget",
+          "name": "Dried herb bundles",
+          "why": "Hang over the window or shelf.",
+          "amazon_query": "dried herb bundles lavender rosemary"
+        },
+        {
+          "tier": "Budget",
+          "name": "Apothecary jars",
+          "why": "Store herbs, stones and tea.",
+          "amazon_query": "glass apothecary jar"
+        },
+        {
+          "tier": "Mid-range",
+          "name": "Crystal set",
+          "why": "Earthy color and texture on the shelf.",
+          "amazon_query": "crystal set display"
+        },
+        {
+          "tier": "Mid-range",
+          "name": "Brass lantern",
+          "why": "Soft, flickering light.",
+          "amazon_query": "brass lantern led candle"
+        },
+        {
+          "tier": "Splurge",
+          "name": "Green velvet armchair",
+          "why": "Deep, earthy and enchanting.",
+          "amazon_query": "green velvet accent chair"
+        },
+        {
+          "tier": "Splurge",
+          "name": "Moss green wallpaper",
+          "why": "Forest walls behind the chair.",
+          "amazon_query": "moss green peel and stick wallpaper"
+        }
+      ],
+      "version": 3,
+      "path": "/witchy-reading-nook-ideas/",
+      "seo_title": "10 Cottage Witch Reading Nook Ideas: Herbs, Candles and Old Books",
+      "intro": "A cottage witch reading nook blends cottagecore warmth with a little magic: dried herbs, candlelight, crystals, old books and deep greens. It's earthy, cozy and enchanting.\n\nThe ideas below are about atmosphere and natural materials. It's perfect for fantasy and folklore readers.",
+      "checklist": [
+        "Dried herbs or flowers hanging",
+        "Candles (flameless near books)",
+        "Crystals or stones on the shelf",
+        "Old leather-look books",
+        "Deep green or earthy colors",
+        "A woven basket or apothecary jars"
+      ],
+      "ideas": [
+        {
+          "title": "Hang dried herbs",
+          "text": "Bundles of lavender, rosemary and sage hung from a beam or curtain pole are the cottage witch signature.\n\nTie with twine and hang out of direct sun.",
+          "pexels_query": "dried herbs hanging",
+          "picks": [
+            {
+              "name": "Dried herb bundles",
+              "amazon_query": "dried herb bundles lavender rosemary"
+            }
+          ]
+        },
+        {
+          "title": "Light candles",
+          "text": "Candlelight gives the nook its glow. Beeswax or herbal scents suit the look.\n\nUse flameless candles near paper.",
+          "pexels_query": "candles herbs table",
+          "picks": [
+            {
+              "name": "Flameless candles",
+              "amazon_query": "flameless led candles real wax"
+            }
+          ]
+        },
+        {
+          "title": "Display crystals",
+          "text": "Amethyst, quartz and other stones on the shelf add color and texture.\n\nGroup them on a small tray or in a bowl.",
+          "pexels_query": "crystals shelf",
+          "picks": [
+            {
+              "name": "Crystal set",
+              "amazon_query": "crystal set display"
+            }
+          ]
+        },
+        {
+          "title": "Use apothecary jars",
+          "text": "Glass jars of dried flowers, tea and stones look like an old herbalist's shelf.\n\nAdd handwritten labels.",
+          "pexels_query": "apothecary jars shelf",
+          "picks": [
+            {
+              "name": "Apothecary jars",
+              "amazon_query": "glass apothecary jar"
+            }
+          ]
+        },
+        {
+          "title": "Stack old books",
+          "text": "Old leather-look or cloth-bound books look like spellbooks on the shelf.\n\nThrift shops are full of them.",
+          "pexels_query": "old books stack candle",
+          "picks": [
+            {
+              "name": "Vintage decorative books",
+              "amazon_query": "vintage decorative books set"
+            }
+          ]
+        },
+        {
+          "title": "Go deep green",
+          "text": "Moss, sage and forest greens make the nook feel like a woodland cottage.\n\nPeel-and-stick wallpaper works for renters.",
+          "pexels_query": "green wall cozy",
+          "picks": [
+            {
+              "name": "Moss green wallpaper",
+              "amazon_query": "moss green peel and stick wallpaper"
+            }
+          ]
+        },
+        {
+          "title": "Choose a velvet chair",
+          "text": "A green or burgundy velvet chair is cozy and a little mysterious.\n\nA vintage armchair with a throw works too.",
+          "pexels_query": "green velvet chair",
+          "picks": [
+            {
+              "name": "Green velvet armchair",
+              "amazon_query": "green velvet accent chair"
+            }
+          ]
+        },
+        {
+          "title": "Add a brass lantern",
+          "text": "A brass lantern with a flickering candle gives a warm, old-world glow.\n\nLED candles are safest.",
+          "pexels_query": "brass lantern",
+          "picks": [
+            {
+              "name": "Brass lantern",
+              "amazon_query": "brass lantern led candle"
+            }
+          ]
+        },
+        {
+          "title": "Keep a tea ritual",
+          "text": "Herbal tea brewed in a little pot is part of the cottage witch reading ritual.\n\nA tin of loose leaf and an infuser mug are all you need.",
+          "pexels_query": "herbal tea pot",
+          "picks": [
+            {
+              "name": "Teapot with infuser",
+              "amazon_query": "teapot with infuser glass"
+            }
+          ]
+        },
+        {
+          "title": "Read folklore and fantasy",
+          "text": "Keep folklore, fairy tales and witchy fantasy by the chair.\n\nA book stand shows off your current read.",
+          "pexels_query": "fantasy book candle",
+          "picks": [
+            {
+              "name": "Wooden book stand",
+              "amazon_query": "wooden book stand reading"
+            }
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "What is a cottage witch reading nook?",
+          "a": "A cozy reading corner with dried herbs, candles, crystals, old books and deep earthy greens."
+        },
+        {
+          "q": "How do you hang dried herbs?",
+          "a": "Tie small bundles with twine and hang them upside down from a beam or pole, out of direct sun."
+        },
+        {
+          "q": "What colors are witchy decor?",
+          "a": "Moss and forest green, burgundy, deep brown and cream, with brass accents."
+        },
+        {
+          "q": "Is witchy decor the same as cottagecore?",
+          "a": "It builds on cottagecore with darker colors and magical details like herbs, crystals and candles."
+        }
+      ],
+      "sizing": "A corner about 4 by 4 feet fits a chair, a small table and a shelf.",
+      "costs": {
+        "Under $100": "Dried herb bundles, candles and apothecary jars.",
+        "$100–$300": "Add a velvet chair throw, a brass lantern and a crystal set.",
+        "$300+": "A vintage armchair and dark green walls."
+      },
+      "meta_desc": "10 cottage witch reading nook ideas: dried herbs, candles, crystals, old books and moody greens for a cozy, enchanted reading corner."
+    },
+    {
+      "slug": "scifi",
+      "board": "Reading Nooks for Every Reader",
+      "kicker": "For sci-fi readers",
+      "title": "A Sci-Fi Reader's Reading Nook",
+      "short": "Sci-Fi Reading Nook",
+      "story": "A galaxy projector on the ceiling, a moon lamp glowing and a shelf of space operas. It feels like reading on a starship.",
+      "tip": "Use cool-toned accent lighting with a warm reading light, and add one space-age centerpiece.",
+      "pexels_query": "space themed room lights",
+      "keywords": "sci fi reading nook, space reading corner, sci fi book lover decor",
+      "picks": [
+        {
+          "tier": "Budget",
+          "name": "Moon lamp",
+          "why": "A glowing moon on your side table.",
+          "amazon_query": "moon lamp 3d"
+        },
+        {
+          "tier": "Budget",
+          "name": "Galaxy projector",
+          "why": "Stars across the ceiling.",
+          "amazon_query": "galaxy star projector"
+        },
+        {
+          "tier": "Mid-range",
+          "name": "LED strip lights",
+          "why": "Soft accent glow behind the shelves.",
+          "amazon_query": "led strip lights bedroom app control"
+        },
+        {
+          "tier": "Mid-range",
+          "name": "Star map print",
+          "why": "The night sky above your chair.",
+          "amazon_query": "star map print constellation"
+        },
+        {
+          "tier": "Splurge",
+          "name": "Egg pod chair",
+          "why": "A seat that feels like a spaceship.",
+          "amazon_query": "egg pod chair"
+        },
+        {
+          "tier": "Splurge",
+          "name": "Swivel accent chair",
+          "why": "Futuristic and comfortable.",
+          "amazon_query": "swivel accent chair"
+        }
+      ],
+      "version": 3,
+      "path": "/sci-fi-reading-nook-ideas/",
+      "seo_title": "10 Sci-Fi Reading Nook Ideas: Space-Age Cozy",
+      "intro": "A sci-fi reader's nook should feel like a spaceship cabin or an observatory: soft glowing lights, a futuristic chair and a few nods to the stars. It's the perfect place to lose yourself in a space opera.\n\nThe ideas below mix cool accent lighting with a warm reading light, so it looks futuristic and still feels cozy.",
+      "checklist": [
+        "A futuristic chair: egg, pod or swivel",
+        "A moon or planet lamp",
+        "A galaxy projector for the ceiling",
+        "Warm reading light for the page",
+        "Space art or a star map",
+        "Shelves for your series"
+      ],
+      "ideas": [
+        {
+          "title": "Pick a futuristic chair",
+          "text": "An egg, pod or swivel chair instantly feels space-age and cocoons you for long reads.\n\nWhite or grey suits the futuristic look.",
+          "pexels_query": "egg chair modern",
+          "picks": [
+            {
+              "name": "Egg pod chair",
+              "amazon_query": "egg pod chair"
+            }
+          ]
+        },
+        {
+          "title": "Add a moon lamp",
+          "text": "A 3D moon lamp on the side table glows softly and looks amazing.\n\nMost change color and run on a battery.",
+          "pexels_query": "moon lamp",
+          "picks": [
+            {
+              "name": "Moon lamp",
+              "amazon_query": "moon lamp 3d"
+            }
+          ]
+        },
+        {
+          "title": "Project a galaxy",
+          "text": "A galaxy projector fills the ceiling with stars and nebulae, perfect for evening reading.\n\nUse it for atmosphere, with a separate reading light.",
+          "pexels_query": "galaxy projector room",
+          "picks": [
+            {
+              "name": "Galaxy projector",
+              "amazon_query": "galaxy star projector"
+            }
+          ]
+        },
+        {
+          "title": "Keep warm light for the page",
+          "text": "Cool lights look great but are tiring to read by. A warm reading lamp keeps the page comfortable.\n\nA sleek arc lamp suits the look.",
+          "pexels_query": "modern floor lamp",
+          "picks": [
+            {
+              "name": "Arc floor lamp",
+              "amazon_query": "arc floor lamp reading warm"
+            }
+          ]
+        },
+        {
+          "title": "Add LED accents",
+          "text": "LED strips behind shelves glow like a ship's console.\n\nApp control lets you choose the color.",
+          "pexels_query": "led strip shelf",
+          "picks": [
+            {
+              "name": "LED strip lights",
+              "amazon_query": "led strip lights bedroom app control"
+            }
+          ]
+        },
+        {
+          "title": "Hang a star map",
+          "text": "A constellation map or space art print above the chair brings the stars in.\n\nNASA-style prints look striking.",
+          "pexels_query": "star map wall",
+          "picks": [
+            {
+              "name": "Star map print",
+              "amazon_query": "star map print constellation"
+            }
+          ]
+        },
+        {
+          "title": "Use planet bookends",
+          "text": "Planet or rocket bookends hold up long series.\n\nHeavy metal or resin ones work best.",
+          "pexels_query": "rocket model shelf",
+          "picks": [
+            {
+              "name": "Planet bookends",
+              "amazon_query": "planet bookends"
+            }
+          ]
+        },
+        {
+          "title": "Display a model",
+          "text": "A rocket, spaceship or telescope model on the shelf adds a centerpiece.\n\nBuild kits make a fun project.",
+          "pexels_query": "telescope room",
+          "picks": [
+            {
+              "name": "Space model kit",
+              "amazon_query": "space shuttle model kit"
+            }
+          ]
+        },
+        {
+          "title": "Choose a sleek side table",
+          "text": "A round metal or glass side table suits the futuristic look.\n\nKeep it uncluttered.",
+          "pexels_query": "modern side table",
+          "picks": [
+            {
+              "name": "Modern side table",
+              "amazon_query": "modern side table metal round"
+            }
+          ]
+        },
+        {
+          "title": "Shelve the classics",
+          "text": "Keep your favorite series and sci-fi classics within reach.\n\nFace out a few covers; sci-fi art is often stunning.",
+          "pexels_query": "bookshelf sci fi books",
+          "picks": [
+            {
+              "name": "Book display stand",
+              "amazon_query": "book display stand wood set"
+            }
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "How do you make a sci-fi reading nook?",
+          "a": "Add a futuristic chair, a moon lamp, a galaxy projector and space art, with a warm reading lamp for the page."
+        },
+        {
+          "q": "What lighting suits a sci-fi nook?",
+          "a": "Cool LED accents and a galaxy projector for mood, plus a warm reading light."
+        },
+        {
+          "q": "What chair looks futuristic?",
+          "a": "Egg, pod and swivel chairs in white or grey."
+        },
+        {
+          "q": "Can you read by a galaxy projector?",
+          "a": "Not comfortably. Use it for atmosphere and keep a warm lamp for reading."
+        }
+      ],
+      "sizing": "A corner about 4 by 4 feet fits a pod or swivel chair, a small table and a lamp.",
+      "costs": {
+        "Under $100": "A moon lamp, a galaxy projector and a star map print.",
+        "$100–$300": "Add LED strip lights and a planet bookend set.",
+        "$300+": "An egg or pod chair."
+      },
+      "meta_desc": "10 sci-fi reading nook ideas: galaxy projectors, moon lamps, egg chairs, LED accents and space art for science fiction readers."
+    },
+    {
+      "slug": "hammock",
+      "board": "Reading Nooks by Aesthetic",
+      "kicker": "Swing & hammock",
+      "title": "An Indoor Hammock or Swing Reading Nook",
+      "short": "Indoor Hammock Nook",
+      "story": "A rattan swing chair by the window and a pile of cushions inside. She reads there every evening, gently rocking.",
+      "tip": "Use a stand if you can't fix to a joist, fill it with cushions and keep a light and table within reach.",
+      "pexels_query": "hanging chair indoor",
+      "keywords": "indoor hammock reading nook, swing chair reading corner, hanging chair nook",
+      "picks": [
+        {
+          "tier": "Budget",
+          "name": "Macramé swing chair",
+          "why": "Boho, light and easy to hang.",
+          "amazon_query": "macrame hanging chair"
+        },
+        {
+          "tier": "Budget",
+          "name": "Seat cushion set",
+          "why": "Comfort for long reads.",
+          "amazon_query": "hanging chair cushion"
+        },
+        {
+          "tier": "Mid-range",
+          "name": "Hanging chair stand",
+          "why": "No ceiling fixing needed.",
+          "amazon_query": "hanging chair stand"
+        },
+        {
+          "tier": "Mid-range",
+          "name": "Rattan swing chair",
+          "why": "The classic cocoon shape.",
+          "amazon_query": "rattan hanging chair"
+        },
+        {
+          "tier": "Splurge",
+          "name": "Egg chair with stand",
+          "why": "Everything in one.",
+          "amazon_query": "hanging egg chair with stand"
+        },
+        {
+          "tier": "Splurge",
+          "name": "Round rug",
+          "why": "Soft landing underneath.",
+          "amazon_query": "round jute rug 6ft"
+        }
+      ],
+      "version": 3,
+      "path": "/indoor-hammock-swing-reading-nook-ideas/",
+      "seo_title": "10 Indoor Hammock and Swing Chair Reading Nook Ideas",
+      "intro": "A hanging chair or indoor hammock makes a magical reading nook: you're cocooned, gently swaying and completely relaxed. It's also a statement piece that transforms a corner.\n\nThe ideas below cover choosing the right swing, hanging it safely and making it comfortable enough for long reads.",
+      "checklist": [
+        "A hanging chair or hammock",
+        "A stand or ceiling joist fixing",
+        "Plenty of cushions",
+        "A side table at reach",
+        "A reading light",
+        "A rug underneath"
+      ],
+      "ideas": [
+        {
+          "title": "Choose your swing",
+          "text": "Egg chairs cocoon you; macramé chairs are light and boho; hammock chairs let you sit or lie. Pick by space and style.\n\nEgg chairs with stands are the easiest option.",
+          "pexels_query": "hanging egg chair room",
+          "picks": [
+            {
+              "name": "Egg chair with stand",
+              "amazon_query": "hanging egg chair with stand"
+            }
+          ]
+        },
+        {
+          "title": "Use a stand",
+          "text": "A freestanding stand means no ceiling fixing, which suits renters and lets you move the chair.\n\nCheck the weight limit.",
+          "pexels_query": "hanging chair stand",
+          "picks": [
+            {
+              "name": "Hanging chair stand",
+              "amazon_query": "hanging chair stand"
+            }
+          ]
+        },
+        {
+          "title": "Or fix to a joist",
+          "text": "If hanging from the ceiling, screw a rated hook into a joist, never just plasterboard.\n\nIf in doubt, use a stand or ask a professional.",
+          "pexels_query": "ceiling hook chair",
+          "picks": [
+            {
+              "name": "Heavy-duty ceiling hook",
+              "amazon_query": "heavy duty ceiling hook hanging chair"
+            }
+          ]
+        },
+        {
+          "title": "Fill it with cushions",
+          "text": "A thick seat cushion and a few pillows make the swing comfortable for hours.\n\nChoose washable covers.",
+          "pexels_query": "hanging chair cushions",
+          "picks": [
+            {
+              "name": "Hanging chair cushion",
+              "amazon_query": "hanging chair cushion"
+            }
+          ]
+        },
+        {
+          "title": "Hang by a window",
+          "text": "Natural light and a view make a hanging chair even more relaxing.\n\nLeave room to swing without hitting the wall.",
+          "pexels_query": "swing chair window",
+          "picks": [
+            {
+              "name": "Sheer curtains",
+              "amazon_query": "sheer white curtains linen look"
+            }
+          ]
+        },
+        {
+          "title": "Add a side table",
+          "text": "A small table within arm's reach holds your tea and book.\n\nPlace it outside the swing path.",
+          "pexels_query": "side table plant",
+          "picks": [
+            {
+              "name": "Small side table",
+              "amazon_query": "small round side table"
+            }
+          ]
+        },
+        {
+          "title": "Light it for evenings",
+          "text": "A floor lamp angled over the chair gives reading light without cords near the swing.\n\nAn arc lamp reaches well.",
+          "pexels_query": "lamp hanging chair evening",
+          "picks": [
+            {
+              "name": "Arc floor lamp",
+              "amazon_query": "arc floor lamp reading warm"
+            }
+          ]
+        },
+        {
+          "title": "Lay a rug underneath",
+          "text": "A round rug under the chair defines the nook and softens the floor.\n\nJute suits rattan and macramé.",
+          "pexels_query": "round rug hanging chair",
+          "picks": [
+            {
+              "name": "Round jute rug",
+              "amazon_query": "round jute rug 6ft"
+            }
+          ]
+        },
+        {
+          "title": "Add a sheepskin",
+          "text": "A sheepskin inside the chair adds softness and warmth.\n\nFaux sheepskins wash easily.",
+          "pexels_query": "sheepskin hanging chair",
+          "picks": [
+            {
+              "name": "Faux sheepskin",
+              "amazon_query": "faux sheepskin rug chair throw"
+            }
+          ]
+        },
+        {
+          "title": "Surround it with plants",
+          "text": "Plants around a hanging chair make it feel like a treehouse.\n\nTrailing plants on shelves work well.",
+          "pexels_query": "plants hanging chair",
+          "picks": [
+            {
+              "name": "Pothos plant",
+              "amazon_query": "pothos plant live"
+            }
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Can you hang a swing chair indoors?",
+          "a": "Yes, from a ceiling joist with a rated hook, or on a freestanding stand."
+        },
+        {
+          "q": "How much space does a hanging chair need?",
+          "a": "About 4 by 4 feet plus room to swing."
+        },
+        {
+          "q": "Are hanging chairs comfortable for reading?",
+          "a": "Yes, with a thick seat cushion and pillows for back support."
+        },
+        {
+          "q": "Do you need a stand for a hanging chair?",
+          "a": "Only if you can't fix to a ceiling joist. Stands are renter-friendly and movable."
+        }
+      ],
+      "sizing": "A hanging chair needs about 4 by 4 feet of floor space plus swing room. A hammock needs much more.",
+      "costs": {
+        "Under $100": "A macramé swing chair and cushions.",
+        "$100–$300": "A rattan hanging chair, or a stand for an existing chair.",
+        "$300+": "An egg chair with stand and a thick cushion set."
+      },
+      "meta_desc": "10 indoor hammock and swing chair reading nook ideas: hanging chairs, stands, cushions, lighting and safe installation tips."
     }
   ],
   "pinterest_verify": "d5b015a6ecd556ccd2058fe24edf905f",
