@@ -4,19 +4,19 @@
   "date": "2026-12-26"
  },
  "fantasy": {
-  "hash": "07b64d53213ab12b",
+  "hash": "58ec8a133a703f95",
   "date": "2026-12-26"
  },
  "closet": {
-  "hash": "c21c91914939b290",
+  "hash": "802d07f725251c81",
   "date": "2026-12-26"
  },
  "rainy-day": {
-  "hash": "51dadf4c34deba98",
+  "hash": "e29f0eb1a86e8f18",
   "date": "2026-12-26"
  },
  "toddler": {
-  "hash": "70c6f9feb05845d5",
+  "hash": "e24805e0f261c5ca",
   "date": "2026-12-26"
  },
  "cottagecore": {
@@ -32,11 +32,11 @@
   "date": "2026-12-26"
  },
  "snow-day": {
-  "hash": "ce98b419ecacad02",
+  "hash": "aeabfbbe5bccf334",
   "date": "2026-12-26"
  },
  "teen": {
-  "hash": "86999f7eb782d201",
+  "hash": "1e9957bc97cfd181",
   "date": "2026-12-26"
  },
  "boho": {
@@ -213,6 +213,62 @@
  },
  "eclectic": {
   "hash": "0aaa835052779df3",
+  "date": "2026-12-26"
+ },
+ "reading-chairs": {
+  "hash": "435b6d4c1f49cf77",
+  "date": "2026-12-26"
+ },
+ "lighting": {
+  "hash": "44fb0498e49fa6d9",
+  "date": "2026-12-26"
+ },
+ "alcove": {
+  "hash": "f54e6598b98b14d4",
+  "date": "2026-12-26"
+ },
+ "fireplace": {
+  "hash": "1ecd5b299e896248",
+  "date": "2026-12-26"
+ },
+ "porch": {
+  "hash": "11fe4302bff8c9df",
+  "date": "2026-12-26"
+ },
+ "hallway": {
+  "hash": "db25320eed6989b4",
+  "date": "2026-12-26"
+ },
+ "sage-green": {
+  "hash": "af5a0a0a8a31fdb4",
+  "date": "2026-12-26"
+ },
+ "pink": {
+  "hash": "af813830d3804761",
+  "date": "2026-12-26"
+ },
+ "manga": {
+  "hash": "ff36ec513532b1c7",
+  "date": "2026-12-26"
+ },
+ "floor": {
+  "hash": "ef21d6857da9ee54",
+  "date": "2026-12-26"
+ },
+ "calm-corner": {
+  "hash": "b058b9665a24e025",
+  "date": "2026-12-26"
+ },
+ "cat-lover": {
+  "hash": "b4b7df92f3541cac",
+  "date": "2026-12-26"
+ },
+ "book-gifts": {
+  "hash": "b32a46eac0d36780",
+  "date": "2026-12-26"
+ },
+ "basement": {
+  "hash": "822168176fb49a2a",
   "date": "2026-12-26"
  }
 }
