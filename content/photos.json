@@ -2470,5 +2470,185 @@
       "url": "https://www.pexels.com/photo/person-cutting-a-dry-stem-of-leaf-7299972/",
       "credit": "Photo: Anna Tarazevich / Pexels"
     }
+  ],
+  "general": [
+    {
+      "id": 10625140,
+      "photographer": "Andrea Davis",
+      "url": "https://www.pexels.com/photo/fur-matt-in-an-armchair-10625140/",
+      "credit": "Photo: Andrea Davis / Pexels"
+    },
+    {
+      "id": 34438566,
+      "photographer": "neslihan ໒꒱",
+      "url": "https://www.pexels.com/photo/cozy-indoor-reading-nook-with-sunlight-and-green-plant-34438566/",
+      "credit": "Photo: neslihan ໒꒱ / Pexels"
+    },
+    {
+      "id": 40798339,
+      "photographer": "İrem Çevik",
+      "url": "https://www.pexels.com/photo/cozy-reading-nook-with-warm-lighting-40798339/",
+      "credit": "Photo: İrem Çevik / Pexels"
+    }
+  ],
+  "autumn": [
+    {
+      "id": 30373108,
+      "photographer": "Gülşah Aydoğan",
+      "url": "https://www.pexels.com/photo/cozy-reading-with-coffee-in-hand-at-home-30373108/",
+      "credit": "Photo: Gülşah Aydoğan / Pexels"
+    },
+    {
+      "id": 14257872,
+      "photographer": "Ioana Motoc",
+      "url": "https://www.pexels.com/photo/autumn-decoration-with-coffee-and-book-14257872/",
+      "credit": "Photo: Ioana Motoc / Pexels"
+    },
+    {
+      "id": 14340022,
+      "photographer": "Esra Ercan",
+      "url": "https://www.pexels.com/photo/open-book-on-a-timber-and-fallen-leaves-14340022/",
+      "credit": "Photo: Esra Ercan / Pexels"
+    }
+  ],
+  "gothic": [
+    {
+      "id": 28292452,
+      "photographer": "Karolina",
+      "url": "https://www.pexels.com/photo/the-inside-of-an-old-building-with-stone-walls-28292452/",
+      "credit": "Photo: Karolina / Pexels"
+    },
+    {
+      "id": 3241870,
+      "photographer": "Adrien Olichon",
+      "url": "https://www.pexels.com/photo/light-coning-from-the-windows-3241870/",
+      "credit": "Photo: Adrien Olichon / Pexels"
+    },
+    {
+      "id": 35719475,
+      "photographer": "Nadin Sh",
+      "url": "https://www.pexels.com/photo/elegant-historical-library-with-chandelier-35719475/",
+      "credit": "Photo: Nadin Sh / Pexels"
+    }
+  ],
+  "farmhouse": [
+    {
+      "id": 35433980,
+      "photographer": "Andrea Davis",
+      "url": "https://www.pexels.com/photo/cozy-rustic-living-room-with-musical-decor-35433980/",
+      "credit": "Photo: Andrea Davis / Pexels"
+    },
+    {
+      "id": 34807330,
+      "photographer": "Barnabas Davoti",
+      "url": "https://www.pexels.com/photo/cozy-rustic-window-view-in-norwegian-log-cabin-34807330/",
+      "credit": "Photo: Barnabas Davoti / Pexels"
+    },
+    {
+      "id": 8969629,
+      "photographer": "Olga Okhorzina",
+      "url": "https://www.pexels.com/photo/brown-wooden-barrel-near-window-8969629/",
+      "credit": "Photo: Olga Okhorzina / Pexels"
+    }
+  ],
+  "midcentury": [
+    {
+      "id": 36123562,
+      "photographer": "Letícia Alvares",
+      "url": "https://www.pexels.com/photo/mid-century-modern-wooden-chair-in-sunlit-room-36123562/",
+      "credit": "Photo: Letícia Alvares / Pexels"
+    },
+    {
+      "id": 39740987,
+      "photographer": "Nadin Sh",
+      "url": "https://www.pexels.com/photo/close-up-of-a-vintage-rattan-chair-39740987/",
+      "credit": "Photo: Nadin Sh / Pexels"
+    },
+    {
+      "id": 14792097,
+      "photographer": "Mathilde Langevin",
+      "url": "https://www.pexels.com/photo/armchair-with-leather-14792097/",
+      "credit": "Photo: Mathilde Langevin / Pexels"
+    }
+  ],
+  "horror": [
+    {
+      "id": 14167175,
+      "photographer": "Lucas Andrade",
+      "url": "https://www.pexels.com/photo/close-up-of-a-halloween-decoration-with-carved-writing-14167175/",
+      "credit": "Photo: Lucas Andrade / Pexels"
+    },
+    {
+      "id": 17124012,
+      "photographer": "Oscar Calstrom",
+      "url": "https://www.pexels.com/photo/a-skull-with-a-candle-standing-on-a-book-17124012/",
+      "credit": "Photo: Oscar Calstrom / Pexels"
+    },
+    {
+      "id": 14167189,
+      "photographer": "Lucas Andrade",
+      "url": "https://www.pexels.com/photo/witch-wearing-rose-wreath-casting-spells-from-spellbook-14167189/",
+      "credit": "Photo: Lucas Andrade / Pexels"
+    }
+  ],
+  "built-in": [
+    {
+      "id": 15226810,
+      "photographer": "Rahul Pundir",
+      "url": "https://www.pexels.com/photo/bench-seat-with-a-bookshelf-in-a-window-bay-15226810/",
+      "credit": "Photo: Rahul Pundir / Pexels"
+    },
+    {
+      "id": 37245436,
+      "photographer": "Zeynep KATIRCI",
+      "url": "https://www.pexels.com/photo/cozy-library-nook-with-wooden-bookshelves-37245436/",
+      "credit": "Photo: Zeynep KATIRCI / Pexels"
+    },
+    {
+      "id": 40097196,
+      "photographer": "Laura The Explaura",
+      "url": "https://www.pexels.com/photo/cozy-cafe-interior-with-bookshelves-and-natural-light-40097196/",
+      "credit": "Photo: Laura The Explaura / Pexels"
+    }
+  ],
+  "bunk-bed": [
+    {
+      "id": 7018827,
+      "photographer": "Max Vakhtbovych",
+      "url": "https://www.pexels.com/photo/stylish-children-room-with-bunk-bed-7018827/",
+      "credit": "Photo: Max Vakhtbovych / Pexels"
+    },
+    {
+      "id": 7018834,
+      "photographer": "Max Vakhtbovych",
+      "url": "https://www.pexels.com/photo/interior-of-kid-bedroom-in-with-creative-design-7018834/",
+      "credit": "Photo: Max Vakhtbovych / Pexels"
+    },
+    {
+      "id": 27526090,
+      "photographer": "Thới Nam Cao",
+      "url": "https://www.pexels.com/photo/hello-kitty-room-with-pink-walls-and-a-desk-27526090/",
+      "credit": "Photo: Thới Nam Cao / Pexels"
+    }
+  ],
+  "christmas": [
+    {
+      "id": 35406402,
+      "photographer": "Karen Lee",
+      "url": "https://www.pexels.com/photo/cozy-winter-scene-with-coffee-and-book-35406402/",
+      "credit": "Photo: Karen Lee / Pexels"
+    },
+    {
+      "id": 19000496,
+      "photographer": "Jill Wellington",
+      "url": "https://www.pexels.com/photo/woman-sitting-in-bed-and-reading-christmas-book-19000496/",
+      "credit": "Photo: Jill Wellington / Pexels"
+    },
+    {
+      "id": 6113396,
+      "photographer": "Julia Larson",
+      "url": "https://www.pexels.com/photo/young-woman-in-christmas-clothes-with-cookie-on-sofa-6113396/",
+      "credit": "Photo: Julia Larson / Pexels"
+    }
   ]
 }
