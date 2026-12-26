@@ -4234,5 +4234,45 @@
       "url": "https://www.pexels.com/photo/charming-outdoor-cafe-with-colorful-decor-39307220/",
       "credit": "Photo: Murat Halıcı / Pexels"
     }
+  ],
+  "minimalist": [
+    {
+      "id": 27076712,
+      "photographer": "Eren Arıcı",
+      "url": "https://www.pexels.com/photo/armchair-in-dark-room-under-lamp-27076712/",
+      "credit": "Photo: Eren Arıcı / Pexels"
+    },
+    {
+      "id": 31224337,
+      "photographer": "Eyüpcan Timur",
+      "url": "https://www.pexels.com/photo/cozy-corner-with-armchair-and-lamp-31224337/",
+      "credit": "Photo: Eyüpcan Timur / Pexels"
+    },
+    {
+      "id": 4008339,
+      "photographer": "ready made",
+      "url": "https://www.pexels.com/photo/modern-workplace-with-laptop-and-book-on-armchair-under-lamp-in-room-4008339/",
+      "credit": "Photo: ready made / Pexels"
+    }
+  ],
+  "scifi": [
+    {
+      "id": 35088264,
+      "photographer": "Satar Baigy",
+      "url": "https://www.pexels.com/photo/illuminated-star-lantern-in-window-at-night-35088264/",
+      "credit": "Photo: Satar Baigy / Pexels"
+    },
+    {
+      "id": 5267534,
+      "photographer": "Criativa Pix Fotografia",
+      "url": "https://www.pexels.com/photo/a-woman-looking-at-a-map-at-night-5267534/",
+      "credit": "Photo: Criativa Pix Fotografia / Pexels"
+    },
+    {
+      "id": 10500331,
+      "photographer": "Ioana Motoc",
+      "url": "https://www.pexels.com/photo/close-up-shot-of-a-cup-of-chocolate-drink-10500331/",
+      "credit": "Photo: Ioana Motoc / Pexels"
+    }
   ]
 }
