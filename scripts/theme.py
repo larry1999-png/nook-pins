@@ -131,8 +131,16 @@ h1{font-size:clamp(34px,5vw,56px);font-weight:700}h2{font-size:clamp(27px,3.2vw,
 .hero h1{color:#fff;max-width:900px;margin:16px 0 18px;font-size:clamp(36px,4.4vw,80px)}.hero p{max-width:680px;font-size:clamp(18px,1.2vw,22px);color:#eadfc8;margin:0 0 30px}
 .hero .ctas{display:flex;gap:14px;flex-wrap:wrap}
 .stats{background:var(--forest-2);color:#e9dfca;border-top:1px solid rgba(184,149,90,.35)}
-.stats .wrap{display:flex;justify-content:center;gap:56px;padding:20px 24px;flex-wrap:wrap;font-size:15.5px}
-.stats b{font:700 26px/1 var(--serif);color:var(--brass-2);margin-right:8px;vertical-align:-3px}
+.stats .wrap{display:flex;justify-content:center;align-items:center;gap:40px;padding:30px 24px;flex-wrap:wrap}
+.stat{display:flex;align-items:center;gap:16px;border:1px solid rgba(184,149,90,.6);border-radius:8px;padding:14px 24px 14px 16px;background:rgba(10,16,13,.25);box-shadow:inset 0 0 0 4px rgba(29,43,36,.9),inset 0 0 0 5px rgba(184,149,90,.18)}
+.stat .lbl{font-size:18px;color:#e9dfca;letter-spacing:.02em}
+.flap{display:inline-flex;gap:5px}
+.ft{position:relative;display:inline-flex;align-items:center;justify-content:center;width:40px;height:56px;border-radius:5px;background:linear-gradient(180deg,#1d2a23 0%,#1d2a23 50%,#141e19 50%,#141e19 100%);color:var(--brass-2);font:700 34px/1 var(--serif);font-variant-numeric:lining-nums tabular-nums;font-feature-settings:"lnum" 1,"tnum" 1;box-shadow:0 3px 6px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.05);perspective:240px;overflow:hidden}
+.ft:after{content:"";position:absolute;left:0;right:0;top:50%;height:2px;margin-top:-1px;background:rgba(0,0,0,.55);box-shadow:0 1px 0 rgba(255,255,255,.04)}
+.ft:before,.ft i:before{content:"";position:absolute;top:50%;width:4px;height:8px;margin-top:-4px;background:#0d1410;border-radius:2px;left:-2px}
+.ft i{position:absolute;inset:0;pointer-events:none}.ft i:before{left:auto;right:-2px}
+.fc{display:block;transform-origin:50% 50%}.fc.flip{animation:flip .11s ease-out}
+@keyframes flip{0%{transform:rotateX(88deg);filter:brightness(.6)}100%{transform:none;filter:none}}
 /* sections */
 .sec{padding:84px 0}.sec.alt{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .sec-head{text-align:center;max-width:680px;margin:0 auto 40px}.sec-head p{color:var(--muted);margin:12px 0 0}
@@ -258,6 +266,7 @@ footer .brand{margin-bottom:16px}
  .shopbar{display:block}footer .cols{grid-template-columns:1fr}.stats .wrap{gap:22px}
 }
 @media(max-width:600px){
+ .stats .wrap{gap:14px;padding:22px 14px}.stat{padding:10px 14px 10px 10px;gap:10px}.stat .lbl{font-size:15px}.ft{width:30px;height:42px;font-size:25px}
  body{font-size:18px}.wrap{padding:0 18px}.sec{padding:58px 0}.hero .wrap{padding-bottom:48px}.hero p{font-size:18px}
  .feature{grid-template-columns:1fr}.feature .card:first-child{grid-column:auto}.checklist{grid-template-columns:1fr}
  .panel{grid-template-columns:repeat(2,1fr);gap:12px}.idea-n{font-size:40px;min-width:42px}.idea-h h2{font-size:25px}
@@ -283,8 +292,15 @@ document.querySelectorAll('.sec-head,.grid,.feature,.panel:not([hidden]),.picks,
 var io='IntersectionObserver'in window?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'}):null;
 document.querySelectorAll('.reveal').forEach(function(el){io?io.observe(el):el.classList.add('in')});
 document.querySelectorAll('[data-tabs] .tab').forEach(function(t){t.addEventListener('click',function(){document.querySelectorAll('.panel:not([hidden]) .reveal').forEach(function(x){x.classList.add('in')})})});
-document.querySelectorAll('[data-count]').forEach(function(el){var n=+el.dataset.count;if(rm||!io){el.textContent=n;return}el.textContent='0';
- new IntersectionObserver(function(es,o){if(!es[0].isIntersecting)return;o.disconnect();var t0=performance.now();(function f(t){var k=Math.min((t-t0)/1400,1);el.textContent=Math.round(n*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(f)})(t0)}).observe(el)});
+var CH='0123456789';
+document.querySelectorAll('[data-flap]').forEach(function(el){var fin=el.dataset.flap.split('');el.textContent='';
+ var tiles=fin.map(function(c){var t=document.createElement('span');t.className='ft';var f=document.createElement('span');f.className='fc';f.textContent=rm?c:(c.match(/[0-9]/)?'0':' ');t.appendChild(f);t.appendChild(document.createElement('i'));el.appendChild(t);return f});
+ if(rm||!io)return;
+ function run(){tiles.forEach(function(f,i){var c=fin[i],n=10+i*6+Math.floor(Math.random()*4),k=0;
+  var pool=c.match(/[0-9]/)?CH:CH+'+';
+  (function step(){f.classList.remove('flip');void f.offsetWidth;f.classList.add('flip');
+   if(k++<n){f.textContent=pool[Math.floor(Math.random()*pool.length)];setTimeout(step,55+k*2)}else f.textContent=c})()})}
+ new IntersectionObserver(function(es,o){if(!es[0].isIntersecting)return;o.disconnect();setTimeout(run,300);setInterval(run,12000+Math.random()*3000)}).observe(el)});
 var v=document.querySelector('.hero video');if(v&&rm){v.removeAttribute('autoplay');v.pause()}
 })();
 </script>"""
@@ -420,7 +436,7 @@ def home(data):
 <p>Dark academia corners, closet hideaways, window seats and reading tents. Every guide gives you the ideas to copy and the pieces that make them work.</p>
 <div class="ctas"><a class="btn btn-brass" href="#find">Find your nook <span class="arrow"></span></a><a class="btn btn-ghost" href="#loved">Most-loved ideas</a></div>
 </div></section>
-<div class="stats"><div class="wrap"><span><b data-count="{len(guides)}">{len(guides)}</b>nook guides</span><span><b><span data-count="{n_ideas}">{n_ideas}</span>+</b>ideas to copy</span><span><b>&#10003;</b>renter-friendly picks</span></div></div>
+<div class="stats"><div class="wrap"><div class="stat"><span class="flap" data-flap="{len(guides)}">{len(guides)}</span><span class="lbl">nook guides</span></div><div class="stat"><span class="flap" data-flap="{n_ideas}+">{n_ideas}+</span><span class="lbl">ideas to copy</span></div><div class="stat"><span class="flap" data-flap="&#10003;">&#10003;</span><span class="lbl">renter-friendly picks</span></div></div></div>
 
 <section class="sec" id="find"><div class="wrap wide" data-tabs>
 <div class="sec-head"><p class="rule eyebrow">Start here</p><h2>What kind of nook are you dreaming of?</h2><p>Pick a starting point. Every tile opens a full guide.</p></div>
