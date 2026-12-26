@@ -3700,5 +3700,145 @@
       "url": "https://www.pexels.com/photo/brown-wooden-chair-beside-lamp-12155606/",
       "credit": "Photo: Sami  Aksu / Pexels"
     }
+  ],
+  "valentines": [
+    {
+      "id": 10841165,
+      "photographer": "olga Volkovitskaia",
+      "url": "https://www.pexels.com/photo/bouquet-of-flowers-beside-a-book-on-wooden-surface-10841165/",
+      "credit": "Photo: olga Volkovitskaia / Pexels"
+    },
+    {
+      "id": 10868448,
+      "photographer": "olga Volkovitskaia",
+      "url": "https://www.pexels.com/photo/heart-shape-styrofoam-and-pink-rose-beside-books-10868448/",
+      "credit": "Photo: olga Volkovitskaia / Pexels"
+    },
+    {
+      "id": 10841161,
+      "photographer": "olga Volkovitskaia",
+      "url": "https://www.pexels.com/photo/opened-book-by-roses-and-white-hearts-10841161/",
+      "credit": "Photo: olga Volkovitskaia / Pexels"
+    }
+  ],
+  "dorm": [
+    {
+      "id": 5158497,
+      "photographer": "cottonbro studio",
+      "url": "https://www.pexels.com/photo/clothes-hanging-on-a-bunk-bes-5158497/",
+      "credit": "Photo: cottonbro studio / Pexels"
+    },
+    {
+      "id": 5137986,
+      "photographer": "cottonbro studio",
+      "url": "https://www.pexels.com/photo/bunk-beds-with-drawers-5137986/",
+      "credit": "Photo: cottonbro studio / Pexels"
+    },
+    {
+      "id": 27199015,
+      "photographer": "Valeri Mak",
+      "url": "https://www.pexels.com/photo/cozy-bedroom-with-side-table-and-gadgets-27199015/",
+      "credit": "Photo: Valeri Mak / Pexels"
+    }
+  ],
+  "minimalist": [
+    {
+      "id": 2362121,
+      "photographer": "Bespectacled Beauty",
+      "url": "https://www.pexels.com/photo/stacked-chairs-2362121/",
+      "credit": "Photo: Bespectacled Beauty / Pexels"
+    },
+    {
+      "id": 33178805,
+      "photographer": "🇻🇳🇻🇳 Việt Anh Nguyễn 🇻🇳🇻🇳",
+      "url": "https://www.pexels.com/photo/cozy-dining-corner-with-wooden-chairs-33178805/",
+      "credit": "Photo: 🇻🇳🇻🇳 Việt Anh Nguyễn 🇻🇳🇻🇳 / Pexels"
+    },
+    {
+      "id": 8490248,
+      "photographer": "PNW Production",
+      "url": "https://www.pexels.com/photo/view-of-a-blank-frame-and-two-chairs-8490248/",
+      "credit": "Photo: PNW Production / Pexels"
+    }
+  ],
+  "victorian": [
+    {
+      "id": 35325496,
+      "photographer": "Pexels User",
+      "url": "https://www.pexels.com/photo/elegant-victorian-parlor-with-grand-chandelier-35325496/",
+      "credit": "Photo: Pexels User / Pexels"
+    },
+    {
+      "id": 39726829,
+      "photographer": "Alan Paura",
+      "url": "https://www.pexels.com/photo/elegant-victorian-interior-with-open-doors-39726829/",
+      "credit": "Photo: Alan Paura / Pexels"
+    },
+    {
+      "id": 38924068,
+      "photographer": "Nelli Neufeld",
+      "url": "https://www.pexels.com/photo/elegant-victorian-style-room-interior-with-chandelier-38924068/",
+      "credit": "Photo: Nelli Neufeld / Pexels"
+    }
+  ],
+  "witchy": [
+    {
+      "id": 3539892,
+      "photographer": "Alina Vilchenko",
+      "url": "https://www.pexels.com/photo/cup-of-tea-3539892/",
+      "credit": "Photo: Alina Vilchenko / Pexels"
+    },
+    {
+      "id": 6205900,
+      "photographer": "ROMAN ODINTSOV",
+      "url": "https://www.pexels.com/photo/candles-and-incense-on-braided-mat-and-shelves-with-books-in-background-6205900/",
+      "credit": "Photo: ROMAN ODINTSOV / Pexels"
+    },
+    {
+      "id": 19997862,
+      "photographer": "Alina Vilchenko",
+      "url": "https://www.pexels.com/photo/ritual-accessories-on-table-19997862/",
+      "credit": "Photo: Alina Vilchenko / Pexels"
+    }
+  ],
+  "scifi": [
+    {
+      "id": 15838200,
+      "photographer": "Rubaitul Azad",
+      "url": "https://www.pexels.com/photo/video-game-on-computer-screen-15838200/",
+      "credit": "Photo: Rubaitul Azad / Pexels"
+    },
+    {
+      "id": 41520037,
+      "photographer": "Niki Inclan",
+      "url": "https://www.pexels.com/photo/retro-arcade-with-devil-entrance-decor-41520037/",
+      "credit": "Photo: Niki Inclan / Pexels"
+    },
+    {
+      "id": 12541327,
+      "photographer": "Ezgi Yelken",
+      "url": "https://www.pexels.com/photo/interior-design-of-a-room-12541327/",
+      "credit": "Photo: Ezgi Yelken / Pexels"
+    }
+  ],
+  "hammock": [
+    {
+      "id": 7408621,
+      "photographer": "cottonbro studio",
+      "url": "https://www.pexels.com/photo/a-man-sitting-on-an-indoor-hanging-chair-7408621/",
+      "credit": "Photo: cottonbro studio / Pexels"
+    },
+    {
+      "id": 35650968,
+      "photographer": "Nothing Ahead",
+      "url": "https://www.pexels.com/photo/cozy-hammock-chair-in-rustic-cafe-setting-35650968/",
+      "credit": "Photo: Nothing Ahead / Pexels"
+    },
+    {
+      "id": 29554342,
+      "photographer": "Esra Afşar",
+      "url": "https://www.pexels.com/photo/cozy-interior-with-swinging-chairs-and-bookshelves-29554342/",
+      "credit": "Photo: Esra Afşar / Pexels"
+    }
   ]
 }
