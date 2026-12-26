@@ -3680,5 +3680,25 @@
       "url": "https://www.pexels.com/photo/cozy-wooden-interior-with-scenic-mountain-view-38193490/",
       "credit": "Photo: Hatice Kesnik / Pexels"
     }
+  ],
+  "home-office": [
+    {
+      "id": 12155600,
+      "photographer": "Sami  Aksu",
+      "url": "https://www.pexels.com/photo/brown-sofa-chair-beside-lamp-12155600/",
+      "credit": "Photo: Sami  Aksu / Pexels"
+    },
+    {
+      "id": 14466277,
+      "photographer": "Nalmes Caymaz",
+      "url": "https://www.pexels.com/photo/cozy-reading-corner-14466277/",
+      "credit": "Photo: Nalmes Caymaz / Pexels"
+    },
+    {
+      "id": 12155606,
+      "photographer": "Sami  Aksu",
+      "url": "https://www.pexels.com/photo/brown-wooden-chair-beside-lamp-12155606/",
+      "credit": "Photo: Sami  Aksu / Pexels"
+    }
   ]
 }
