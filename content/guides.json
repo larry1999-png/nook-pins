@@ -6132,6 +6132,1792 @@
         "Free": "Secondhand chairs, crates and plant cuttings from friends."
       },
       "meta_desc": "How to make a cozy reading nook for under $100: floor cushions, clip-on lights, fairy lights, crate shelves, curtains and secondhand finds."
+    },
+    {
+      "slug": "general",
+      "board": "Reading Nooks for Every Reader",
+      "kicker": "Start here",
+      "title": "Reading Nook Ideas for Every Home",
+      "short": "Reading Nook",
+      "story": "It started with one chair moved closer to the window and a lamp borrowed from the hall. A month later it's the spot everyone in the house fights over.",
+      "tip": "Get three things right, a comfortable seat, light over your shoulder and a book within reach, and almost any corner becomes a reading nook.",
+      "pexels_query": "cozy reading nook",
+      "keywords": "reading nook ideas, cozy reading corner, how to make a reading nook",
+      "picks": [
+        {
+          "tier": "Budget",
+          "name": "Clip-on reading light",
+          "why": "Proper light on the page for a few dollars.",
+          "amazon_query": "clip on reading light rechargeable"
+        },
+        {
+          "tier": "Budget",
+          "name": "Soft knit throw",
+          "why": "Warmth and texture in one.",
+          "amazon_query": "throw blanket soft knit"
+        },
+        {
+          "tier": "Mid-range",
+          "name": "Accent reading chair",
+          "why": "The seat the whole nook is built around.",
+          "amazon_query": "accent chair reading comfortable"
+        },
+        {
+          "tier": "Mid-range",
+          "name": "Arc floor lamp",
+          "why": "Reaches over your chair to light the page.",
+          "amazon_query": "arc floor lamp reading warm"
+        },
+        {
+          "tier": "Splurge",
+          "name": "Oversized armchair",
+          "why": "Big enough to curl up in sideways.",
+          "amazon_query": "oversized accent chair deep seat"
+        },
+        {
+          "tier": "Splurge",
+          "name": "Bookcase",
+          "why": "Your library, right beside the chair.",
+          "amazon_query": "bookcase 5 shelf wood"
+        }
+      ],
+      "version": 3,
+      "path": "/reading-nook-ideas/",
+      "seo_title": "Reading Nook Ideas: How to Create a Cozy Reading Corner Anywhere",
+      "intro": "A reading nook doesn't need a spare room, a window seat or a big budget. It needs a comfortable seat, good light and somewhere for your books, all in a spot that feels a little set apart from the rest of the house.\n\nThis guide is the place to start. The 10 ideas below cover the basics every nook needs, and each one links to more detailed guides if you want to go further, whether that's a closet hideaway, a window seat or a dark academia library corner.",
+      "checklist": [
+        "A seat you can sit in for an hour without shifting",
+        "A lamp just behind your shoulder",
+        "Somewhere for your current book and a drink",
+        "A throw or blanket for cold evenings",
+        "A shelf, basket or ledge for your next reads",
+        "Something that makes it feel set apart: a rug, curtain or corner"
+      ],
+      "ideas": [
+        {
+          "title": "Pick the quietest corner",
+          "text": "Location matters more than furniture. Look for a corner away from the TV and the main walkway, ideally near a window for daylight. A corner feels naturally enclosed, which is what makes a nook feel like a nook.\n\nSit there for ten minutes before buying anything. If it's drafty, noisy or in the way, try somewhere else.",
+          "pexels_query": "cozy corner chair window",
+          "picks": [
+            {
+              "name": "Draft stopper",
+              "amazon_query": "window draft stopper"
+            }
+          ]
+        },
+        {
+          "title": "Choose a chair you can sink into",
+          "text": "The chair decides whether you read for ten minutes or two hours. Look for a deep seat, a back that supports your head and arms wide enough to rest a book on.\n\nTry sitting sideways with your legs over the arm. If that's comfortable too, it's a good reading chair.",
+          "pexels_query": "reading armchair cozy",
+          "picks": [
+            {
+              "name": "Accent reading chair",
+              "amazon_query": "accent chair reading comfortable"
+            }
+          ]
+        },
+        {
+          "title": "Put light behind your shoulder",
+          "text": "Most reading nooks fail on lighting. Overhead lights cast shadows on the page, so add a lamp positioned just behind your shoulder on the side of the hand you turn pages with.\n\nUse a warm white bulb (around 2700K). An arc lamp is ideal because it reaches over the chair.",
+          "pexels_query": "floor lamp reading chair",
+          "picks": [
+            {
+              "name": "Arc floor lamp",
+              "amazon_query": "arc floor lamp reading warm"
+            }
+          ]
+        },
+        {
+          "title": "Keep a small table within reach",
+          "text": "You'll want somewhere for tea, your phone and your glasses. A small side table beside the chair stops you balancing a mug on the arm.\n\nA C-shaped table that slides over your lap works well in tight spaces.",
+          "pexels_query": "side table book coffee",
+          "picks": [
+            {
+              "name": "Small side table",
+              "amazon_query": "small round side table"
+            }
+          ]
+        },
+        {
+          "title": "Add a throw and a cushion",
+          "text": "A throw for cold evenings and a cushion for your lower back make a big difference to how long you stay put.\n\nKnit, fleece or wool throws all work. Keep it folded on the chair arm so it's always ready.",
+          "pexels_query": "throw blanket chair cozy",
+          "picks": [
+            {
+              "name": "Soft knit throw",
+              "amazon_query": "throw blanket soft knit"
+            },
+            {
+              "name": "Lumbar pillow",
+              "amazon_query": "lumbar pillow cover linen"
+            }
+          ]
+        },
+        {
+          "title": "Keep your next reads close",
+          "text": "A small shelf, basket or ledge beside the chair keeps your to-read pile within arm's reach. Seeing the next book waiting is a good reason to come back.\n\nKeep it to a handful of books, not your whole collection.",
+          "pexels_query": "books basket floor",
+          "picks": [
+            {
+              "name": "Woven book basket",
+              "amazon_query": "woven storage basket with handles medium"
+            }
+          ]
+        },
+        {
+          "title": "Define it with a rug",
+          "text": "A rug marks the nook out as its own space, especially in an open-plan room. It also makes the corner warmer and quieter.\n\nA round rug suits corners. A 4 or 5 foot rug fits under a chair and side table.",
+          "pexels_query": "rug reading corner",
+          "picks": [
+            {
+              "name": "Round area rug",
+              "amazon_query": "round area rug 5 ft"
+            }
+          ]
+        },
+        {
+          "title": "Make it feel enclosed",
+          "text": "Nooks feel cozy because they feel tucked away. A curtain, a folding screen, a tall plant or a bookcase on one side all help.\n\nEven a canopy hung from the ceiling turns an open corner into a hideaway.",
+          "pexels_query": "curtain cozy corner",
+          "picks": [
+            {
+              "name": "Folding room divider",
+              "amazon_query": "folding room divider screen"
+            }
+          ]
+        },
+        {
+          "title": "Add something personal",
+          "text": "A framed print, a favorite object or a small plant makes the nook feel like yours. Keep it to one or two things so the space stays calm.\n\nA print of a favorite book quote works well above the chair.",
+          "pexels_query": "plant books shelf decor",
+          "picks": [
+            {
+              "name": "Framed quote print",
+              "amazon_query": "custom quote print framed"
+            }
+          ]
+        },
+        {
+          "title": "Pick a style and stick to it",
+          "text": "Once the basics are in, choose a look: dark academia, cottagecore, Japandi, boho or coastal. A consistent style makes the corner feel designed rather than thrown together.\n\nOur style guides show you exactly which pieces create each look.",
+          "pexels_query": "reading nook interior design",
+          "picks": [
+            {
+              "name": "Velvet throw pillow covers",
+              "amazon_query": "velvet throw pillow covers set"
+            }
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "How do you make a reading nook?",
+          "a": "Choose a quiet corner, add a comfortable chair, a lamp behind your shoulder and a small table, then a throw, a rug and somewhere for your books."
+        },
+        {
+          "q": "How much space do you need for a reading nook?",
+          "a": "About 3 by 4 feet for a chair, table and lamp. A floor cushion against a wall with a clip-on light works in even less."
+        },
+        {
+          "q": "What is the best chair for a reading nook?",
+          "a": "One with a deep seat, good back support and wide arms. If you can sit sideways comfortably, it's a good reading chair."
+        },
+        {
+          "q": "What lighting is best for reading?",
+          "a": "A warm white lamp positioned just behind your shoulder, on the side of the hand you turn pages with."
+        }
+      ],
+      "sizing": "A corner about 3 by 4 feet is enough for a chair, a small side table and a lamp. If you have less, a floor cushion against a wall with a clip-on light still works.",
+      "costs": {
+        "Under $100": "A floor cushion, a clip-on light, a throw and a basket.",
+        "$100–$300": "An accent chair, a floor lamp and a small side table.",
+        "$300+": "A statement armchair, built-in shelving or a window seat."
+      },
+      "meta_desc": "Reading nook ideas for every home: how to choose the spot, the seat and the light, plus 10 ideas to copy and picks from budget to splurge."
+    },
+    {
+      "slug": "autumn",
+      "board": "Seasonal & Outdoor Reading Nooks",
+      "kicker": "Autumn",
+      "title": "A Cozy Autumn Reading Nook",
+      "short": "Autumn Reading Nook",
+      "story": "The first cold evening, out came the plaid blanket, the pumpkin candle and the book she'd been saving all summer. Rain on the window did the rest.",
+      "tip": "Layer warm textures in rust, mustard and deep brown, then add one scent and one source of flickering light.",
+      "pexels_query": "autumn cozy reading",
+      "keywords": "fall reading nook, autumn reading corner, cozy fall decor",
+      "picks": [
+        {
+          "tier": "Budget",
+          "name": "Autumn cushion covers",
+          "why": "Rust and mustard in seconds.",
+          "amazon_query": "fall pillow covers rust mustard"
+        },
+        {
+          "tier": "Budget",
+          "name": "Apple cinnamon candle",
+          "why": "Autumn in a jar.",
+          "amazon_query": "apple cinnamon candle"
+        },
+        {
+          "tier": "Mid-range",
+          "name": "Plaid wool throw",
+          "why": "The classic autumn reading blanket.",
+          "amazon_query": "plaid wool blanket throw"
+        },
+        {
+          "tier": "Mid-range",
+          "name": "Battery lantern",
+          "why": "Warm flicker for dark evenings.",
+          "amazon_query": "battery lantern flickering led candle"
+        },
+        {
+          "tier": "Splurge",
+          "name": "Rust velvet armchair",
+          "why": "An autumn color you can sink into.",
+          "amazon_query": "rust velvet accent chair"
+        },
+        {
+          "tier": "Splurge",
+          "name": "Faux sheepskin rug",
+          "why": "Warmth underfoot as the nights get cold.",
+          "amazon_query": "faux sheepskin rug large"
+        }
+      ],
+      "version": 3,
+      "path": "/fall-reading-nook-ideas/",
+      "seo_title": "10 Fall Reading Nook Ideas for the Coziest Season",
+      "intro": "Autumn is the best reading season there is. The evenings draw in, the weather turns and there's nothing better than curling up with a book and a hot drink while the leaves come down outside.\n\nThe ideas below turn your reading nook into an autumn retreat with warm colors, soft textures, seasonal scents and a few natural touches. Most are small swaps you can store away in winter and bring back next year.",
+      "checklist": [
+        "A plaid or knit throw in autumn colors",
+        "Warm, flickering light: candles or a lantern",
+        "Cushions in rust, mustard or deep brown",
+        "A seasonal scent like apple, cinnamon or woodsmoke",
+        "Something natural: pumpkins, leaves or pinecones",
+        "A mug for something hot"
+      ],
+      "ideas": [
+        {
+          "title": "Swap in autumn cushions",
+          "text": "The quickest way to bring autumn into your nook is to swap cushion covers. Rust, mustard, burnt orange and deep brown instantly change the mood.\n\nMix a velvet, a knit and a plaid for texture.",
+          "pexels_query": "autumn pillows sofa",
+          "picks": [
+            {
+              "name": "Autumn cushion covers",
+              "amazon_query": "fall pillow covers rust mustard"
+            }
+          ]
+        },
+        {
+          "title": "Bring out the plaid",
+          "text": "A plaid wool throw is the signature autumn reading blanket. It's warm, it looks like a cabin and it's perfect for cold evenings.\n\nRed, green or brown tartans suit the season.",
+          "pexels_query": "plaid blanket autumn",
+          "picks": [
+            {
+              "name": "Plaid wool throw",
+              "amazon_query": "plaid wool blanket throw"
+            }
+          ]
+        },
+        {
+          "title": "Light a seasonal candle",
+          "text": "Scent is part of autumn. Apple, cinnamon, pumpkin or woodsmoke candles make the nook feel seasonal the moment you light them.\n\nKeep flames away from books, or use a wax warmer.",
+          "pexels_query": "candle autumn cozy",
+          "picks": [
+            {
+              "name": "Apple cinnamon candle",
+              "amazon_query": "apple cinnamon candle"
+            }
+          ]
+        },
+        {
+          "title": "Add a lantern",
+          "text": "A lantern with a flickering LED candle gives the warm glow of firelight on dark autumn evenings, with no risk near your books.\n\nPut it on the side table or windowsill.",
+          "pexels_query": "lantern autumn evening",
+          "picks": [
+            {
+              "name": "Battery lantern",
+              "amazon_query": "battery lantern flickering led candle"
+            }
+          ]
+        },
+        {
+          "title": "Display mini pumpkins",
+          "text": "A few small pumpkins or gourds on the windowsill or shelf are a simple seasonal touch. Real or faux both work.\n\nWhite and pale green pumpkins look more elegant than bright orange.",
+          "pexels_query": "pumpkins decor table",
+          "picks": [
+            {
+              "name": "Faux mini pumpkins",
+              "amazon_query": "faux mini pumpkins"
+            }
+          ]
+        },
+        {
+          "title": "Bring in autumn leaves",
+          "text": "A garland of faux autumn leaves along a shelf, or a few real branches in a jug, brings the outdoors in.\n\nPressed leaves in a frame make a lovely seasonal print.",
+          "pexels_query": "autumn leaves decor",
+          "picks": [
+            {
+              "name": "Faux leaf garland",
+              "amazon_query": "fall leaf garland"
+            }
+          ]
+        },
+        {
+          "title": "Keep a mug for cider or chai",
+          "text": "A big mug of hot cider, chai or cocoa is part of the autumn reading ritual. Keep a favorite mug and a mug warmer by the chair.\n\nStoneware mugs in earthy glazes suit the season.",
+          "pexels_query": "hot drink mug autumn",
+          "picks": [
+            {
+              "name": "Stoneware mug",
+              "amazon_query": "stoneware mug large"
+            }
+          ]
+        },
+        {
+          "title": "Use a warm lamp",
+          "text": "As the days shorten, good warm light matters. A table lamp with a warm bulb keeps the nook cozy when it's dark by five.\n\nAmber glass or fabric shades give the warmest glow.",
+          "pexels_query": "warm lamp cozy room",
+          "picks": [
+            {
+              "name": "Amber glass table lamp",
+              "amazon_query": "amber glass table lamp"
+            }
+          ]
+        },
+        {
+          "title": "Add a sheepskin",
+          "text": "A sheepskin draped over the chair or on the floor adds warmth as the evenings get colder.\n\nFaux sheepskins wash easily.",
+          "pexels_query": "sheepskin chair cozy",
+          "picks": [
+            {
+              "name": "Faux sheepskin",
+              "amazon_query": "faux sheepskin rug chair throw"
+            }
+          ]
+        },
+        {
+          "title": "Choose an autumn read",
+          "text": "Keep a stack of autumn reads beside the chair: gothic novels, cozy mysteries or anything set in a misty English village.\n\nA small book stand shows off your current pick.",
+          "pexels_query": "books autumn reading",
+          "picks": [
+            {
+              "name": "Wooden book stand",
+              "amazon_query": "wooden book stand reading"
+            }
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "How do you make a cozy fall reading nook?",
+          "a": "Swap in rust and mustard cushions, add a plaid throw, light an autumn-scented candle and bring in pumpkins or leaves."
+        },
+        {
+          "q": "What colors are fall decor?",
+          "a": "Rust, burnt orange, mustard, deep brown, olive and cream."
+        },
+        {
+          "q": "What scents are best for autumn?",
+          "a": "Apple, cinnamon, pumpkin spice, woodsmoke and vanilla."
+        },
+        {
+          "q": "How do you decorate for autumn on a budget?",
+          "a": "Swap cushion covers, use real leaves and pinecones from outside and add a single candle."
+        }
+      ],
+      "sizing": "These ideas work in any existing nook. A spot near a window lets you watch the leaves fall.",
+      "costs": {
+        "Under $100": "Autumn cushion covers, a candle, faux leaves and mini pumpkins.",
+        "$100–$300": "Add a plaid wool throw, a lantern and a warm table lamp.",
+        "$300+": "A rust velvet armchair and a sheepskin rug."
+      },
+      "meta_desc": "10 fall reading nook ideas: plaid throws, warm candles, pumpkins, leaves and rich autumn colors, with costs from budget to splurge."
+    },
+    {
+      "slug": "gothic",
+      "board": "Reading Nooks by Aesthetic",
+      "kicker": "Gothic",
+      "title": "A Gothic Reading Nook",
+      "short": "Gothic Reading Nook",
+      "story": "Black velvet, a candelabra on the shelf and a raven bookend guarding the Brontës. It's where she reads ghost stories on stormy nights.",
+      "tip": "Go dark on the walls, rich on the fabrics and dramatic with one statement piece, then light it low.",
+      "pexels_query": "gothic interior dark",
+      "keywords": "gothic reading nook, dark reading corner, gothic home decor",
+      "picks": [
+        {
+          "tier": "Budget",
+          "name": "Raven bookends",
+          "why": "A gothic guard for your shelf.",
+          "amazon_query": "raven bookends"
+        },
+        {
+          "tier": "Budget",
+          "name": "Flameless taper candles",
+          "why": "Candlelight with no fire risk.",
+          "amazon_query": "flameless led taper candles remote"
+        },
+        {
+          "tier": "Mid-range",
+          "name": "Ornate gold mirror",
+          "why": "Baroque drama on the wall.",
+          "amazon_query": "ornate gold mirror baroque"
+        },
+        {
+          "tier": "Mid-range",
+          "name": "Black velvet curtains",
+          "why": "Shut out the world.",
+          "amazon_query": "black velvet curtains"
+        },
+        {
+          "tier": "Splurge",
+          "name": "Velvet wingback chair",
+          "why": "Dramatic and deeply comfortable.",
+          "amazon_query": "velvet wingback chair"
+        },
+        {
+          "tier": "Splurge",
+          "name": "Iron candelabra",
+          "why": "The gothic centerpiece.",
+          "amazon_query": "iron candelabra"
+        }
+      ],
+      "version": 3,
+      "path": "/gothic-reading-nook-ideas/",
+      "seo_title": "10 Gothic Reading Nook Ideas: Dark, Dramatic and Cozy",
+      "intro": "A gothic reading nook is dark, dramatic and deeply cozy: black or plum walls, velvet, ornate frames, candlelight and a few curious objects. It's the perfect place for ghost stories, Victorian novels and long winter nights.\n\nThe ideas below build that atmosphere without turning your home into a haunted house. Rich textures and warm light keep it inviting.",
+      "checklist": [
+        "Dark walls: black, plum or deep burgundy",
+        "A velvet chair in a jewel tone",
+        "Candlelight (flameless is safest)",
+        "An ornate mirror or frame",
+        "Heavy curtains",
+        "One curious object: a raven, skull or antique"
+      ],
+      "ideas": [
+        {
+          "title": "Paint the walls black or plum",
+          "text": "Dark walls are the foundation of gothic style. Black, deep plum or burgundy makes a nook feel dramatic and enclosed, and makes candlelight glow.\n\nRenting? Dark damask peel-and-stick wallpaper gives the look and peels off.",
+          "pexels_query": "dark wall interior moody",
+          "picks": [
+            {
+              "name": "Black damask wallpaper",
+              "amazon_query": "black damask peel and stick wallpaper"
+            }
+          ]
+        },
+        {
+          "title": "Choose a velvet chair",
+          "text": "A velvet chair in emerald, burgundy or black is the gothic reading seat. A wingback or high-backed chair adds drama.\n\nVelvet is soft, rich and surprisingly hard-wearing.",
+          "pexels_query": "velvet chair dark",
+          "picks": [
+            {
+              "name": "Velvet wingback chair",
+              "amazon_query": "velvet wingback chair"
+            }
+          ]
+        },
+        {
+          "title": "Light candles",
+          "text": "Candlelight is essential. A cluster of candles in iron or brass holders gives the flickering glow gothic style needs.\n\nUse flameless candles near books and fabric.",
+          "pexels_query": "candles dark room",
+          "picks": [
+            {
+              "name": "Flameless taper candles",
+              "amazon_query": "flameless led taper candles remote"
+            }
+          ]
+        },
+        {
+          "title": "Add a candelabra",
+          "text": "An iron or antique brass candelabra on the side table is the gothic centerpiece. It makes the nook feel like a Victorian study.\n\nFill it with flameless tapers for safety.",
+          "pexels_query": "candelabra",
+          "picks": [
+            {
+              "name": "Iron candelabra",
+              "amazon_query": "iron candelabra"
+            }
+          ]
+        },
+        {
+          "title": "Hang an ornate mirror",
+          "text": "An ornate gilded mirror adds baroque drama and bounces candlelight around the nook.\n\nHang it above a side table or behind the chair.",
+          "pexels_query": "ornate mirror wall",
+          "picks": [
+            {
+              "name": "Ornate gold mirror",
+              "amazon_query": "ornate gold mirror baroque"
+            }
+          ]
+        },
+        {
+          "title": "Use heavy velvet curtains",
+          "text": "Heavy curtains drawn closed make the nook feel private and atmospheric. Black, burgundy or deep green velvet suits the look.\n\nHang them high for extra drama.",
+          "pexels_query": "dark velvet curtains",
+          "picks": [
+            {
+              "name": "Black velvet curtains",
+              "amazon_query": "black velvet curtains"
+            }
+          ]
+        },
+        {
+          "title": "Guard your books with ravens",
+          "text": "Raven, skull or gargoyle bookends add a gothic touch to your shelves and keep your books upright.\n\nChoose heavy resin or iron ones.",
+          "pexels_query": "raven statue",
+          "picks": [
+            {
+              "name": "Raven bookends",
+              "amazon_query": "raven bookends"
+            }
+          ]
+        },
+        {
+          "title": "Frame dark art",
+          "text": "Victorian portraits, botanical illustrations of poisonous plants or moody landscapes in ornate frames suit gothic style.\n\nGroup them closely for a salon-style wall.",
+          "pexels_query": "dark art gallery wall",
+          "picks": [
+            {
+              "name": "Gothic art prints",
+              "amazon_query": "gothic art prints vintage"
+            }
+          ]
+        },
+        {
+          "title": "Add a cloche display",
+          "text": "A glass cloche over a dried flower, a skull or a stack of old books makes a curious little display.\n\nCabinets of curiosities are a gothic classic.",
+          "pexels_query": "glass cloche display",
+          "picks": [
+            {
+              "name": "Glass cloche",
+              "amazon_query": "glass cloche dome"
+            }
+          ]
+        },
+        {
+          "title": "Layer a dark rug",
+          "text": "A dark Persian-style or damask rug grounds the corner and adds warmth.\n\nDeep reds and blacks suit the gothic palette.",
+          "pexels_query": "dark persian rug",
+          "picks": [
+            {
+              "name": "Dark Persian-style rug",
+              "amazon_query": "dark persian rug washable 5x7"
+            }
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "What is a gothic reading nook?",
+          "a": "A dark, dramatic reading corner with black or plum walls, velvet, candlelight, ornate mirrors and curious objects like ravens or skulls."
+        },
+        {
+          "q": "How do you make gothic decor cozy?",
+          "a": "Use rich, soft textures like velvet, warm candlelight and a comfortable chair. Dark doesn't have to mean cold."
+        },
+        {
+          "q": "What colors are gothic?",
+          "a": "Black, deep plum, burgundy, emerald and charcoal, with antique gold and brass."
+        },
+        {
+          "q": "Is gothic decor the same as dark academia?",
+          "a": "They overlap. Dark academia is more scholarly and library-like; gothic is more dramatic and Victorian, with velvet, candelabras and curiosities."
+        }
+      ],
+      "sizing": "A corner about 4 by 5 feet fits a velvet chair, a side table and a candelabra. Gothic style works best in a small, enclosed space.",
+      "costs": {
+        "Under $100": "Flameless candles, raven bookends and a velvet cushion.",
+        "$100–$300": "Add velvet curtains, an ornate mirror and a candelabra.",
+        "$300+": "A velvet wingback chair and black walls."
+      },
+      "meta_desc": "10 gothic reading nook ideas: black walls, velvet chairs, candelabras, ornate mirrors and raven bookends, with costs from budget to splurge."
+    },
+    {
+      "slug": "farmhouse",
+      "board": "Reading Nooks by Aesthetic",
+      "kicker": "Farmhouse",
+      "title": "A Farmhouse Reading Nook",
+      "short": "Farmhouse Reading Nook",
+      "story": "A slipcovered chair, a buffalo-check throw and a ladder of quilts by the window. It feels like her grandmother's porch, only warmer.",
+      "tip": "Mix weathered wood, soft whites and one or two checked or striped textiles.",
+      "pexels_query": "farmhouse interior cozy",
+      "keywords": "farmhouse reading nook, rustic reading corner, farmhouse decor",
+      "picks": [
+        {
+          "tier": "Budget",
+          "name": "Buffalo check throw",
+          "why": "The classic farmhouse textile.",
+          "amazon_query": "buffalo check throw blanket"
+        },
+        {
+          "tier": "Budget",
+          "name": "Cotton stems",
+          "why": "Soft, rustic greenery that lasts forever.",
+          "amazon_query": "cotton stems decor"
+        },
+        {
+          "tier": "Mid-range",
+          "name": "Rustic side table",
+          "why": "Weathered wood beside your chair.",
+          "amazon_query": "rustic wood side table"
+        },
+        {
+          "tier": "Mid-range",
+          "name": "Blanket ladder",
+          "why": "Display quilts and throws.",
+          "amazon_query": "blanket ladder wood"
+        },
+        {
+          "tier": "Splurge",
+          "name": "Slipcovered armchair",
+          "why": "Relaxed, comfy and washable.",
+          "amazon_query": "slipcover armchair white"
+        },
+        {
+          "tier": "Splurge",
+          "name": "Shiplap panels",
+          "why": "The farmhouse wall, renter-friendly options exist.",
+          "amazon_query": "peel and stick shiplap"
+        }
+      ],
+      "version": 3,
+      "path": "/farmhouse-reading-nook-ideas/",
+      "seo_title": "10 Farmhouse Reading Nook Ideas: Warm, Rustic and Cozy",
+      "intro": "A farmhouse reading nook feels warm, rustic and welcoming: weathered wood, soft whites, checked textiles and things that look handed down. It's comfortable without trying too hard.\n\nThe ideas below build the look with a few key pieces and natural materials. Mix old and new, and don't worry about everything matching.",
+      "checklist": [
+        "A slipcovered or upholstered chair in white or cream",
+        "Weathered or reclaimed wood",
+        "Buffalo check, ticking stripe or a quilt",
+        "A metal or wood lamp",
+        "A woven basket",
+        "Greenery: eucalyptus or cotton stems"
+      ],
+      "ideas": [
+        {
+          "title": "Choose a slipcovered chair",
+          "text": "A white or cream slipcovered chair is the farmhouse classic: relaxed, comfortable and easy to wash.\n\nLinen or cotton slipcovers suit the look.",
+          "pexels_query": "white slipcover chair farmhouse",
+          "picks": [
+            {
+              "name": "Slipcovered armchair",
+              "amazon_query": "slipcover armchair white"
+            }
+          ]
+        },
+        {
+          "title": "Add a shiplap wall",
+          "text": "A shiplap wall behind the chair is pure farmhouse. Peel-and-stick shiplap gives the look without carpentry.\n\nPaint it white or a soft grey.",
+          "pexels_query": "shiplap wall interior",
+          "picks": [
+            {
+              "name": "Peel-and-stick shiplap",
+              "amazon_query": "peel and stick shiplap"
+            }
+          ]
+        },
+        {
+          "title": "Use a buffalo-check throw",
+          "text": "Buffalo check is the signature farmhouse pattern. A throw over the chair adds warmth and instant style.\n\nBlack and white or red and black both work.",
+          "pexels_query": "buffalo check blanket",
+          "picks": [
+            {
+              "name": "Buffalo check throw",
+              "amazon_query": "buffalo check throw blanket"
+            }
+          ]
+        },
+        {
+          "title": "Add a rustic side table",
+          "text": "A weathered wood side table adds warmth and texture. Reclaimed-look finishes suit farmhouse best.\n\nOne with a lower shelf holds books.",
+          "pexels_query": "rustic wood side table",
+          "picks": [
+            {
+              "name": "Rustic side table",
+              "amazon_query": "rustic wood side table"
+            }
+          ]
+        },
+        {
+          "title": "Display quilts on a ladder",
+          "text": "A wooden ladder leaning against the wall shows off quilts and throws.\n\nVintage quilts are farmhouse gold.",
+          "pexels_query": "blanket ladder quilts",
+          "picks": [
+            {
+              "name": "Blanket ladder",
+              "amazon_query": "blanket ladder wood"
+            }
+          ]
+        },
+        {
+          "title": "Use a metal floor lamp",
+          "text": "A black metal or galvanized floor lamp suits the farmhouse look and gives good reading light.\n\nUse a warm bulb.",
+          "pexels_query": "black metal floor lamp",
+          "picks": [
+            {
+              "name": "Black metal floor lamp",
+              "amazon_query": "black metal floor lamp farmhouse"
+            }
+          ]
+        },
+        {
+          "title": "Add cotton stems or eucalyptus",
+          "text": "Cotton stems or eucalyptus in a galvanized jug add soft, rustic greenery.\n\nThey last for months.",
+          "pexels_query": "cotton stems vase",
+          "picks": [
+            {
+              "name": "Cotton stems",
+              "amazon_query": "cotton stems decor"
+            }
+          ]
+        },
+        {
+          "title": "Keep a woven basket",
+          "text": "A woven basket holds blankets and books and adds natural texture.\n\nA wire basket also suits farmhouse.",
+          "pexels_query": "woven basket blanket",
+          "picks": [
+            {
+              "name": "Woven basket",
+              "amazon_query": "woven basket with handles seagrass"
+            }
+          ]
+        },
+        {
+          "title": "Hang a vintage sign",
+          "text": "A vintage-style wooden sign above the nook adds character.\n\nKeep the wording simple.",
+          "pexels_query": "wooden sign farmhouse",
+          "picks": [
+            {
+              "name": "Farmhouse wood sign",
+              "amazon_query": "farmhouse wood sign"
+            }
+          ]
+        },
+        {
+          "title": "Lay a jute or braided rug",
+          "text": "A jute or braided rug adds texture and warmth underfoot.\n\nNatural tones suit farmhouse.",
+          "pexels_query": "jute rug farmhouse",
+          "picks": [
+            {
+              "name": "Braided jute rug",
+              "amazon_query": "braided jute rug"
+            }
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "What is a farmhouse reading nook?",
+          "a": "A reading corner with rustic, welcoming style: slipcovered chairs, weathered wood, buffalo check and quilts."
+        },
+        {
+          "q": "What colors are farmhouse decor?",
+          "a": "White, cream, soft grey, black accents and natural wood."
+        },
+        {
+          "q": "How do you get the farmhouse look in a rental?",
+          "a": "Use peel-and-stick shiplap, a slipcovered chair, rustic side table and textiles like buffalo check and quilts."
+        },
+        {
+          "q": "What lamp suits farmhouse style?",
+          "a": "Black metal, galvanized or wood lamps with warm bulbs."
+        }
+      ],
+      "sizing": "A corner about 4 by 5 feet fits a chair, a wood side table and a blanket ladder.",
+      "costs": {
+        "Under $100": "A buffalo-check throw, cotton stems and a woven basket.",
+        "$100–$300": "Add a rustic side table, a blanket ladder and a metal floor lamp.",
+        "$300+": "A slipcovered armchair and shiplap wall."
+      },
+      "meta_desc": "10 farmhouse reading nook ideas: slipcovered chairs, shiplap, buffalo check, rustic wood and quilts, with costs from budget to splurge."
+    },
+    {
+      "slug": "midcentury",
+      "board": "Reading Nooks by Aesthetic",
+      "kicker": "Mid-century modern",
+      "title": "A Mid-Century Modern Reading Nook",
+      "short": "Mid-Century Reading Nook",
+      "story": "A walnut lounge chair, a globe pendant and a record spinning softly. The corner looks like a 1960s architect's den.",
+      "tip": "Choose one iconic chair, keep the lines clean and add warmth with walnut, mustard and teak.",
+      "pexels_query": "mid century modern chair",
+      "keywords": "mid century modern reading nook, mcm reading corner, retro reading chair",
+      "picks": [
+        {
+          "tier": "Budget",
+          "name": "Mustard cushion covers",
+          "why": "A retro pop of color.",
+          "amazon_query": "mustard velvet cushion cover"
+        },
+        {
+          "tier": "Budget",
+          "name": "Mid-century art print",
+          "why": "Abstract shapes for the wall.",
+          "amazon_query": "mid century modern art print"
+        },
+        {
+          "tier": "Mid-range",
+          "name": "Tripod floor lamp",
+          "why": "Classic MCM lighting.",
+          "amazon_query": "tripod floor lamp wood"
+        },
+        {
+          "tier": "Mid-range",
+          "name": "Walnut side table",
+          "why": "Warm wood beside your chair.",
+          "amazon_query": "walnut side table mid century"
+        },
+        {
+          "tier": "Splurge",
+          "name": "Lounge chair and ottoman",
+          "why": "The iconic MCM reading seat.",
+          "amazon_query": "mid century lounge chair and ottoman"
+        },
+        {
+          "tier": "Splurge",
+          "name": "Sputnik chandelier",
+          "why": "A statement light overhead.",
+          "amazon_query": "sputnik chandelier"
+        }
+      ],
+      "version": 3,
+      "path": "/mid-century-modern-reading-nook-ideas/",
+      "seo_title": "10 Mid-Century Modern Reading Nook Ideas",
+      "intro": "A mid-century modern reading nook is all clean lines, warm wood and a little retro color. Built around one great lounge chair, it's stylish, timeless and very comfortable.\n\nThe ideas below build the look with a few iconic shapes and materials. Keep it uncluttered and let the furniture do the talking.",
+      "checklist": [
+        "A lounge chair with a wood frame",
+        "An ottoman for your feet",
+        "Walnut or teak wood",
+        "An arc or tripod lamp",
+        "A pop of mustard, teal or orange",
+        "A record player or vintage radio"
+      ],
+      "ideas": [
+        {
+          "title": "Start with a lounge chair",
+          "text": "Mid-century reading nooks are built around one great lounge chair: a molded or wood-frame seat with leather or fabric cushions.\n\nPlenty of affordable designs capture the look.",
+          "pexels_query": "mid century lounge chair",
+          "picks": [
+            {
+              "name": "Lounge chair and ottoman",
+              "amazon_query": "mid century lounge chair and ottoman"
+            }
+          ]
+        },
+        {
+          "title": "Add an ottoman",
+          "text": "An ottoman lets you stretch out and is part of the classic lounge chair look.\n\nMatch the chair's wood and upholstery.",
+          "pexels_query": "ottoman chair mid century",
+          "picks": [
+            {
+              "name": "Mid-century ottoman",
+              "amazon_query": "mid century ottoman"
+            }
+          ]
+        },
+        {
+          "title": "Use an arc or tripod lamp",
+          "text": "An arc or tripod floor lamp is classic MCM lighting and gives great reading light.\n\nWood legs and a fabric shade suit the look.",
+          "pexels_query": "tripod lamp mid century",
+          "picks": [
+            {
+              "name": "Tripod floor lamp",
+              "amazon_query": "tripod floor lamp wood"
+            }
+          ]
+        },
+        {
+          "title": "Bring in walnut or teak",
+          "text": "Warm walnut or teak wood defines mid-century style. A walnut side table or sideboard adds warmth.\n\nTapered legs are a signature detail.",
+          "pexels_query": "walnut furniture mid century",
+          "picks": [
+            {
+              "name": "Walnut side table",
+              "amazon_query": "walnut side table mid century"
+            }
+          ]
+        },
+        {
+          "title": "Add a pop of retro color",
+          "text": "Mustard, teal, burnt orange or olive cushions add retro color against warm wood.\n\nPick one accent color and repeat it.",
+          "pexels_query": "mustard pillow retro",
+          "picks": [
+            {
+              "name": "Mustard cushion covers",
+              "amazon_query": "mustard velvet cushion cover"
+            }
+          ]
+        },
+        {
+          "title": "Hang a sputnik light",
+          "text": "A sputnik chandelier or globe pendant is an iconic mid-century statement.\n\nPlug-in versions need no electrician.",
+          "pexels_query": "sputnik lamp",
+          "picks": [
+            {
+              "name": "Sputnik chandelier",
+              "amazon_query": "sputnik chandelier"
+            }
+          ]
+        },
+        {
+          "title": "Use a low credenza for books",
+          "text": "A low credenza or sideboard holds books and records and keeps the look clean and horizontal.\n\nSliding doors hide clutter.",
+          "pexels_query": "credenza mid century",
+          "picks": [
+            {
+              "name": "Mid-century credenza",
+              "amazon_query": "mid century credenza"
+            }
+          ]
+        },
+        {
+          "title": "Add a record player",
+          "text": "A record player and a few vinyls make the nook feel authentically mid-century.\n\nRetro-style players are affordable.",
+          "pexels_query": "record player vinyl",
+          "picks": [
+            {
+              "name": "Retro record player",
+              "amazon_query": "vintage style record player"
+            }
+          ]
+        },
+        {
+          "title": "Hang abstract art",
+          "text": "Abstract or geometric art prints suit mid-century style.\n\nSimple wood frames finish the look.",
+          "pexels_query": "abstract art wall mid century",
+          "picks": [
+            {
+              "name": "Mid-century art print",
+              "amazon_query": "mid century modern art print"
+            }
+          ]
+        },
+        {
+          "title": "Add a sculptural plant",
+          "text": "A snake plant or fiddle leaf fig in a ceramic planter on tapered legs adds life and shape.\n\nPlant stands with wood legs are classic MCM.",
+          "pexels_query": "plant stand mid century",
+          "picks": [
+            {
+              "name": "Mid-century plant stand",
+              "amazon_query": "mid century plant stand"
+            }
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "What is a mid-century modern reading nook?",
+          "a": "A reading corner in 1950s–60s style: a wood-frame lounge chair, walnut or teak, clean lines, arc lamps and retro color."
+        },
+        {
+          "q": "What chair is best for a mid-century nook?",
+          "a": "A lounge chair with a wood frame and leather or fabric cushions, ideally with a matching ottoman."
+        },
+        {
+          "q": "What colors are mid-century modern?",
+          "a": "Walnut and teak wood with mustard, teal, burnt orange and olive accents."
+        },
+        {
+          "q": "How do you make mid-century style feel cozy?",
+          "a": "Add a sheepskin, a soft throw and warm lighting to the clean lines."
+        }
+      ],
+      "sizing": "A corner about 5 by 5 feet fits a lounge chair, an ottoman and an arc lamp.",
+      "costs": {
+        "Under $100": "Mustard cushions, a ceramic planter and a retro art print.",
+        "$100–$300": "Add a tripod floor lamp and a walnut side table.",
+        "$300+": "A lounge chair and ottoman set."
+      },
+      "meta_desc": "10 mid-century modern reading nook ideas: lounge chairs, walnut wood, arc lamps, sputnik lights and retro color, with costs from budget to splurge."
+    },
+    {
+      "slug": "horror",
+      "board": "Reading Nooks for Every Reader",
+      "kicker": "For horror readers",
+      "title": "A Horror Reader's Reading Nook",
+      "short": "Horror Reading Nook",
+      "story": "One lamp, a blanket pulled up to her chin and the creak of the stairs she's trying very hard to ignore. Perfect conditions for the last chapter.",
+      "tip": "Keep the room dim with one focused reading light, add a few eerie details and something to hide under.",
+      "pexels_query": "dark candle book spooky",
+      "keywords": "horror reading nook, spooky reading corner, horror book lover decor",
+      "picks": [
+        {
+          "tier": "Budget",
+          "name": "Skull bookends",
+          "why": "Holds up your horror shelf in style.",
+          "amazon_query": "skull bookends"
+        },
+        {
+          "tier": "Budget",
+          "name": "Smoky scented candle",
+          "why": "Woodsmoke and incense for atmosphere.",
+          "amazon_query": "smoky scented candle"
+        },
+        {
+          "tier": "Mid-range",
+          "name": "Weighted blanket",
+          "why": "Something to hide under.",
+          "amazon_query": "weighted blanket 15 lbs"
+        },
+        {
+          "tier": "Mid-range",
+          "name": "Dimmable reading lamp",
+          "why": "One pool of light, shadows everywhere else.",
+          "amazon_query": "dimmable floor lamp vintage"
+        },
+        {
+          "tier": "Splurge",
+          "name": "Black velvet armchair",
+          "why": "Deep, dark and comfortable.",
+          "amazon_query": "black velvet accent chair"
+        },
+        {
+          "tier": "Splurge",
+          "name": "Glass-front bookcase",
+          "why": "Show off your horror collection.",
+          "amazon_query": "glass door bookcase"
+        }
+      ],
+      "version": 3,
+      "path": "/horror-reader-reading-nook-ideas/",
+      "seo_title": "10 Horror Reader's Reading Nook Ideas (Spooky but Cozy)",
+      "intro": "Horror is best read in the right atmosphere: dim light, deep shadows and a blanket to pull up when it gets too much. A horror reader's nook is spooky enough to set the mood and cozy enough that you'll still want to sit in it.\n\nThe ideas below lean into dark colors, eerie details and focused light, without turning your home into a haunted house year-round.",
+      "checklist": [
+        "One focused reading lamp, everything else dim",
+        "A heavy or weighted blanket",
+        "Dark walls or a dark backdrop",
+        "A few eerie details: skulls, ravens, old photos",
+        "Shelves for your horror collection",
+        "A candle with a dark, smoky scent"
+      ],
+      "ideas": [
+        {
+          "title": "Read by one lamp",
+          "text": "Horror works best with a single pool of light and shadows everywhere else. Use one focused reading lamp and turn the rest off.\n\nA dimmable lamp lets you set the mood exactly.",
+          "pexels_query": "single lamp dark room",
+          "picks": [
+            {
+              "name": "Dimmable reading lamp",
+              "amazon_query": "dimmable floor lamp vintage"
+            }
+          ]
+        },
+        {
+          "title": "Hide under a weighted blanket",
+          "text": "A weighted blanket is comforting when the story gets too intense, and perfect to pull up to your chin.\n\nChoose about 10% of your body weight.",
+          "pexels_query": "blanket dark cozy",
+          "picks": [
+            {
+              "name": "Weighted blanket",
+              "amazon_query": "weighted blanket 15 lbs"
+            }
+          ]
+        },
+        {
+          "title": "Choose a deep, dark chair",
+          "text": "A black or deep red velvet armchair suits the mood and is comfortable for long, tense reads.\n\nHigh backs feel protective.",
+          "pexels_query": "black chair dark room",
+          "picks": [
+            {
+              "name": "Black velvet armchair",
+              "amazon_query": "black velvet accent chair"
+            }
+          ]
+        },
+        {
+          "title": "Use skull bookends",
+          "text": "Skull bookends hold up your horror collection and add an eerie touch.\n\nResin or cast iron ones are heavy enough for hardbacks.",
+          "pexels_query": "skull decor books",
+          "picks": [
+            {
+              "name": "Skull bookends",
+              "amazon_query": "skull bookends"
+            }
+          ]
+        },
+        {
+          "title": "Go dark behind the chair",
+          "text": "A dark wall behind your chair makes shadows deeper and the lamp glow stronger.\n\nDark peel-and-stick wallpaper works for renters.",
+          "pexels_query": "dark wall interior moody",
+          "picks": [
+            {
+              "name": "Dark peel-and-stick wallpaper",
+              "amazon_query": "black peel and stick wallpaper"
+            }
+          ]
+        },
+        {
+          "title": "Light a smoky candle",
+          "text": "A candle with woodsmoke, incense or leather notes adds an eerie, old-house atmosphere.\n\nKeep flames away from books, or use a warmer.",
+          "pexels_query": "candle smoke dark",
+          "picks": [
+            {
+              "name": "Smoky scented candle",
+              "amazon_query": "smoky scented candle"
+            }
+          ]
+        },
+        {
+          "title": "Display your collection",
+          "text": "Horror covers are some of the best-designed books around. A glass-front bookcase or face-out shelf shows them off.\n\nRotate favorites seasonally.",
+          "pexels_query": "bookshelf dark books",
+          "picks": [
+            {
+              "name": "Glass-front bookcase",
+              "amazon_query": "glass door bookcase"
+            }
+          ]
+        },
+        {
+          "title": "Add vintage photos",
+          "text": "Old black-and-white photographs in antique frames add an unsettling, haunted-house feel.\n\nFlea markets are full of them.",
+          "pexels_query": "vintage photographs frames",
+          "picks": [
+            {
+              "name": "Antique picture frames",
+              "amazon_query": "antique picture frames set"
+            }
+          ]
+        },
+        {
+          "title": "Use flameless candles",
+          "text": "Flickering flameless candles add movement and shadow without the risk.\n\nGroup them on a tray.",
+          "pexels_query": "candles flickering dark",
+          "picks": [
+            {
+              "name": "Flameless candles",
+              "amazon_query": "flameless led candles real wax"
+            }
+          ]
+        },
+        {
+          "title": "Keep a book light for late nights",
+          "text": "For reading in bed after midnight, a warm clip-on book light keeps the rest of the room dark.\n\nRechargeable ones are easiest.",
+          "pexels_query": "book light night reading",
+          "picks": [
+            {
+              "name": "Clip-on book light",
+              "amazon_query": "rechargeable clip on book light warm"
+            }
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "How do you make a spooky reading nook?",
+          "a": "Use one focused lamp with the rest of the room dim, add dark walls, a heavy blanket and a few eerie details like skull bookends and old photos."
+        },
+        {
+          "q": "How do you make horror decor cozy?",
+          "a": "Balance the dark details with soft textures, a comfortable chair and warm light."
+        },
+        {
+          "q": "What is the best lighting for reading horror?",
+          "a": "A single dimmable lamp or book light, so the page is lit and the room stays shadowy."
+        },
+        {
+          "q": "How do you display horror books?",
+          "a": "Face-out shelves or a glass-front bookcase show off cover art, with skull or raven bookends."
+        }
+      ],
+      "sizing": "A corner about 4 by 4 feet fits a deep chair, a side table and a lamp. A smaller, enclosed spot makes the atmosphere stronger.",
+      "costs": {
+        "Under $100": "A skull bookend, a smoky candle and flameless candles.",
+        "$100–$300": "Add a weighted blanket, a dimmable lamp and dark curtains.",
+        "$300+": "A deep black velvet armchair and a full shelf of special editions."
+      },
+      "meta_desc": "10 horror reader reading nook ideas: moody lighting, dark textures, spooky decor and a weighted blanket to hide under, with costs from budget to splurge."
+    },
+    {
+      "slug": "built-in",
+      "board": "Small Space Reading Nooks",
+      "kicker": "Built-in shelves",
+      "title": "A Reading Nook Built Into Your Bookshelves",
+      "short": "Built-In Bookshelf Nook",
+      "story": "Two tall bookcases, a bench between them and a cushion cut to fit. It looks like it was always part of the house.",
+      "tip": "Frame a seat with shelving on both sides and across the top, then add a light and a cushion.",
+      "pexels_query": "built in bookshelves seat",
+      "keywords": "built in bookshelf reading nook, bookcase nook, ikea hack reading nook",
+      "picks": [
+        {
+          "tier": "Budget",
+          "name": "Rechargeable puck lights",
+          "why": "Light inside the nook, no wiring.",
+          "amazon_query": "rechargeable led puck lights remote"
+        },
+        {
+          "tier": "Budget",
+          "name": "Throw pillow covers",
+          "why": "Soft layers for the seat.",
+          "amazon_query": "throw pillow covers set of 4 linen"
+        },
+        {
+          "tier": "Mid-range",
+          "name": "Tall bookcases",
+          "why": "The frame of your built-in nook.",
+          "amazon_query": "tall bookcase wood"
+        },
+        {
+          "tier": "Mid-range",
+          "name": "Storage bench",
+          "why": "The seat, with storage underneath.",
+          "amazon_query": "storage bench entryway 40 inch"
+        },
+        {
+          "tier": "Splurge",
+          "name": "Custom seat cushion",
+          "why": "Cut to fit between the shelves.",
+          "amazon_query": "window seat cushion custom size"
+        },
+        {
+          "tier": "Splurge",
+          "name": "Plug-in wall sconces",
+          "why": "Built-in-style lighting on each side.",
+          "amazon_query": "plug in wall sconce reading light swing arm"
+        }
+      ],
+      "version": 3,
+      "path": "/built-in-bookshelf-reading-nook-ideas/",
+      "seo_title": "10 Built-In Bookshelf Reading Nook Ideas",
+      "intro": "A reading nook built into a wall of bookshelves is the dream for many readers: a cozy seat surrounded by books on every side. The good news is you don't need a carpenter. Freestanding bookcases arranged around a bench give a built-in look for much less.\n\nThe ideas below cover the structure, then the comfort and lighting that make it a real reading spot.",
+      "checklist": [
+        "Two tall bookcases to frame the seat",
+        "A bench, daybed or window seat between them",
+        "Shelving or a header across the top",
+        "A cushion cut to fit",
+        "Lighting inside the nook",
+        "Trim or paint to make it look built in"
+      ],
+      "ideas": [
+        {
+          "title": "Frame a bench with bookcases",
+          "text": "Place a tall bookcase on each side of a bench. It instantly looks like a built-in reading nook.\n\nAnchor both bookcases to the wall.",
+          "pexels_query": "bookcases around bench",
+          "picks": [
+            {
+              "name": "Tall bookcase",
+              "amazon_query": "tall bookcase wood"
+            }
+          ]
+        },
+        {
+          "title": "Add shelves across the top",
+          "text": "A shelf or short bookcase across the top, bridging the two tall ones, completes the frame and creates a cozy alcove.\n\nWall-mounted shelves work too.",
+          "pexels_query": "shelf above bench",
+          "picks": [
+            {
+              "name": "Wall shelf",
+              "amazon_query": "floating shelf long wood"
+            }
+          ]
+        },
+        {
+          "title": "Use a storage bench as the seat",
+          "text": "A storage bench gives the seat and hidden storage for blankets.\n\nPick one that fits snugly between the bookcases.",
+          "pexels_query": "storage bench books",
+          "picks": [
+            {
+              "name": "Storage bench",
+              "amazon_query": "storage bench entryway 40 inch"
+            }
+          ]
+        },
+        {
+          "title": "Fit a custom cushion",
+          "text": "A cushion cut to fit the bench exactly makes it look built in and feel comfortable.\n\nAt least 3 inches of foam.",
+          "pexels_query": "bench cushion pillows",
+          "picks": [
+            {
+              "name": "Custom seat cushion",
+              "amazon_query": "window seat cushion custom size"
+            }
+          ]
+        },
+        {
+          "title": "Add trim to hide the gaps",
+          "text": "Strips of trim or molding across the gaps between bookcases and walls make the whole unit look built in.\n\nPaint everything the same color.",
+          "pexels_query": "built in shelving painted",
+          "picks": [
+            {
+              "name": "Molding trim strips",
+              "amazon_query": "wood trim molding strips"
+            }
+          ]
+        },
+        {
+          "title": "Paint it all one color",
+          "text": "Painting the bookcases and the wall behind the same color makes it look like one built-in piece.\n\nDeep green or navy looks striking.",
+          "pexels_query": "painted bookshelves green",
+          "picks": [
+            {
+              "name": "Paint roller kit",
+              "amazon_query": "paint roller kit"
+            }
+          ]
+        },
+        {
+          "title": "Light the inside",
+          "text": "Stick-on puck lights under the top shelf light the seat. Plug-in sconces on each side add proper reading light.\n\nWarm white is coziest.",
+          "pexels_query": "lights inside nook",
+          "picks": [
+            {
+              "name": "Rechargeable puck lights",
+              "amazon_query": "rechargeable led puck lights remote"
+            }
+          ]
+        },
+        {
+          "title": "Hang a curtain",
+          "text": "A curtain across the front turns the nook into a hideaway.\n\nA tension rod between the bookcases needs no drilling.",
+          "pexels_query": "curtain alcove",
+          "picks": [
+            {
+              "name": "Tension curtain rod",
+              "amazon_query": "tension curtain rod no drill"
+            }
+          ]
+        },
+        {
+          "title": "Layer pillows",
+          "text": "Layer pillows along the back and ends so you can lean any way.\n\nMix textures in two or three colors.",
+          "pexels_query": "pillows nook bench",
+          "picks": [
+            {
+              "name": "Throw pillow covers",
+              "amazon_query": "throw pillow covers set of 4 linen"
+            }
+          ]
+        },
+        {
+          "title": "Style the shelves",
+          "text": "Mix books with a few objects, a plant and some face-out covers so the shelves look curated.\n\nLeave a little empty space.",
+          "pexels_query": "styled bookshelves",
+          "picks": [
+            {
+              "name": "Bookends",
+              "amazon_query": "bookends heavy metal"
+            }
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "How do you make a built-in reading nook with bookcases?",
+          "a": "Place a tall bookcase on each side of a bench, add a shelf across the top, fit a custom cushion and add trim and paint so it looks built in."
+        },
+        {
+          "q": "Can you make a built-in reading nook without a carpenter?",
+          "a": "Yes. Freestanding bookcases arranged around a storage bench give the look. Trim and paint finish it."
+        },
+        {
+          "q": "How wide should a built-in reading nook be?",
+          "a": "The seat should be at least 40 inches wide, so you need a wall of about 7 feet including bookcases."
+        },
+        {
+          "q": "How do you light a built-in nook?",
+          "a": "Stick-on puck lights under the top shelf and plug-in sconces on each side."
+        }
+      ],
+      "sizing": "You need a wall at least 7 feet wide: two bookcases around 30 inches each plus a seat at least 40 inches wide.",
+      "costs": {
+        "Under $100": "A cushion, pillows and stick-on lights inside an existing alcove.",
+        "$100–$300": "Add a storage bench and two budget bookcases.",
+        "$300+": "Matching bookcases with trim, paint and a custom cushion."
+      },
+      "meta_desc": "10 built-in bookshelf reading nook ideas: framing a bench with bookcases, adding lighting, cushions and curtains, including budget DIY options."
+    },
+    {
+      "slug": "bunk-bed",
+      "board": "Kids & Teen Reading Nooks",
+      "kicker": "Bunk & loft beds",
+      "title": "A Bunk Bed or Loft Bed Reading Nook",
+      "short": "Bunk Bed Reading Nook",
+      "story": "The bottom bunk got curtains, fairy lights and a shelf of comics. Now it's the best reading den in the house.",
+      "tip": "Use the space under or beside the bed: curtains, lights, a cushion and books within reach.",
+      "pexels_query": "bunk bed kids room",
+      "keywords": "bunk bed reading nook, loft bed reading nook, kids reading den",
+      "picks": [
+        {
+          "tier": "Budget",
+          "name": "Bunk bed curtains",
+          "why": "Turns the bunk into a den.",
+          "amazon_query": "bunk bed curtains"
+        },
+        {
+          "tier": "Budget",
+          "name": "Bedside caddy",
+          "why": "Books within reach in bed.",
+          "amazon_query": "bedside caddy organizer"
+        },
+        {
+          "tier": "Mid-range",
+          "name": "Fairy lights",
+          "why": "A cozy glow inside the den.",
+          "amazon_query": "fairy lights warm white battery timer"
+        },
+        {
+          "tier": "Mid-range",
+          "name": "Clip-on reading light",
+          "why": "Proper light for reading in bed.",
+          "amazon_query": "clip on reading light rechargeable"
+        },
+        {
+          "tier": "Splurge",
+          "name": "Loft bed with shelves",
+          "why": "Sleep up top, read underneath.",
+          "amazon_query": "loft bed with shelves"
+        },
+        {
+          "tier": "Splurge",
+          "name": "Kids bean bag",
+          "why": "A comfy seat under the loft.",
+          "amazon_query": "kids bean bag chair"
+        }
+      ],
+      "version": 3,
+      "path": "/bunk-bed-reading-nook-ideas/",
+      "seo_title": "10 Bunk Bed and Loft Bed Reading Nook Ideas",
+      "intro": "A bunk bed or loft bed comes with a ready-made reading den: the space underneath or the bottom bunk. Add curtains, lights and a few books and it becomes a hideaway kids actually want to read in.\n\nThe ideas below work for kids, teens and small rooms. Most need no tools and pack away when the room changes.",
+      "checklist": [
+        "Curtains to close the den",
+        "Fairy lights or a clip-on light",
+        "A bed shelf or caddy for books",
+        "Cushions or a floor mattress",
+        "A rug or soft floor",
+        "Something personal: posters or name sign"
+      ],
+      "ideas": [
+        {
+          "title": "Hang curtains on the bunk",
+          "text": "Curtains around the bottom bunk or under a loft bed turn it into a private den.\n\nBunk bed curtains clip on with no tools.",
+          "pexels_query": "bunk bed curtains",
+          "picks": [
+            {
+              "name": "Bunk bed curtains",
+              "amazon_query": "bunk bed curtains"
+            }
+          ]
+        },
+        {
+          "title": "String fairy lights",
+          "text": "Fairy lights along the bunk frame give a magical glow.\n\nBattery lights with a timer are safest.",
+          "pexels_query": "fairy lights bed",
+          "picks": [
+            {
+              "name": "Fairy lights",
+              "amazon_query": "fairy lights warm white battery timer"
+            }
+          ]
+        },
+        {
+          "title": "Add a bedside caddy",
+          "text": "A caddy that hangs on the bed rail keeps books, a torch and glasses within reach.\n\nGreat for top bunks with no bedside table.",
+          "pexels_query": "bed caddy books",
+          "picks": [
+            {
+              "name": "Bedside caddy",
+              "amazon_query": "bedside caddy organizer"
+            }
+          ]
+        },
+        {
+          "title": "Clip on a reading light",
+          "text": "A clip-on light gives proper light for reading in bed.\n\nRechargeable ones avoid cords.",
+          "pexels_query": "reading light bed",
+          "picks": [
+            {
+              "name": "Clip-on reading light",
+              "amazon_query": "clip on reading light rechargeable"
+            }
+          ]
+        },
+        {
+          "title": "Use the space under a loft bed",
+          "text": "Under a loft bed is perfect for a reading corner: a bean bag, a rug and a shelf.\n\nYou need about 4 feet of clearance.",
+          "pexels_query": "loft bed reading area",
+          "picks": [
+            {
+              "name": "Loft bed with shelves",
+              "amazon_query": "loft bed with shelves"
+            }
+          ]
+        },
+        {
+          "title": "Add a bean bag",
+          "text": "A kids' bean bag under the loft gives a comfy seat.\n\nWashable covers are a must.",
+          "pexels_query": "kids bean bag",
+          "picks": [
+            {
+              "name": "Kids bean bag",
+              "amazon_query": "kids bean bag chair"
+            }
+          ]
+        },
+        {
+          "title": "Fill it with cushions",
+          "text": "Cushions along the wall make the bottom bunk comfy for sitting up to read.\n\nA reading pillow with arms helps.",
+          "pexels_query": "kids cushions bed",
+          "picks": [
+            {
+              "name": "Reading pillow with arms",
+              "amazon_query": "reading pillow with arms backrest"
+            }
+          ]
+        },
+        {
+          "title": "Add wall shelves",
+          "text": "Book ledges on the wall beside the bunk show covers at reading height.\n\nFace-out shelves encourage kids to pick a book.",
+          "pexels_query": "kids book ledge wall",
+          "picks": [
+            {
+              "name": "Floating book ledges",
+              "amazon_query": "floating book ledge shelves"
+            }
+          ]
+        },
+        {
+          "title": "Lay a soft rug",
+          "text": "A soft rug under the loft makes the floor comfy.\n\nRound rugs suit small spaces.",
+          "pexels_query": "kids room rug",
+          "picks": [
+            {
+              "name": "Soft round rug",
+              "amazon_query": "soft round rug kids"
+            }
+          ]
+        },
+        {
+          "title": "Make it theirs",
+          "text": "Posters, a name sign or wall decals make the den feel like their own.\n\nLet them choose the theme.",
+          "pexels_query": "kids room decor wall",
+          "picks": [
+            {
+              "name": "Kids wall decals",
+              "amazon_query": "kids wall decals reading corner"
+            }
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "How do you make a reading nook in a bunk bed?",
+          "a": "Add curtains around the bottom bunk, fairy lights, a clip-on reading light, cushions and a bedside caddy for books."
+        },
+        {
+          "q": "How much space do you need under a loft bed for a reading nook?",
+          "a": "About 4 feet of clearance for a child to sit comfortably on a bean bag or cushion."
+        },
+        {
+          "q": "Are fairy lights safe on bunk beds?",
+          "a": "Battery-powered LED lights that stay cool are the safest choice. Keep them away from bedding seams and check regularly."
+        },
+        {
+          "q": "How do you keep books near a top bunk?",
+          "a": "Use a caddy that hangs on the bed rail."
+        }
+      ],
+      "sizing": "A loft bed with at least 4 feet of clearance underneath fits a floor cushion or small chair. A bottom bunk works as is.",
+      "costs": {
+        "Under $100": "Fairy lights, a bed caddy, curtains and cushions.",
+        "$100–$300": "Add a floor mattress, a bean bag and a rug.",
+        "$300+": "A loft bed with built-in shelving."
+      },
+      "meta_desc": "10 bunk bed and loft bed reading nook ideas: curtains, fairy lights, bed shelves, cushions and clip-on lights for kids and small rooms."
+    },
+    {
+      "slug": "christmas",
+      "board": "Seasonal & Outdoor Reading Nooks",
+      "kicker": "Christmas",
+      "title": "A Christmas Reading Nook",
+      "short": "Christmas Reading Nook",
+      "story": "Tree lights on, a stack of wrapped books under it and a mug of hot chocolate. Christmas Eve was always for reading.",
+      "tip": "Add tree lights, one festive throw and greenery, then keep a stack of holiday reads by the chair.",
+      "pexels_query": "christmas cozy reading",
+      "keywords": "christmas reading nook, holiday reading corner, festive cozy decor",
+      "picks": [
+        {
+          "tier": "Budget",
+          "name": "Warm twinkle lights",
+          "why": "The Christmas glow.",
+          "amazon_query": "fairy lights warm white battery timer"
+        },
+        {
+          "tier": "Budget",
+          "name": "Christmas candle",
+          "why": "Pine, cinnamon and orange.",
+          "amazon_query": "christmas scented candle"
+        },
+        {
+          "tier": "Mid-range",
+          "name": "Plaid Christmas throw",
+          "why": "Red and green warmth.",
+          "amazon_query": "red plaid christmas throw"
+        },
+        {
+          "tier": "Mid-range",
+          "name": "Tabletop Christmas tree",
+          "why": "A mini tree beside your chair.",
+          "amazon_query": "tabletop christmas tree with lights"
+        },
+        {
+          "tier": "Splurge",
+          "name": "Prelit garland",
+          "why": "Drape it over shelves or the window.",
+          "amazon_query": "prelit christmas garland"
+        },
+        {
+          "tier": "Splurge",
+          "name": "Red velvet armchair",
+          "why": "A festive seat all winter.",
+          "amazon_query": "red velvet accent chair"
+        }
+      ],
+      "version": 3,
+      "path": "/christmas-reading-nook-ideas/",
+      "seo_title": "10 Christmas Reading Nook Ideas for the Coziest Holidays",
+      "intro": "Christmas is the coziest time to read: twinkling lights, a festive throw, hot chocolate and a stack of new books. A Christmas reading nook brings all of that into one corner.\n\nThe ideas below are easy seasonal additions to any reading nook, from a mini tree to a holiday book swap tradition.",
+      "checklist": [
+        "Warm twinkle lights",
+        "A festive throw in red, green or plaid",
+        "Greenery: garland or a mini tree",
+        "A Christmas-scented candle",
+        "A mug for hot chocolate",
+        "A stack of holiday reads"
+      ],
+      "ideas": [
+        {
+          "title": "Add twinkle lights",
+          "text": "Warm twinkle lights around the window or along a shelf are the quickest way to make a nook feel like Christmas.\n\nBattery lights with a timer come on every evening.",
+          "pexels_query": "christmas lights cozy",
+          "picks": [
+            {
+              "name": "Warm twinkle lights",
+              "amazon_query": "fairy lights warm white battery timer"
+            }
+          ]
+        },
+        {
+          "title": "Use a festive throw",
+          "text": "A red and green plaid throw adds Christmas color and warmth.\n\nFleece-lined ones are extra cozy.",
+          "pexels_query": "christmas blanket plaid",
+          "picks": [
+            {
+              "name": "Plaid Christmas throw",
+              "amazon_query": "red plaid christmas throw"
+            }
+          ]
+        },
+        {
+          "title": "Put up a mini tree",
+          "text": "A small tabletop tree beside the chair brings Christmas into the nook.\n\nPrelit trees are easiest.",
+          "pexels_query": "small christmas tree table",
+          "picks": [
+            {
+              "name": "Tabletop Christmas tree",
+              "amazon_query": "tabletop christmas tree with lights"
+            }
+          ]
+        },
+        {
+          "title": "Drape a garland",
+          "text": "A garland over the bookshelf or window adds greenery and festive charm.\n\nPrelit garlands double as lighting.",
+          "pexels_query": "christmas garland shelf",
+          "picks": [
+            {
+              "name": "Prelit garland",
+              "amazon_query": "prelit christmas garland"
+            }
+          ]
+        },
+        {
+          "title": "Light a Christmas candle",
+          "text": "A pine, cinnamon or orange candle fills the nook with Christmas scent.\n\nKeep flames away from greenery and books.",
+          "pexels_query": "christmas candle",
+          "picks": [
+            {
+              "name": "Christmas candle",
+              "amazon_query": "christmas scented candle"
+            }
+          ]
+        },
+        {
+          "title": "Swap in velvet cushions",
+          "text": "Red, green or gold velvet cushions add festive richness.\n\nCovers are easy to store after the holidays.",
+          "pexels_query": "velvet cushions christmas",
+          "picks": [
+            {
+              "name": "Velvet cushion covers",
+              "amazon_query": "velvet throw pillow covers set"
+            }
+          ]
+        },
+        {
+          "title": "Keep hot chocolate ready",
+          "text": "A festive mug and a tin of hot chocolate by the chair make reading a holiday treat.\n\nA mug warmer keeps it hot.",
+          "pexels_query": "hot chocolate christmas",
+          "picks": [
+            {
+              "name": "Christmas mug",
+              "amazon_query": "christmas mug"
+            }
+          ]
+        },
+        {
+          "title": "Stack holiday reads",
+          "text": "Keep a stack of Christmas books by the chair: classics, cozy mysteries, festive romances.\n\nTie the stack with ribbon.",
+          "pexels_query": "christmas books stack",
+          "picks": [
+            {
+              "name": "Christmas book classics",
+              "amazon_query": "christmas classic books"
+            }
+          ]
+        },
+        {
+          "title": "Start a book swap tradition",
+          "text": "In Iceland, giving books on Christmas Eve and reading all night is a tradition. Wrap a book for each person to open early.\n\nKraft paper and twine look lovely.",
+          "pexels_query": "wrapped books christmas",
+          "picks": [
+            {
+              "name": "Kraft wrapping paper",
+              "amazon_query": "kraft wrapping paper"
+            }
+          ]
+        },
+        {
+          "title": "Add stockings or ornaments",
+          "text": "A stocking hung on the shelf or ornaments on a branch in a vase finish the look.\n\nKeep it simple and cozy.",
+          "pexels_query": "christmas ornaments branch",
+          "picks": [
+            {
+              "name": "Christmas ornaments",
+              "amazon_query": "christmas ornaments vintage"
+            }
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "How do you make a Christmas reading nook?",
+          "a": "Add twinkle lights, a festive throw, a garland or mini tree, a Christmas candle and a stack of holiday books."
+        },
+        {
+          "q": "What is the Christmas Eve book tradition?",
+          "a": "Jólabókaflóð, from Iceland: giving books on Christmas Eve and spending the evening reading."
+        },
+        {
+          "q": "How do you make a reading nook festive on a budget?",
+          "a": "Twinkle lights, a garland, one candle and a red throw go a long way."
+        },
+        {
+          "q": "What are good books to read at Christmas?",
+          "a": "Classic Christmas stories, cozy mysteries and festive romances are popular holiday reads."
+        }
+      ],
+      "sizing": "Any existing nook works. A small tabletop tree fits beside most chairs.",
+      "costs": {
+        "Under $100": "Twinkle lights, a garland, a candle and a festive mug.",
+        "$100–$300": "Add a plaid throw, a mini tree and a velvet cushion set.",
+        "$300+": "A red velvet armchair and a full garland with lights."
+      },
+      "meta_desc": "10 Christmas reading nook ideas: twinkle lights, festive throws, greenery, a mini tree and a stack of holiday reads."
     }
   ],
   "pinterest_verify": "d5b015a6ecd556ccd2058fe24edf905f",
