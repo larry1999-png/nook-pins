@@ -316,6 +316,8 @@ footer .brand{margin-bottom:16px}
  .burger:before{content:"";position:absolute;left:11px;right:11px;top:13px;height:2px;background:var(--parchment);box-shadow:0 5px 0 var(--parchment),0 10px 0 var(--parchment)}
  .hero .wrap{padding-top:34px}.hero h1{font-size:38px}.hero p{font-size:17px;line-height:1.6}
 }
+.mistakes{list-style:none;padding:0;margin:0 0 10px}.mistakes li{position:relative;padding:12px 0 12px 34px;border-bottom:1px solid var(--line)}
+.mistakes li:before{content:"\2715";position:absolute;left:4px;top:12px;color:var(--oxblood);font-weight:700}
 /* responsive */
 @media(max-width:1000px){.gbody{grid-template-columns:1fr}.side{display:none}.feature{grid-template-columns:1fr 1fr}.feature .card:first-child{grid-column:span 2;grid-row:auto}.feature .card:first-child .ph{min-height:0;aspect-ratio:16/10}}
 @media(max-width:860px){
@@ -592,6 +594,8 @@ def guide(g, data, photos, tag):
     inline_rel = [x for x in guides if x["board"] == board and x["slug"] != slug] or rel
 
     picks_top = top_picks(g)
+    plan_html = (f'<h2>How to plan your {esc(g["short"].lower())}</h2>' + "".join(f"<p>{esc(t)}</p>" for t in g["plan"])) if g.get("plan") else ""
+    mistakes_html = (f'<h2>Mistakes to avoid</h2><ul class="mistakes">' + "".join(f"<li>{esc(m)}</li>" for m in g["mistakes"]) + "</ul>") if g.get("mistakes") else ""
     hero_pin = f"/pins/{slug}-1.jpg" if img_exists(f"/pins/{slug}-1.jpg") else f"/img/{slug}.jpg"
     jump = "".join(f'<a href="#idea-{i + 1}">{i + 1}. {esc(x["title"])}</a>' for i, x in enumerate(ideas))
     picks_html = "".join(prod_card(p, tag) for p in picks_top)
@@ -658,9 +662,11 @@ def guide(g, data, photos, tag):
 {intro_paras}
 <div class="picks"><h2>Our top picks for this look</h2><p>Short on time? These are the pieces that do the most work.</p><div class="prods rail">{picks_html}</div></div>
 <div class="checklist-wrap"><h3>{esc(g['short'])} essentials</h3><ul class="checklist">{checklist}</ul></div>
+{plan_html}
 {idea_html}
 <h2 id="shop">Shop the whole look</h2><p>Everything from this guide in one place, from the small finishing touches to the statement pieces.</p>{shop}
 {f'<h2>Before you start</h2>{notes}' if notes else ''}
+{mistakes_html}
 {f'<h2>Your questions, answered</h2><div class="faq">{faq}</div>' if faq else ''}
 </article>
 <aside class="side"><div class="box"><h4>The {n} ideas</h4><ol>{toc}</ol>

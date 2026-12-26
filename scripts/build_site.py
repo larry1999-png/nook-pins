@@ -443,6 +443,28 @@ def feeds(data, sched, today, photos):
     print(f"feeds: {released} of {len(sched)} pins released as of {today}")
 
 
+INDEXNOW_KEY = "9f3c2b7a41d84e6c8a5b0d1e7f2c4a96"
+
+
+def indexnow(data, urls):
+    """Tell Bing/Yandex (IndexNow) about every page once a day, only when running in GitHub Actions."""
+    if not os.environ.get("GITHUB_ACTIONS"):
+        return
+    stamp = DOCS / ".indexnow-date"
+    today = date.today().isoformat()
+    if stamp.exists() and stamp.read_text().strip() == today:
+        return
+    try:
+        import requests
+        r = requests.post("https://api.indexnow.org/indexnow", json={"host": data["domain"], "key": INDEXNOW_KEY,
+                          "keyLocation": f"https://{data['domain']}/{INDEXNOW_KEY}.txt",
+                          "urlList": [f"https://{data['domain']}{u}" for u in urls]}, timeout=30)
+        print("indexnow", r.status_code)
+        stamp.write_text(today)
+    except Exception as e:  # never fail the build over this
+        print("indexnow skipped:", e)
+
+
 def main():
     data = json.loads((CONTENT / "guides.json").read_text())
     tag = os.environ.get("AMAZON_TAG") or data["amazon_tag"]
@@ -481,10 +503,12 @@ def main():
     feeds(data, sched, today, photos)
     urls = ["/", "/about/"] + [theme.hub_path(b) for b in theme.HUB_ORDER] + [page_path(g) for g in data["guides"]]
     (DOCS / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
-                                      + "".join(f"<url><loc>https://{data['domain']}{u}</loc></url>" for u in urls) + "</urlset>\n")
+                                      + "".join(f"<url><loc>https://{data['domain']}{u}</loc><lastmod>{today.isoformat()}</lastmod></url>" for u in urls) + "</urlset>\n")
     (DOCS / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: https://{data['domain']}/sitemap.xml\n")
     (DOCS / "CNAME").write_text(data["domain"] + "\n")
     (DOCS / ".nojekyll").write_text("")
+    (DOCS / f"{INDEXNOW_KEY}.txt").write_text(INDEXNOW_KEY + "\n")
+    indexnow(data, urls)
     print(f"built {len(data['guides'])} guides; last pin goes out on {sched[-1]['date']}")
 
 
