@@ -4418,5 +4418,25 @@
       "url": "https://www.pexels.com/photo/a-bookshelf-full-of-experiences-15124879/",
       "credit": "Photo: Tuğba Kobal Yılmaz / Pexels"
     }
+  ],
+  "eclectic": [
+    {
+      "id": 6127016,
+      "photographer": "Rachel Claire",
+      "url": "https://www.pexels.com/photo/a-living-room-with-a-variety-of-home-decor-6127016/",
+      "credit": "Photo: Rachel Claire / Pexels"
+    },
+    {
+      "id": 18325750,
+      "photographer": "Gül Işık",
+      "url": "https://www.pexels.com/photo/vintage-furniture-in-room-18325750/",
+      "credit": "Photo: Gül Işık / Pexels"
+    },
+    {
+      "id": 2332913,
+      "photographer": "Gül Işık",
+      "url": "https://www.pexels.com/photo/a-classic-design-of-living-room-2332913/",
+      "credit": "Photo: Gül Işık / Pexels"
+    }
   ]
 }
