@@ -34,6 +34,7 @@ from PIL import Image
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from pin_design import render  # noqa: E402
+import theme  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 DOCS = ROOT / "docs"
@@ -448,12 +449,17 @@ def main():
     today = date.fromisoformat(os.environ["TODAY"]) if os.environ.get("TODAY") else datetime.now(ZoneInfo("Europe/London")).date()
     photos = ensure_media(data["guides"], data["brand"])
 
-    (DOCS / "style.css").write_text(CSS.strip() + "\n")
-    (DOCS / "index.html").write_text(home(data))
+    (DOCS / "style.css").write_text(theme.CSS.strip() + "\n")
+    (DOCS / "logo-source.svg").write_text(theme.LOGO_SVG_FILE)
+    (DOCS / "index.html").write_text(theme.home(data))
+    for b in theme.HUB_ORDER:
+        hp = DOCS / theme.hub_path(b).strip("/")
+        hp.mkdir(parents=True, exist_ok=True)
+        (hp / "index.html").write_text(theme.hub(data, b))
     for g in data["guides"]:
         p = DOCS / page_path(g).strip("/")
         p.mkdir(parents=True, exist_ok=True)
-        (p / "index.html").write_text(guide_page(g, data, photos, tag))
+        (p / "index.html").write_text(theme.guide(g, data, photos, tag))
         if page_path(g) != f"/guides/{g['slug']}/":
             old = DOCS / "guides" / g["slug"]
             old.mkdir(parents=True, exist_ok=True)
@@ -465,14 +471,14 @@ def main():
          "<h2>How the site is funded</h2><p>Some links are affiliate links, so if you buy through them we may earn a small commission at no extra cost to you. You can read more on our <a href=\"/disclosure/\">disclosure page</a>.</p>"
          "<p>Find new ideas every day on <a href=\"https://www.pinterest.com/thereadingnookedit/\">Pinterest</a>.</p>"),
         ("disclosure", "Affiliate disclosure", f"<p>{esc(data['brand'])} is a participant in the Amazon Services LLC Associates Program, an affiliate advertising program designed to provide a means for sites to earn advertising fees by advertising and linking to Amazon.com. {esc(DISCLOSURE)}</p><p>Some links on this site are affiliate links. If you buy through them we may earn a small commission at no extra cost to you. We only suggest the kinds of products we'd put in our own reading nooks.</p>"),
-        ("privacy", "Privacy", "<p>This site doesn't use accounts, forms or its own tracking cookies. Shops we link to, such as Amazon, use their own cookies to record affiliate referrals; their privacy policies apply once you leave this site. Fonts are loaded from Google Fonts.</p>"),
+        ("privacy", "Privacy", "<p>This site doesn't use accounts, forms or its own tracking cookies. Shops we link to, such as Amazon, use their own cookies to record affiliate referrals; their privacy policies apply once you leave this site.</p>"),
     ]:
         (DOCS / path).mkdir(parents=True, exist_ok=True)
-        (DOCS / path / "index.html").write_text(simple(title, text, data, f"/{path}/"))
+        (DOCS / path / "index.html").write_text(theme.simple(title, text, data, f"/{path}/"))
 
     sched = schedule(data)
     feeds(data, sched, today, photos)
-    urls = ["/", "/about/"] + [page_path(g) for g in data["guides"]]
+    urls = ["/", "/about/"] + [theme.hub_path(b) for b in theme.HUB_ORDER] + [page_path(g) for g in data["guides"]]
     (DOCS / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
                                       + "".join(f"<url><loc>https://{data['domain']}{u}</loc></url>" for u in urls) + "</urlset>\n")
     (DOCS / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: https://{data['domain']}/sitemap.xml\n")

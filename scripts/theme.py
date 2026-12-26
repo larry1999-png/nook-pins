@@ -1,0 +1,535 @@
+"""theme.py - the look of The Reading Nook Edit (dark academia redesign, Dec 2026).
+
+Everything visual lives here: the CSS, the logo, the page shell, the homepage, the
+category hub pages and the guide template. build_site.py handles photos, pins and feeds
+and calls these functions to write the HTML.
+
+Design rules this file follows:
+- The page a visitor lands on looks like the pin they clicked (same photo and title up top).
+- Products sit in clear cards with a button, never only as text links.
+- Every screen offers a next click: related nooks inside the guide, hub pages, a picker.
+"""
+import html
+import json
+import re
+import urllib.parse
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+DOCS = ROOT / "docs"
+DISCLOSURE = "As an Amazon Associate I earn from qualifying purchases."
+
+# Board -> hub page details (short nav label, URL slug, intro line)
+HUBS = {
+    "Reading Nooks by Aesthetic": ("Aesthetics", "aesthetic-reading-nooks",
+                                   "Dark academia, cottagecore, Japandi, boho and more. Pick the mood first and the rest falls into place."),
+    "Small Space Reading Nooks": ("Small spaces", "small-space-reading-nooks",
+                                  "Closets, window seats, the space under the stairs. A proper reading nook needs less room than you think."),
+    "Reading Nooks for Every Reader": ("For readers", "reading-nooks-for-every-reader",
+                                       "Built around what you read: fantasy, romance, mystery, poetry and the classics."),
+    "Seasonal & Outdoor Reading Nooks": ("Seasonal", "seasonal-outdoor-reading-nooks",
+                                         "Rainy days, snow days, sunrooms and sheds. Nooks for every season and the bottom of the garden."),
+    "Kids & Teen Reading Nooks": ("Kids & teens", "kids-teen-reading-nooks",
+                                  "Reading corners children actually want to sit in, from toddlers to teens."),
+}
+HUB_ORDER = ["Reading Nooks by Aesthetic", "Small Space Reading Nooks", "Reading Nooks for Every Reader",
+             "Seasonal & Outdoor Reading Nooks", "Kids & Teen Reading Nooks"]
+DEFAULT_FEATURED = ["fantasy", "cottagecore", "rainy-day", "closet", "toddler"]
+
+
+def esc(s):
+    return html.escape(str(s), quote=True)
+
+
+def hub_path(board):
+    return f"/nooks/{HUBS[board][1]}/"
+
+
+def page_path(g):
+    return g.get("path") or f"/guides/{g['slug']}/"
+
+
+def amazon(q, tag):
+    return "https://www.amazon.com/s?" + urllib.parse.urlencode({"k": q, "tag": tag})
+
+
+def product_url(p, tag):
+    """A chosen product (asin) links straight to its page; otherwise fall back to a search."""
+    if p.get("asin"):
+        return f"https://www.amazon.com/dp/{p['asin']}?" + urllib.parse.urlencode({"tag": tag})
+    return amazon(p["amazon_query"], tag)
+
+
+def buy_attrs():
+    return 'target="_blank" rel="sponsored nofollow noopener"'
+
+
+# ---------------------------------------------------------------- logo
+
+def emblem(size=44):
+    return f"""<svg class="emblem" width="{size}" height="{size}" viewBox="0 0 100 100" aria-hidden="true">
+<circle cx="50" cy="50" r="49" fill="#1d2b24"/><circle cx="50" cy="50" r="44" fill="none" stroke="#c4a46b" stroke-width="1.6"/>
+<circle cx="50" cy="50" r="40.5" fill="none" stroke="#c4a46b" stroke-width=".7" opacity=".7"/>
+<path d="M31 72V44a19 19 0 0 1 38 0v28" fill="none" stroke="#c4a46b" stroke-width="2.4"/>
+<path d="M35.5 72V45.5a14.5 14.5 0 0 1 29 0V72z" fill="#f3ead8"/>
+<text x="50" y="66" text-anchor="middle" font-family="Playfair Display,Georgia,serif" font-weight="700" font-size="25" fill="#6b2230">N</text>
+<path d="M27 72.5h46" stroke="#c4a46b" stroke-width="2.4" stroke-linecap="round"/></svg>"""
+
+
+LOGO_SVG_FILE = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+<circle cx="50" cy="50" r="49" fill="#1d2b24"/><circle cx="50" cy="50" r="44" fill="none" stroke="#c4a46b" stroke-width="1.6"/>
+<circle cx="50" cy="50" r="40.5" fill="none" stroke="#c4a46b" stroke-width=".7" opacity=".7"/>
+<path d="M31 72V44a19 19 0 0 1 38 0v28" fill="none" stroke="#c4a46b" stroke-width="2.4"/>
+<path d="M35.5 72V45.5a14.5 14.5 0 0 1 29 0V72z" fill="#f3ead8"/>
+<text x="50" y="66" text-anchor="middle" font-family="Georgia,serif" font-weight="700" font-size="25" fill="#6b2230">N</text>
+<path d="M27 72.5h46" stroke="#c4a46b" stroke-width="2.4" stroke-linecap="round"/></svg>
+"""
+
+# ---------------------------------------------------------------- CSS
+
+CSS = r"""
+@font-face{font-family:'Playfair Display';font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/playfair-display-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Playfair Display';font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/playfair-display-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Playfair Display';font-style:italic;font-weight:500;font-display:swap;src:url(/fonts/playfair-display-latin-500-italic.woff2) format('woff2')}
+@font-face{font-family:'Source Serif 4';font-style:normal;font-weight:200 900;font-display:swap;src:url(/fonts/source-serif-4-latin-wght-normal.woff2) format('woff2')}
+@font-face{font-family:'Source Serif 4';font-style:italic;font-weight:200 900;font-display:swap;src:url(/fonts/source-serif-4-latin-wght-italic.woff2) format('woff2')}
+:root{
+ --forest:#1d2b24;--forest-2:#26382f;--forest-3:#31473b;--oxblood:#6b2230;--oxblood-2:#82303f;
+ --brass:#b8955a;--brass-2:#d6bd8c;--parchment:#f5efe2;--paper:#fbf8f1;--ink:#241e19;--muted:#6c6258;--line:#e2d6bf;
+ --serif:'Playfair Display',Georgia,serif;--text:'Source Serif 4',Georgia,serif;
+ --shadow:0 1px 2px rgba(36,30,25,.06),0 8px 24px rgba(36,30,25,.08);
+}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--parchment);color:var(--ink);font:18.5px/1.7 var(--text);-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}a{color:var(--oxblood)}a:hover{color:var(--oxblood-2)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}.narrow{max-width:760px;margin:0 auto}
+.eyebrow{font:600 12.5px/1 var(--text);letter-spacing:.2em;text-transform:uppercase;color:var(--brass)}
+h1,h2,h3,h4{font-family:var(--serif);color:var(--ink);line-height:1.15;margin:0}
+h1{font-size:clamp(34px,5vw,56px);font-weight:700}h2{font-size:clamp(27px,3.2vw,36px);font-weight:700}h3{font-size:22px;font-weight:600}
+.rule{display:flex;align-items:center;gap:14px;color:var(--brass);margin:0 0 10px}.rule:before,.rule:after{content:"";height:1px;background:var(--brass);opacity:.5;flex:1}
+.rule.left:before{display:none}.rule.left:after{max-width:60px}
+/* header */
+.top{background:var(--forest);color:var(--parchment);position:sticky;top:0;z-index:50;border-bottom:1px solid #0e1612}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:70px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--parchment)}
+.brand b{font:700 21px/1 var(--serif);letter-spacing:.01em;display:block}.brand small{font:500 10.5px/1 var(--text);letter-spacing:.28em;text-transform:uppercase;color:var(--brass-2);display:block;margin-top:5px}
+.menu{display:flex;gap:26px}.menu a{color:#e9dfca;text-decoration:none;font-size:15.5px;letter-spacing:.02em;padding:6px 0;border-bottom:1px solid transparent}
+.menu a:hover{color:#fff;border-color:var(--brass)}
+.burger{display:none}
+.progress{position:fixed;top:0;left:0;height:3px;background:linear-gradient(90deg,var(--brass),var(--brass-2));width:0;z-index:60}
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:8px;font:600 15px/1 var(--text);letter-spacing:.03em;text-decoration:none;padding:15px 24px;border-radius:3px;transition:.15s;cursor:pointer;border:1px solid transparent}
+.btn-brass{background:var(--brass);color:#1b140c}.btn-brass:hover{background:var(--brass-2);color:#1b140c}
+.btn-ghost{border-color:rgba(245,239,226,.55);color:var(--parchment)}.btn-ghost:hover{background:rgba(245,239,226,.1);color:#fff}
+.btn-ox{background:var(--oxblood);color:#fff}.btn-ox:hover{background:var(--oxblood-2);color:#fff}
+.arrow:after{content:"\2192";transition:transform .15s}.btn:hover .arrow:after,.arrow:hover:after{transform:translateX(3px)}
+/* home hero */
+.hero{position:relative;min-height:min(86vh,720px);display:flex;align-items:flex-end;color:var(--parchment);overflow:hidden;background:var(--forest)}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.62}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,27,22,.35) 0%,rgba(18,27,22,.15) 40%,rgba(18,27,22,.92) 100%)}
+.hero .wrap{position:relative;z-index:2;padding-bottom:72px;width:100%}
+.hero h1{color:#fff;max-width:760px;margin:16px 0 18px}.hero p{max-width:600px;font-size:20px;color:#eadfc8;margin:0 0 30px}
+.hero .ctas{display:flex;gap:14px;flex-wrap:wrap}
+.stats{background:var(--forest-2);color:#e9dfca;border-top:1px solid rgba(184,149,90,.35)}
+.stats .wrap{display:flex;justify-content:center;gap:56px;padding:20px 24px;flex-wrap:wrap;font-size:15.5px}
+.stats b{font:700 26px/1 var(--serif);color:var(--brass-2);margin-right:8px;vertical-align:-3px}
+/* sections */
+.sec{padding:84px 0}.sec.alt{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.sec-head{text-align:center;max-width:680px;margin:0 auto 40px}.sec-head p{color:var(--muted);margin:12px 0 0}
+.sec-head.left{text-align:left;margin:0 0 30px;max-width:none;display:flex;justify-content:space-between;align-items:flex-end;gap:20px}
+.see{font-size:15.5px;font-weight:600;text-decoration:none;white-space:nowrap}
+/* picker */
+.tabs{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:0 0 34px}
+.tab{font:600 15px/1 var(--text);background:transparent;border:1px solid var(--line);color:var(--ink);padding:12px 20px;border-radius:40px;cursor:pointer;transition:.15s}
+.tab:hover{border-color:var(--brass)}.tab[aria-selected=true]{background:var(--forest);border-color:var(--forest);color:var(--parchment)}
+.panel{display:grid;grid-template-columns:repeat(auto-fill,minmax(145px,1fr));gap:14px}.js .panel[hidden]{display:none}
+.tile{position:relative;aspect-ratio:3/4;border-radius:6px;overflow:hidden;text-decoration:none;color:#fff;background:var(--forest)}
+.tile img{width:100%;height:100%;object-fit:cover;transition:transform .5s}.tile:hover img{transform:scale(1.05)}
+.tile:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(18,27,22,.88))}
+.tile span{position:absolute;left:14px;right:14px;bottom:13px;z-index:2;font:600 17px/1.2 var(--serif)}
+/* cards */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:26px}
+.card{display:flex;flex-direction:column;text-decoration:none;color:var(--ink);background:var(--paper);border-radius:6px;overflow:hidden;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-3px);box-shadow:0 2px 4px rgba(36,30,25,.08),0 16px 34px rgba(36,30,25,.13);color:var(--ink)}
+.card .ph{aspect-ratio:4/5;overflow:hidden;background:var(--forest)}.card .ph img{width:100%;height:100%;object-fit:cover;transition:transform .5s}.card:hover .ph img{transform:scale(1.04)}
+.card .tx{padding:16px 18px 20px}.card small{font:600 11.5px/1 var(--text);letter-spacing:.18em;text-transform:uppercase;color:var(--brass)}
+.card strong{display:block;font:600 20px/1.25 var(--serif);margin:8px 0 8px}.card em{font-style:normal;color:var(--muted);font-size:15px}
+.feature{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:24px}.feature .card .ph{aspect-ratio:4/3}
+.feature .card:first-child{grid-row:span 2}.feature .card:first-child .ph{aspect-ratio:auto;flex:1;min-height:420px}
+.feature .card:first-child strong{font-size:28px}
+/* quote band */
+.band{background:var(--oxblood);color:#f4e8dc;text-align:center;padding:76px 24px}
+.band q{display:block;font:italic 500 clamp(24px,3vw,34px)/1.35 var(--serif);max-width:820px;margin:14px auto 18px;quotes:none}
+.band p{margin:0;color:#e6cbbf;font-size:16px}
+/* hub hero */
+.hubhero{background:var(--forest);color:var(--parchment);padding:64px 0 56px;border-bottom:1px solid rgba(184,149,90,.35)}
+.hubhero h1{color:#fff;margin:14px 0 12px}.hubhero p{color:#dcd0b8;max-width:640px;margin:0;font-size:19.5px}
+.crumbs{font-size:14.5px;color:var(--muted);margin:0 0 18px}.crumbs a{color:inherit;text-decoration:none}.crumbs a:hover{color:var(--oxblood)}
+.hubhero .crumbs{color:#b9ad95}
+/* guide hero */
+.ghero{background:var(--forest);color:var(--parchment)}
+.ghero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;padding-top:48px;padding-bottom:56px}
+.ghero h1{color:#fff;font-size:clamp(32px,4.2vw,50px);margin:14px 0 20px}.ghero .lead{font-size:20px;color:#e3d7bf;margin:0 0 24px;font-style:italic}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 28px}.chip{font-size:14px;border:1px solid rgba(214,189,140,.45);color:var(--brass-2);padding:7px 13px;border-radius:40px}
+.ghero figure{margin:0}.frame{position:relative}.frame img{position:relative;z-index:1;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:4px;box-shadow:0 20px 50px rgba(0,0,0,.35)}
+.frame:before{content:"";position:absolute;inset:14px -14px -14px 14px;border:1px solid var(--brass);border-radius:4px;opacity:.6}
+.ghero figcaption,.credit{font-size:12.5px;color:#a99c84;margin-top:10px}.credit{color:var(--muted)}
+.ghero .crumbs{color:#b9ad95}
+.disc{font-size:14px;color:var(--muted);border-bottom:1px solid var(--line);padding:14px 0;margin:0}
+/* guide body */
+.gbody{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:60px;padding-top:46px}
+.gmain>p{margin:0 0 20px}.gmain h2{margin:58px 0 18px}
+.side{position:sticky;top:96px;align-self:start}
+.side .box{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:20px 22px}
+.side h4{font-size:18px;margin:0 0 10px}.side ol{margin:0;padding-left:20px;font-size:15px;line-height:1.55}.side li{margin:6px 0}
+.side li a{color:var(--ink);text-decoration:none}.side li a:hover{color:var(--oxblood)}
+.side .btn{width:100%;justify-content:center;margin-top:16px}
+/* product cards */
+.picks{background:var(--paper);border:1px solid var(--line);border-top:3px solid var(--brass);border-radius:6px;padding:26px 26px 28px;margin:34px 0}
+.picks h2{margin:0 0 4px!important;font-size:27px}.picks>p{color:var(--muted);margin:0 0 20px;font-size:16px}
+.prods{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+.prod{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:6px;padding:18px}
+.prod h4{font-size:18.5px;margin:10px 0 6px;font-weight:600}.prod p{font-size:15.5px;color:var(--muted);margin:0 0 16px;line-height:1.5;flex:1}
+.tier{align-self:flex-start;font:600 11px/1 var(--text);letter-spacing:.15em;text-transform:uppercase;padding:6px 9px;border-radius:3px;background:#efe6d3;color:#7a5b2c}
+.tier.mid{background:#e3ebe5;color:var(--forest-3)}.tier.splurge{background:#f1e1e2;color:var(--oxblood)}
+.buy{display:flex;justify-content:center;align-items:center;gap:8px;background:var(--forest);color:var(--parchment);text-decoration:none;font:600 14.5px/1 var(--text);padding:13px 14px;border-radius:3px;transition:.15s}
+.buy:hover{background:var(--oxblood);color:#fff}
+.checklist{display:grid;grid-template-columns:1fr 1fr;gap:10px 26px;list-style:none;padding:24px 26px;margin:28px 0;background:var(--forest);color:#e9dfca;border-radius:6px}
+.checklist li{position:relative;padding-left:28px;font-size:16.5px;line-height:1.5}.checklist li:before{content:"\2713";position:absolute;left:0;color:var(--brass-2);font-weight:700}
+.checklist-wrap h3{font-size:15px;font-family:var(--text);letter-spacing:.18em;text-transform:uppercase;color:var(--brass);margin:36px 0 -14px}
+/* ideas */
+.idea{margin:64px 0 0}.idea-h{display:flex;gap:18px;align-items:baseline;margin:0 0 18px}
+.idea-n{font:700 52px/1 var(--serif);color:var(--brass);min-width:56px}.idea-h h2{margin:0!important;font-size:30px}
+.idea figure{margin:0 0 18px}.idea figure img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:5px}
+.idea p{margin:0 0 18px}
+.getlook{display:flex;flex-wrap:wrap;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);border-left:3px solid var(--brass);border-radius:5px;padding:14px 16px}
+.getlook span{font:600 12.5px/1 var(--text);letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-right:4px}
+.getlook a{display:inline-flex;align-items:center;gap:7px;text-decoration:none;color:var(--forest);font-weight:600;font-size:16px;border:1px solid var(--line);border-radius:40px;padding:8px 14px;background:var(--paper)}
+.getlook a:hover{border-color:var(--oxblood);color:var(--oxblood)}
+.also{display:flex;gap:18px;align-items:center;margin:54px 0 0;text-decoration:none;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:6px;overflow:hidden;transition:.2s}
+.also:hover{box-shadow:var(--shadow);color:var(--ink)}.also img{width:140px;height:140px;object-fit:cover;flex:none}
+.also div{padding:12px 18px 12px 0}.also small{font:600 11.5px/1 var(--text);letter-spacing:.18em;text-transform:uppercase;color:var(--brass)}
+.also strong{display:block;font:600 21px/1.25 var(--serif);margin:7px 0 4px}.also em{font-style:normal;color:var(--oxblood);font-weight:600;font-size:15px}
+.note{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:22px 24px;margin:0 0 18px}
+.note b{display:block;font:600 13px/1 var(--text);letter-spacing:.16em;text-transform:uppercase;color:var(--brass);margin:0 0 10px}.note p{margin:0}
+.costs{list-style:none;margin:0;padding:0}.costs li{padding:9px 0;border-top:1px solid var(--line)}.costs li:first-child{border-top:0;padding-top:0}
+.costs li{display:flex;gap:16px}.costs span{flex:none;width:120px;font-weight:600;color:var(--forest)}
+.faq details{border-bottom:1px solid var(--line);padding:18px 0}.faq summary{font:600 19px/1.35 var(--serif);cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:20px}
+.faq summary::-webkit-details-marker{display:none}.faq summary:after{content:"+";color:var(--brass);font-size:26px;line-height:1}.faq details[open] summary:after{content:"\2212"}
+.faq p{margin:12px 0 0;color:var(--muted)}
+.tierhead{font:600 13px/1 var(--text);letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin:34px 0 12px!important}.getlook.extras{border-left-width:1px}
+.next{background:var(--forest);color:var(--parchment);padding:70px 0;margin-top:80px}
+.next h2{color:#fff}.next .sec-head p{color:#cfc3aa}.next .card{background:var(--forest-2);color:var(--parchment)}.next .card strong{color:#fff}.next .card em{color:#cfc3aa}
+/* sticky shop bar (mobile) */
+.shopbar{position:fixed;left:0;right:0;bottom:0;z-index:40;background:rgba(29,43,36,.96);backdrop-filter:blur(8px);padding:12px 16px;display:none;transform:translateY(110%);transition:transform .25s}
+.shopbar.on{transform:none}.shopbar a{display:flex;justify-content:center;width:100%}
+/* footer */
+footer{background:#141e19;color:#bdb19a;padding:64px 0 34px;font-size:15.5px}
+footer .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px}footer h4{color:var(--brass-2);font:600 13px/1 var(--text);letter-spacing:.2em;text-transform:uppercase;margin:6px 0 16px}
+footer a{color:#e2d7c0;text-decoration:none}footer a:hover{color:#fff}footer ul{list-style:none;padding:0;margin:0}footer li{margin:0 0 9px}
+footer .fine{border-top:1px solid #26352d;margin-top:44px;padding-top:22px;font-size:13.5px;color:#8f846f}
+footer .brand{margin-bottom:16px}
+/* simple pages */
+.prose{padding:56px 0 20px}.prose h1{font-size:44px;margin:0 0 24px}.prose h2{margin:36px 0 12px}
+/* responsive */
+@media(max-width:1000px){.gbody{grid-template-columns:1fr}.side{display:none}.feature{grid-template-columns:1fr 1fr}.feature .card:first-child{grid-column:span 2;grid-row:auto}.feature .card:first-child .ph{min-height:0;aspect-ratio:16/10}}
+@media(max-width:860px){
+ .menu{display:none;position:absolute;top:70px;left:0;right:0;background:var(--forest);flex-direction:column;gap:0;padding:6px 24px 18px;border-bottom:1px solid #0e1612}
+ .menu.open{display:flex}.menu a{padding:13px 0;border-bottom:1px solid var(--forest-3)}
+ .burger{display:block;background:none;border:1px solid var(--forest-3);color:var(--parchment);font:600 14px/1 var(--text);padding:10px 14px;border-radius:3px;cursor:pointer}
+ .ghero .wrap{grid-template-columns:1fr;gap:30px;padding-top:28px}.ghero figure{order:-1;max-width:460px}.frame:before{display:none}.frame img{aspect-ratio:4/3;max-height:46vh}
+ .shopbar{display:block}footer .cols{grid-template-columns:1fr}.stats .wrap{gap:22px}
+}
+@media(max-width:600px){
+ body{font-size:18px}.wrap{padding:0 18px}.sec{padding:58px 0}.hero .wrap{padding-bottom:48px}.hero p{font-size:18px}
+ .feature{grid-template-columns:1fr}.feature .card:first-child{grid-column:auto}.checklist{grid-template-columns:1fr}
+ .panel{grid-template-columns:repeat(2,1fr);gap:12px}.idea-n{font-size:40px;min-width:42px}.idea-h h2{font-size:25px}
+ .also img{width:104px;height:120px}.also strong{font-size:18px}.brand b{font-size:18px}.brand small{display:none}
+ .picks{padding:20px 18px}.tabs{justify-content:flex-start;flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px;margin-left:-18px;margin-right:-18px;padding-left:18px}
+ .tab{white-space:nowrap}
+}
+"""
+
+JS = """<script>
+document.documentElement.classList.add('js');
+(function(){var b=document.querySelector('.burger'),m=document.querySelector('.menu');if(b)b.onclick=function(){m.classList.toggle('open');b.setAttribute('aria-expanded',m.classList.contains('open'))};
+document.querySelectorAll('[data-tabs]').forEach(function(w){var t=w.querySelectorAll('.tab'),p=w.querySelectorAll('.panel');t.forEach(function(x,i){x.onclick=function(){t.forEach(function(y,j){y.setAttribute('aria-selected',i==j);p[j].hidden=i!=j})}})});
+var pr=document.querySelector('.progress');if(pr)addEventListener('scroll',function(){var h=document.documentElement;pr.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'},{passive:true});
+var bar=document.querySelector('.shopbar'),hero=document.querySelector('.ghero'),shop=document.getElementById('shop');
+if(bar&&hero&&'IntersectionObserver'in window){var past=false,atShop=false,u=function(){bar.classList.toggle('on',past&&!atShop)};
+new IntersectionObserver(function(e){past=!e[0].isIntersecting;u()}).observe(hero);if(shop)new IntersectionObserver(function(e){atShop=e[0].isIntersecting;u()}).observe(shop)}})();
+</script>"""
+
+FONTS = ('<link rel="preload" href="/fonts/playfair-display-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>'
+         '<link rel="preload" href="/fonts/source-serif-4-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>')
+
+
+# ---------------------------------------------------------------- shell
+
+def nav_links():
+    return "".join(f'<a href="{hub_path(b)}">{esc(HUBS[b][0])}</a>' for b in HUB_ORDER)
+
+
+def page(title, desc, body, data, path, image=None, ld=None, og_type="website", progress=False):
+    domain = data["domain"]
+    url = f"https://{domain}{path}"
+    verify = data.get("pinterest_verify", "")
+    meta_verify = f'<meta name="p:domain_verify" content="{esc(verify)}">' if verify else ""
+    og_img = f'<meta property="og:image" content="https://{domain}{image}">' if image else ""
+    lds = "".join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in (ld or []))
+    hubs_col = "".join(f'<li><a href="{hub_path(b)}">{esc(b)}</a></li>' for b in HUB_ORDER)
+    return f"""<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{esc(title)}</title><meta name="description" content="{esc(desc)}">
+<link rel="canonical" href="{url}">{meta_verify}<meta name="theme-color" content="#1d2b24">
+<meta property="og:type" content="{og_type}"><meta property="og:title" content="{esc(title)}">
+<meta property="og:description" content="{esc(desc)}"><meta property="og:url" content="{url}">{og_img}
+<meta property="og:site_name" content="{esc(data['brand'])}"><meta name="twitter:card" content="summary_large_image">
+{FONTS}
+<link rel="icon" type="image/png" sizes="48x48" href="/favicon.png"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css?v=2">{lds}</head><body>
+{'<div class="progress"></div>' if progress else ''}
+<header class="top"><div class="wrap"><a class="brand" href="/">{emblem()}<span><b>{esc(data['brand'])}</b><small>Cozy reading nook ideas</small></span></a>
+<button class="burger" aria-expanded="false" aria-label="Menu">Menu</button><nav class="menu">{nav_links()}</nav></div></header>
+<main>{body}</main>
+<footer><div class="wrap"><div class="cols">
+<div><a class="brand" href="/">{emblem(40)}<span><b>{esc(data['brand'])}</b></span></a>
+<p>Reading nook ideas for every reader and every space, from closet hideaways to dark academia libraries. New ideas every day on <a href="https://www.pinterest.com/thereadingnookedit/">Pinterest</a>.</p></div>
+<div><h4>Explore</h4><ul>{hubs_col}</ul></div>
+<div><h4>The Edit</h4><ul><li><a href="/about/">About</a></li><li><a href="/disclosure/">Affiliate disclosure</a></li><li><a href="/privacy/">Privacy</a></li><li><a href="https://www.pinterest.com/thereadingnookedit/">Pinterest</a></li></ul></div>
+</div><p class="fine">{esc(DISCLOSURE)} Photos from photographers on <a href="https://www.pexels.com">Pexels</a>, credited on each page. &copy; {esc(data['brand'])}.</p></div></footer>
+{JS}
+<script async defer src="https://assets.pinterest.com/js/pinit.js" data-pin-hover="true" data-pin-tall="true"></script>
+</body></html>
+"""
+
+
+# ---------------------------------------------------------------- shared pieces
+
+def img_exists(rel):
+    return (DOCS / rel.lstrip("/")).exists()
+
+
+def card(g, blurb=True):
+    n = len(g.get("ideas") or [])
+    meta = f"<em>{n} ideas to copy</em>" if blurb and n else ""
+    return (f'<a class="card" href="{page_path(g)}"><div class="ph"><img src="/img/{g["slug"]}.jpg" alt="{esc(g["short"])}" loading="lazy"></div>'
+            f'<div class="tx"><small>{esc(g["kicker"])}</small><strong>{esc(g["title"])}</strong>{meta}</div></a>')
+
+
+def tile(g):
+    return (f'<a class="tile" href="{page_path(g)}"><img src="/img/{g["slug"]}.jpg" alt="" loading="lazy">'
+            f'<span>{esc(g["short"])}</span></a>')
+
+
+def tier_class(t):
+    t = (t or "").lower()
+    return "splurge" if "splurge" in t else "mid" if "mid" in t else ""
+
+
+def prod_card(p, tag):
+    tier = p.get("tier") or ""
+    badge = f'<span class="tier {tier_class(tier)}">{esc(tier)} pick</span>' if tier else '<span class="tier">Our pick</span>'
+    why = f'<p>{esc(p["why"])}</p>' if p.get("why") else "<p></p>"
+    label = "View on Amazon" if p.get("asin") else "See options on Amazon"
+    return (f'<div class="prod">{badge}<h4>{esc(p["name"])}</h4>{why}'
+            f'<a class="buy" href="{esc(product_url(p, tag))}" {buy_attrs()}>{label} <span class="arrow"></span></a></div>')
+
+
+def top_picks(g):
+    """Up to three picks for the box near the top: one per tier where tiers exist."""
+    picks = g.get("picks") or []
+    if any(p.get("tier") for p in picks):
+        out, seen = [], set()
+        for p in picks:
+            if p.get("tier") not in seen:
+                out.append(p)
+                seen.add(p.get("tier"))
+        return out[:3]
+    return picks[:3]
+
+
+def related(g, guides, n=3):
+    same = [x for x in guides if x["board"] == g["board"] and x["slug"] != g["slug"]]
+    other = [x for x in guides if x["board"] != g["board"]]
+    i = guides.index(g)
+    pool = same[:n - 1] + [other[i % len(other)]] if other else same[:n]
+    return pool[:n]
+
+
+# ---------------------------------------------------------------- homepage
+
+def home(data):
+    guides = data["guides"]
+    by = {g["slug"]: g for g in guides}
+    featured = [by[s] for s in data.get("featured", DEFAULT_FEATURED) if s in by][:5]
+    hero_g = by.get(data.get("hero", "dark-academia"), guides[0])
+    n_ideas = sum(len(g.get("ideas") or []) for g in guides)
+
+    tabs = "".join(f'<button class="tab" role="tab" aria-selected="{"true" if i == 0 else "false"}">{esc(HUBS[b][0])}</button>'
+                   for i, b in enumerate(HUB_ORDER))
+    panels = "".join(f'<div class="panel" role="tabpanel"{"" if i == 0 else " hidden"}>{"".join(tile(g) for g in guides if g["board"] == b)}</div>'
+                     for i, b in enumerate(HUB_ORDER))
+    sections = ""
+    for i, b in enumerate(HUB_ORDER):
+        items = [g for g in guides if g["board"] == b]
+        sections += f"""<section class="sec{' alt' if i % 2 == 0 else ''}"><div class="wrap">
+<div class="sec-head left"><div><p class="rule left eyebrow">{esc(HUBS[b][0])}</p><h2>{esc(b)}</h2></div>
+<a class="see arrow" href="{hub_path(b)}">See all {len(items)} </a></div>
+<div class="grid">{''.join(card(g) for g in items[:4])}</div></div></section>"""
+
+    body = f"""
+<section class="hero"><img src="/img/{hero_g['slug']}.jpg" alt="A cozy reading nook" fetchpriority="high"><div class="wrap">
+<p class="eyebrow">The Reading Nook Edit</p>
+<h1>Find the reading nook you'll never want to leave</h1>
+<p>Dark academia corners, closet hideaways, window seats and reading tents. Every guide gives you the ideas to copy and the pieces that make them work.</p>
+<div class="ctas"><a class="btn btn-brass" href="#find">Find your nook <span class="arrow"></span></a><a class="btn btn-ghost" href="#loved">Most-loved ideas</a></div>
+</div></section>
+<div class="stats"><div class="wrap"><span><b>{len(guides)}</b>nook guides</span><span><b>{n_ideas}+</b>ideas to copy</span><span><b>&#10003;</b>renter-friendly picks</span></div></div>
+
+<section class="sec" id="find"><div class="wrap" data-tabs>
+<div class="sec-head"><p class="rule eyebrow">Start here</p><h2>What kind of nook are you dreaming of?</h2><p>Pick a starting point. Every tile opens a full guide.</p></div>
+<div class="tabs" role="tablist">{tabs}</div>{panels}
+</div></section>
+
+<section class="sec alt" id="loved"><div class="wrap">
+<div class="sec-head"><p class="rule eyebrow">Most loved</p><h2>The nooks readers are saving right now</h2></div>
+<div class="feature">{''.join(card(g) for g in featured)}</div></div></section>
+
+<section class="band"><p class="eyebrow" style="color:#e6c7a0">Why we do this</p>
+<q>Every reader deserves one corner of the house that's just for them: a good light, a soft seat and nowhere else to be.</q>
+<p>Ideas that work in real homes, rented flats and small budgets included.</p></section>
+{sections}"""
+    ld = [{"@context": "https://schema.org", "@type": "WebSite", "name": data["brand"], "url": f"https://{data['domain']}/"}]
+    return page(f"{data['brand']} | Cozy Reading Nook Ideas for Every Space",
+                "Cozy reading nook ideas for every reader and every space: dark academia, closet nooks, window seats, kids' reading corners and more, with the pieces to get each look.",
+                body, data, "/", f"/img/{hero_g['slug']}.jpg", ld)
+
+
+# ---------------------------------------------------------------- hub pages
+
+def hub(data, board):
+    label, slug, intro = HUBS[board]
+    items = [g for g in data["guides"] if g["board"] == board]
+    others = "".join(f'<a class="tab" href="{hub_path(b)}">{esc(HUBS[b][0])}</a>' for b in HUB_ORDER if b != board)
+    body = f"""<section class="hubhero"><div class="wrap"><p class="crumbs"><a href="/">Home</a> &rsaquo; {esc(label)}</p>
+<p class="eyebrow">{len(items)} guides</p><h1>{esc(board)}</h1><p>{esc(intro)}</p></div></section>
+<section class="sec"><div class="wrap"><div class="grid">{''.join(card(g) for g in items)}</div></div></section>
+<section class="sec alt"><div class="wrap"><div class="sec-head"><p class="rule eyebrow">Keep exploring</p><h2>More ways to find your nook</h2></div>
+<div class="tabs">{others}</div></div></section>"""
+    path = hub_path(board)
+    ld = [{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Home", "item": f"https://{data['domain']}/"},
+        {"@type": "ListItem", "position": 2, "name": board, "item": f"https://{data['domain']}{path}"}]}]
+    return page(f"{board} | {data['brand']}", f"{board}: {intro}", body, data, path, f"/img/{items[0]['slug']}.jpg", ld)
+
+
+# ---------------------------------------------------------------- guide page
+
+def guide(g, data, photos, tag):
+    guides = data["guides"]
+    slug = g["slug"]
+    path = page_path(g)
+    board = g["board"]
+    meta = photos.get(f"{slug}:ideas", [])
+    hero_credit = (photos.get(slug) or [{}])[0].get("credit", "")
+    ideas = g.get("ideas") or []
+    rel = related(g, guides, 4)
+    inline_rel = [x for x in guides if x["board"] == board and x["slug"] != slug] or rel
+
+    picks_top = top_picks(g)
+    picks_html = "".join(prod_card(p, tag) for p in picks_top)
+    checklist = "".join(f"<li>{esc(c)}</li>" for c in g.get("checklist", []))
+    toc = "".join(f'<li><a href="#idea-{i + 1}">{esc(x["title"])}</a></li>' for i, x in enumerate(ideas))
+
+    idea_html = ""
+    for i, x in enumerate(ideas):
+        rel_img = f"/img/{slug}/idea-{i + 1}.jpg"
+        credit = meta[i]["credit"] if i < len(meta) and meta[i] else ""
+        fig = (f'<figure><img src="{rel_img}" alt="{esc(x["title"])} - {esc(g["short"].lower())} idea" loading="lazy">'
+               f'<figcaption class="credit">{esc(credit)}</figcaption></figure>') if img_exists(rel_img) else ""
+        paras = "".join(f"<p>{esc(t)}</p>" for t in re.split(r"\n\s*\n", x["text"]) if t.strip())
+        looks = "".join(f'<a href="{esc(product_url(p, tag))}" {buy_attrs()}>{esc(p["name"])} <span class="arrow"></span></a>' for p in x.get("picks", []))
+        look = f'<div class="getlook"><span>Get the look</span>{looks}</div>' if looks else ""
+        idea_html += (f'<section class="idea" id="idea-{i + 1}"><div class="idea-h"><span class="idea-n">{i + 1:02d}</span><h2>{esc(x["title"])}</h2></div>'
+                      f'{fig}{paras}{look}</section>')
+        if i in (2, 6) and inline_rel:
+            r = inline_rel[(0 if i == 2 else 1) % len(inline_rel)]
+            idea_html += (f'<a class="also" href="{page_path(r)}"><img src="/img/{r["slug"]}.jpg" alt="" loading="lazy">'
+                          f'<div><small>You might also love</small><strong>{esc(r["title"])}</strong><em class="arrow">See the ideas </em></div></a>')
+
+    # shop the look
+    all_picks = list(g.get("picks") or [])
+    names = {p["name"].lower() for p in all_picks}
+    for x in ideas:
+        for p in x.get("picks", []):
+            if p["name"].lower() not in names:
+                all_picks.append(p)
+                names.add(p["name"].lower())
+    tiered = [p for p in all_picks if p.get("tier")]
+    extras = [p for p in all_picks if not p.get("tier")]
+    groups = {}
+    for p in tiered:
+        groups.setdefault(p["tier"], []).append(p)
+    shop = "".join(f'<p class="tierhead">{esc(t)}</p><div class="prods">{"".join(prod_card(p, tag) for p in ps)}</div>' for t, ps in groups.items())
+    if extras:
+        links = "".join(f'<a href="{esc(product_url(p, tag))}" {buy_attrs()}>{esc(p["name"])} <span class="arrow"></span></a>' for p in extras)
+        shop += f'<p class="tierhead">Everything else from the ideas</p><div class="getlook extras">{links}</div>'
+
+    notes = ""
+    if g.get("sizing"):
+        notes += f'<div class="note"><b>How much space you need</b><p>{esc(g["sizing"])}</p></div>'
+    if g.get("costs"):
+        rows = "".join(f"<li><span>{esc(k)}</span>{esc(v)}</li>" for k, v in g["costs"].items())
+        notes += f'<div class="note"><b>What it costs</b><ul class="costs">{rows}</ul></div>'
+    if g.get("tip"):
+        notes += f'<div class="note"><b>Styling tip</b><p>{esc(g["tip"])}</p></div>'
+    faq = "".join(f'<details><summary>{esc(f["q"])}</summary><p>{esc(f["a"])}</p></details>' for f in g.get("faq", []))
+    intro_paras = "".join(f"<p>{esc(t)}</p>" for t in re.split(r"\n\s*\n", g.get("intro", "")) if t.strip())
+    n = len(ideas)
+    title = g.get("seo_title") or g["title"]
+
+    body = f"""
+<section class="ghero"><div class="wrap"><div>
+<p class="crumbs"><a href="/">Home</a> &rsaquo; <a href="{hub_path(board)}">{esc(HUBS[board][0])}</a> &rsaquo; {esc(g['short'])}</p>
+<p class="eyebrow">{esc(g['kicker'])}</p><h1>{esc(title)}</h1>
+<p class="lead">{esc(g['story'])}</p>
+<div class="chips"><span class="chip">{n} ideas to copy</span><span class="chip">Budget to splurge picks</span><span class="chip">Renter-friendly options</span></div>
+<a class="btn btn-brass" href="#idea-1">See the ideas <span class="arrow"></span></a>
+</div><figure><div class="frame"><img src="/img/{slug}.jpg" alt="{esc(g['short'])} inspiration" fetchpriority="high"></div><figcaption>{esc(hero_credit)}</figcaption></figure></div></section>
+<div class="wrap"><p class="disc">This guide contains affiliate links. If you buy through them we may earn a small commission at no extra cost to you.</p>
+<div class="gbody"><article class="gmain">
+{intro_paras}
+<div class="picks"><h2>Our top picks for this look</h2><p>Short on time? These are the pieces that do the most work.</p><div class="prods">{picks_html}</div></div>
+<div class="checklist-wrap"><h3>{esc(g['short'])} essentials</h3><ul class="checklist">{checklist}</ul></div>
+{idea_html}
+<h2 id="shop">Shop the whole look</h2><p>Everything from this guide in one place, from the small finishing touches to the statement pieces.</p>{shop}
+{f'<h2>Before you start</h2>{notes}' if notes else ''}
+{f'<h2>Your questions, answered</h2><div class="faq">{faq}</div>' if faq else ''}
+</article>
+<aside class="side"><div class="box"><h4>The {n} ideas</h4><ol>{toc}</ol>
+<a class="btn btn-ox" href="#shop">Shop this look</a></div></aside></div></div>
+<section class="next"><div class="wrap"><div class="sec-head"><p class="rule eyebrow">Your next nook</p><h2>Keep exploring</h2><p>More ideas readers loved after this one.</p></div>
+<div class="grid">{''.join(card(x) for x in rel)}</div></div></section>
+<div class="shopbar"><a class="btn btn-brass" href="#shop">Shop this look &middot; {len(all_picks)} picks <span class="arrow"></span></a></div>"""
+
+    url = f"https://{data['domain']}{path}"
+    ld = [
+        {"@context": "https://schema.org", "@type": "Article", "headline": title, "image": f"https://{data['domain']}/img/{slug}.jpg",
+         "author": {"@type": "Organization", "name": data["brand"]}, "publisher": {"@type": "Organization", "name": data["brand"]},
+         "mainEntityOfPage": url},
+        {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Home", "item": f"https://{data['domain']}/"},
+            {"@type": "ListItem", "position": 2, "name": board, "item": f"https://{data['domain']}{hub_path(board)}"},
+            {"@type": "ListItem", "position": 3, "name": g["short"], "item": url}]},
+    ]
+    if g.get("faq"):
+        ld.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+            {"@type": "Question", "name": f["q"], "acceptedAnswer": {"@type": "Answer", "text": f["a"]}} for f in g["faq"]]})
+    desc = g.get("meta_desc") or f"{n} {g['short'].lower()} ideas with photos, an essentials checklist and the picks to get the look, from budget to splurge."
+    return page(f"{title} | {data['brand']}", desc, body, data, path, f"/img/{slug}.jpg", ld, "article", progress=True)
+
+
+def simple(title, text, data, path):
+    body = f'<div class="wrap narrow prose"><p class="crumbs"><a href="/">Home</a> &rsaquo; {esc(title)}</p><h1>{esc(title)}</h1>{text}</div>'
+    return page(f"{title} | {data['brand']}", title, body, data, path)
