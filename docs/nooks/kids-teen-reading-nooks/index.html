@@ -41,7 +41,17 @@ document.querySelectorAll('[data-tabs]').forEach(function(w){var t=w.querySelect
 var pr=document.querySelector('.progress');if(pr)addEventListener('scroll',function(){var h=document.documentElement;pr.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'},{passive:true});
 var bar=document.querySelector('.shopbar'),hero=document.querySelector('.ghero'),shop=document.getElementById('shop');
 if(bar&&hero&&'IntersectionObserver'in window){var past=false,atShop=false,u=function(){bar.classList.toggle('on',past&&!atShop)};
-new IntersectionObserver(function(e){past=!e[0].isIntersecting;u()}).observe(hero);if(shop)new IntersectionObserver(function(e){atShop=e[0].isIntersecting;u()}).observe(shop)}})();
+new IntersectionObserver(function(e){past=!e[0].isIntersecting;u()}).observe(hero);if(shop)new IntersectionObserver(function(e){atShop=e[0].isIntersecting;u()}).observe(shop)}
+var rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+document.querySelectorAll('.sec-head,.grid,.feature,.panel:not([hidden]),.picks,.checklist,.idea,.also,.note,.faq,.band q,.prods').forEach(function(el){
+ if(el.classList.contains('grid')||el.classList.contains('feature')||el.classList.contains('prods')||el.classList.contains('panel')){[].forEach.call(el.children,function(c,i){c.classList.add('reveal');c.style.setProperty('--d',(Math.min(i,6)*0.08)+'s')})}else el.classList.add('reveal')});
+var io='IntersectionObserver'in window?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'}):null;
+document.querySelectorAll('.reveal').forEach(function(el){io?io.observe(el):el.classList.add('in')});
+document.querySelectorAll('[data-tabs] .tab').forEach(function(t){t.addEventListener('click',function(){document.querySelectorAll('.panel:not([hidden]) .reveal').forEach(function(x){x.classList.add('in')})})});
+document.querySelectorAll('[data-count]').forEach(function(el){var n=+el.dataset.count;if(rm||!io){el.textContent=n;return}el.textContent='0';
+ new IntersectionObserver(function(es,o){if(!es[0].isIntersecting)return;o.disconnect();var t0=performance.now();(function f(t){var k=Math.min((t-t0)/1400,1);el.textContent=Math.round(n*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(f)})(t0)}).observe(el)});
+var v=document.querySelector('.hero video');if(v&&rm){v.removeAttribute('autoplay');v.pause()}
+})();
 </script>
 <script async defer src="https://assets.pinterest.com/js/pinit.js" data-pin-hover="true" data-pin-tall="true"></script>
 </body></html>

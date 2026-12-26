@@ -125,7 +125,6 @@ h1{font-size:clamp(34px,5vw,56px);font-weight:700}h2{font-size:clamp(27px,3.2vw,
 .arrow:after{content:"\2192";transition:transform .15s}.btn:hover .arrow:after,.arrow:hover:after{transform:translateX(3px)}
 /* home hero */
 .hero{position:relative;min-height:min(86vh,720px);display:flex;align-items:flex-end;color:var(--parchment);overflow:hidden;background:var(--forest)}
-.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.62}
 .hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,27,22,.35) 0%,rgba(18,27,22,.15) 40%,rgba(18,27,22,.92) 100%)}
 .hero .wrap{position:relative;z-index:2;padding-bottom:72px;width:100%}
 .hero h1{color:#fff;max-width:760px;margin:16px 0 18px}.hero p{max-width:600px;font-size:20px;color:#eadfc8;margin:0 0 30px}
@@ -231,6 +230,18 @@ footer .fine{border-top:1px solid #26352d;margin-top:44px;padding-top:22px;font-
 footer .brand{margin-bottom:16px}
 /* simple pages */
 .prose{padding:56px 0 20px}.prose h1{font-size:44px;margin:0 0 24px}.prose h2{margin:36px 0 12px}
+/* motion */
+.js .reveal{opacity:0;transform:translateY(26px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+.js .reveal.in{opacity:1;transform:none}
+.hero .media{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.62;animation:drift 26s ease-in-out infinite alternate;transform-origin:55% 45%}
+@keyframes drift{from{transform:scale(1)}to{transform:scale(1.08)}}
+.hero .wrap>*{animation:rise 1s cubic-bezier(.2,.7,.2,1) both}.hero .wrap>*:nth-child(2){animation-delay:.12s}.hero .wrap>*:nth-child(3){animation-delay:.24s}.hero .wrap>*:nth-child(4){animation-delay:.36s}
+@keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+.card,.tile,.prod,.also{transition:transform .45s cubic-bezier(.2,.7,.2,1),box-shadow .45s cubic-bezier(.2,.7,.2,1)}
+.card:hover{transform:translateY(-6px)}.tile:hover{transform:translateY(-5px);box-shadow:0 14px 30px rgba(18,27,22,.28)}
+.prod:hover{transform:translateY(-3px);box-shadow:var(--shadow)}.also:hover{transform:translateY(-3px)}
+.card .ph img,.tile img{transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}.js .reveal{opacity:1;transform:none}}
 /* responsive */
 @media(max-width:1000px){.gbody{grid-template-columns:1fr}.side{display:none}.feature{grid-template-columns:1fr 1fr}.feature .card:first-child{grid-column:span 2;grid-row:auto}.feature .card:first-child .ph{min-height:0;aspect-ratio:16/10}}
 @media(max-width:860px){
@@ -257,7 +268,17 @@ document.querySelectorAll('[data-tabs]').forEach(function(w){var t=w.querySelect
 var pr=document.querySelector('.progress');if(pr)addEventListener('scroll',function(){var h=document.documentElement;pr.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'},{passive:true});
 var bar=document.querySelector('.shopbar'),hero=document.querySelector('.ghero'),shop=document.getElementById('shop');
 if(bar&&hero&&'IntersectionObserver'in window){var past=false,atShop=false,u=function(){bar.classList.toggle('on',past&&!atShop)};
-new IntersectionObserver(function(e){past=!e[0].isIntersecting;u()}).observe(hero);if(shop)new IntersectionObserver(function(e){atShop=e[0].isIntersecting;u()}).observe(shop)}})();
+new IntersectionObserver(function(e){past=!e[0].isIntersecting;u()}).observe(hero);if(shop)new IntersectionObserver(function(e){atShop=e[0].isIntersecting;u()}).observe(shop)}
+var rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+document.querySelectorAll('.sec-head,.grid,.feature,.panel:not([hidden]),.picks,.checklist,.idea,.also,.note,.faq,.band q,.prods').forEach(function(el){
+ if(el.classList.contains('grid')||el.classList.contains('feature')||el.classList.contains('prods')||el.classList.contains('panel')){[].forEach.call(el.children,function(c,i){c.classList.add('reveal');c.style.setProperty('--d',(Math.min(i,6)*0.08)+'s')})}else el.classList.add('reveal')});
+var io='IntersectionObserver'in window?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'}):null;
+document.querySelectorAll('.reveal').forEach(function(el){io?io.observe(el):el.classList.add('in')});
+document.querySelectorAll('[data-tabs] .tab').forEach(function(t){t.addEventListener('click',function(){document.querySelectorAll('.panel:not([hidden]) .reveal').forEach(function(x){x.classList.add('in')})})});
+document.querySelectorAll('[data-count]').forEach(function(el){var n=+el.dataset.count;if(rm||!io){el.textContent=n;return}el.textContent='0';
+ new IntersectionObserver(function(es,o){if(!es[0].isIntersecting)return;o.disconnect();var t0=performance.now();(function f(t){var k=Math.min((t-t0)/1400,1);el.textContent=Math.round(n*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(f)})(t0)}).observe(el)});
+var v=document.querySelector('.hero video');if(v&&rm){v.removeAttribute('autoplay');v.pause()}
+})();
 </script>"""
 
 FONTS = ('<link rel="preload" href="/fonts/playfair-display-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>'
@@ -365,6 +386,12 @@ def home(data):
     featured = [by[s] for s in data.get("featured", DEFAULT_FEATURED) if s in by][:5]
     hero_g = by.get(data.get("hero", "dark-academia"), guides[0])
     n_ideas = sum(len(g.get("ideas") or []) for g in guides)
+    poster = f"/img/{hero_g['slug']}.jpg"
+    if data.get("hero_video") and (DOCS / data["hero_video"].lstrip("/")).exists():
+        hero_media = (f'<video class="media" autoplay muted loop playsinline preload="auto" poster="{data.get("hero_poster", poster)}" aria-hidden="true">'
+                      f'<source src="{data["hero_video"]}" type="video/mp4"></video>')
+    else:
+        hero_media = f'<img class="media" src="{poster}" alt="A cozy reading nook" fetchpriority="high">'
 
     tabs = "".join(f'<button class="tab" role="tab" aria-selected="{"true" if i == 0 else "false"}">{esc(HUBS[b][0])}</button>'
                    for i, b in enumerate(HUB_ORDER))
@@ -379,13 +406,13 @@ def home(data):
 <div class="grid">{''.join(card(g) for g in items[:4])}</div></div></section>"""
 
     body = f"""
-<section class="hero"><img src="/img/{hero_g['slug']}.jpg" alt="A cozy reading nook" fetchpriority="high"><div class="wrap">
+<section class="hero">{hero_media}<div class="wrap">
 <p class="eyebrow">The Reading Nook Edit</p>
 <h1>Find the reading nook you'll never want to leave</h1>
 <p>Dark academia corners, closet hideaways, window seats and reading tents. Every guide gives you the ideas to copy and the pieces that make them work.</p>
 <div class="ctas"><a class="btn btn-brass" href="#find">Find your nook <span class="arrow"></span></a><a class="btn btn-ghost" href="#loved">Most-loved ideas</a></div>
 </div></section>
-<div class="stats"><div class="wrap"><span><b>{len(guides)}</b>nook guides</span><span><b>{n_ideas}+</b>ideas to copy</span><span><b>&#10003;</b>renter-friendly picks</span></div></div>
+<div class="stats"><div class="wrap"><span><b data-count="{len(guides)}">{len(guides)}</b>nook guides</span><span><b><span data-count="{n_ideas}">{n_ideas}</span>+</b>ideas to copy</span><span><b>&#10003;</b>renter-friendly picks</span></div></div>
 
 <section class="sec" id="find"><div class="wrap" data-tabs>
 <div class="sec-head"><p class="rule eyebrow">Start here</p><h2>What kind of nook are you dreaming of?</h2><p>Pick a starting point. Every tile opens a full guide.</p></div>
