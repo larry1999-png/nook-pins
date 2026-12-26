@@ -310,6 +310,12 @@ footer .brand{margin-bottom:16px}
  .jump::-webkit-scrollbar{display:none}.jump a{flex:none;font:600 14px var(--text);color:var(--forest);text-decoration:none;border:1px solid var(--line);background:var(--paper);border-radius:30px;padding:8px 14px}
  .totop{bottom:84px}
 }
+@media(max-width:480px){
+ .top .wrap{gap:8px;padding:0 14px}.brand{gap:9px;min-width:0}.brand .emblem{width:36px;height:36px;flex:none}.brand b{font-size:15.5px}
+ .hbtns{gap:6px;flex:none}.sbtn{width:38px;height:38px}.burger{padding:0!important;width:38px;height:38px;font-size:0!important;color:transparent!important;border-radius:50%!important;position:relative}
+ .burger:before{content:"";position:absolute;left:11px;right:11px;top:13px;height:2px;background:var(--parchment);box-shadow:0 5px 0 var(--parchment),0 10px 0 var(--parchment)}
+ .hero .wrap{padding-top:34px}.hero h1{font-size:38px}.hero p{font-size:17px;line-height:1.6}
+}
 /* responsive */
 @media(max-width:1000px){.gbody{grid-template-columns:1fr}.side{display:none}.feature{grid-template-columns:1fr 1fr}.feature .card:first-child{grid-column:span 2;grid-row:auto}.feature .card:first-child .ph{min-height:0;aspect-ratio:16/10}}
 @media(max-width:860px){
