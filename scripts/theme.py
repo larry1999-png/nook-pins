@@ -304,7 +304,7 @@ footer .brand{margin-bottom:16px}
  .rail::-webkit-scrollbar{display:none}.rail>*{scroll-snap-align:start}
  .rail.tiles{grid-auto-columns:46%}.feature.rail .card:first-child{grid-row:auto;grid-column:auto}.feature.rail .card:first-child .ph{min-height:0;aspect-ratio:4/3}
  .rail .endcard{display:flex}.cats{grid-auto-columns:40%}.catstrip{padding-top:34px}
- .prods.rail{grid-auto-columns:80%}
+ .prods.rail{grid-auto-columns:84%}.rail{padding-top:16px!important}
  .tl{display:none}.ts{display:inline}
  .jump{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:0 -18px;padding:14px 18px;border-bottom:1px solid var(--line);position:sticky;top:70px;z-index:30;background:var(--parchment)}
  .jump::-webkit-scrollbar{display:none}.jump a{flex:none;font:600 14px var(--text);color:var(--forest);text-decoration:none;border:1px solid var(--line);background:var(--paper);border-radius:30px;padding:8px 14px}
@@ -334,6 +334,23 @@ footer .brand{margin-bottom:16px}
  .rail .card .ph,.feature.rail .card:first-child .ph{aspect-ratio:4/3!important}.rail .card strong{font-size:18px}.rail .card .tx{padding:12px 14px 14px}
  .sec{padding:44px 0}.sec-head{margin-bottom:22px}.band{padding:52px 20px}.feature .card:first-child strong{font-size:18px!important}
 }
+/* buy buttons v2 */
+.prod{position:relative;padding:22px 18px 16px;transition:transform .35s,box-shadow .35s,border-color .35s}
+.prod:hover{border-color:var(--brass);box-shadow:0 12px 30px rgba(36,30,25,.12)}
+.prod.feat{border:1.5px solid var(--brass);box-shadow:0 0 0 4px rgba(184,149,90,.12)}
+.ribbon{position:absolute;top:-11px;right:14px;background:var(--oxblood);color:#fff;font:600 11.5px/1 var(--text);letter-spacing:.12em;text-transform:uppercase;padding:7px 10px;border-radius:3px;box-shadow:0 3px 8px rgba(107,34,48,.3)}
+.buy{position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;gap:7px;background:linear-gradient(180deg,#d6b77c 0%,#b8955a 55%,#a5824a 100%);color:#1b140c;
+ font:700 14.5px/1 var(--text);letter-spacing:0;white-space:nowrap;padding:15px 12px;border-radius:6px;border:1px solid #8f6f3c;box-shadow:0 2px 0 #7d5f30,0 6px 14px rgba(140,105,50,.28);transition:transform .15s,box-shadow .15s,filter .15s}
+.buy:hover{color:#1b140c;transform:translateY(-2px);filter:brightness(1.05);box-shadow:0 4px 0 #7d5f30,0 12px 22px rgba(140,105,50,.32)}
+.buy:active{transform:translateY(1px);box-shadow:0 1px 0 #7d5f30,0 3px 8px rgba(140,105,50,.25)}
+.buy:after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);animation:shine 5s ease-in-out infinite}
+.prod:nth-child(2) .buy:after{animation-delay:1.6s}.prod:nth-child(3) .buy:after{animation-delay:3.2s}
+@keyframes shine{0%,70%{left:-60%}100%{left:130%}}
+.buy .bag{flex:none}.buy .arrow:after{font-weight:700}
+.buynote{display:block;text-align:center;color:var(--muted);font-size:12.5px;margin-top:9px}
+.tier{background:#f1e7d2;color:#7a5b2c;border:1px solid #e3d3ad}.tier.mid{background:#e2ece5;color:var(--forest-3);border-color:#c9dccf}.tier.splurge{background:#f4e2e4;color:var(--oxblood);border-color:#e8c9cd}
+.getlook a .bag{width:16px;height:16px;color:var(--brass)}.getlook a{gap:8px;box-shadow:0 1px 0 rgba(0,0,0,.04)}
+.getlook a:hover{background:var(--forest);color:var(--parchment);border-color:var(--forest)}.getlook a:hover .bag{color:var(--brass-2)}
 /* responsive */
 @media(max-width:1000px){.gbody{grid-template-columns:minmax(0,1fr)}.side{display:none}.feature{grid-template-columns:1fr 1fr}.feature .card:first-child{grid-column:span 2;grid-row:auto}.feature .card:first-child .ph{min-height:0;aspect-ratio:16/10}}
 @media(max-width:860px){
@@ -491,13 +508,19 @@ def tier_class(t):
     return "splurge" if "splurge" in t else "mid" if "mid" in t else ""
 
 
-def prod_card(p, tag):
+BAG = '<svg class="bag" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 7h12l-1 13H7L6 7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>'
+TIER_BADGE = {"": "Budget favourite", "mid": "Best value", "splurge": "Worth the splurge"}
+
+
+def prod_card(p, tag, featured=False):
     tier = p.get("tier") or ""
-    badge = f'<span class="tier {tier_class(tier)}">{esc(tier)} pick</span>' if tier else '<span class="tier">Our pick</span>'
+    tc = tier_class(tier)
+    badge = f'<span class="tier {tc}">{TIER_BADGE[tc] if tier else "Our pick"}</span>'
     why = f'<p>{esc(p["why"])}</p>' if p.get("why") else "<p></p>"
-    label = "View on Amazon" if p.get("asin") else "See options on Amazon"
-    return (f'<div class="prod">{badge}<h4>{esc(p["name"])}</h4>{why}'
-            f'<a class="buy" href="{esc(product_url(p, tag))}" {buy_attrs()}>{label} <span class="arrow"></span></a></div>')
+    ribbon = '<span class="ribbon">&#9733; Top pick</span>' if featured else ""
+    return (f'<div class="prod{" feat" if featured else ""}">{ribbon}{badge}<h4>{esc(p["name"])}</h4>{why}'
+            f'<a class="buy" href="{esc(product_url(p, tag))}" {buy_attrs()}>{BAG}<span>Check price on Amazon</span><span class="arrow"></span></a>'
+            f'<small class="buynote">Opens on Amazon &middot; prices change daily</small></div>')
 
 
 def top_picks(g):
@@ -614,7 +637,7 @@ def guide(g, data, photos, tag):
     mistakes_html = (f'<h2>Mistakes to avoid</h2><ul class="mistakes">' + "".join(f"<li>{esc(m)}</li>" for m in g["mistakes"]) + "</ul>") if g.get("mistakes") else ""
     hero_pin = f"/pins/{slug}-1.jpg" if img_exists(f"/pins/{slug}-1.jpg") else f"/img/{slug}.jpg"
     jump = "".join(f'<a href="#idea-{i + 1}">{i + 1}. {esc(x["title"])}</a>' for i, x in enumerate(ideas))
-    picks_html = "".join(prod_card(p, tag) for p in picks_top)
+    picks_html = "".join(prod_card(p, tag, i == 0) for i, p in enumerate(picks_top))
     checklist = "".join(f"<li>{esc(c)}</li>" for c in g.get("checklist", []))
     toc = "".join(f'<li><a href="#idea-{i + 1}">{esc(x["title"])}</a></li>' for i, x in enumerate(ideas))
 
@@ -625,8 +648,8 @@ def guide(g, data, photos, tag):
         fig = (f'<figure><img src="{rel_img}" alt="{esc(x["title"])} - {esc(g["short"].lower())} idea" loading="lazy">{pin_btn(data, path, rel_img, x["title"] + " | " + g["short"])}'
                f'<figcaption class="credit">{esc(credit)}</figcaption></figure>') if img_exists(rel_img) else ""
         paras = "".join(f"<p>{esc(t)}</p>" for t in re.split(r"\n\s*\n", x["text"]) if t.strip())
-        looks = "".join(f'<a href="{esc(product_url(p, tag))}" {buy_attrs()}>{esc(p["name"])} <span class="arrow"></span></a>' for p in x.get("picks", []))
-        look = f'<div class="getlook"><span>Get the look</span>{looks}</div>' if looks else ""
+        looks = "".join(f'<a href="{esc(product_url(p, tag))}" {buy_attrs()}>{BAG}{esc(p["name"])} <span class="arrow"></span></a>' for p in x.get("picks", []))
+        look = f'<div class="getlook"><span>Shop this idea</span>{looks}</div>' if looks else ""
         idea_html += (f'<section class="idea" id="idea-{i + 1}"><div class="idea-h"><span class="idea-n">{i + 1:02d}</span><h2>{esc(x["title"])}</h2></div>'
                       f'{fig}{paras}{look}</section>')
         if i in (2, 6) and inline_rel:
