@@ -10708,6 +10708,424 @@
         "Skipping the cushion. Bare rattan or rope isn't comfortable for long reads.",
         "Relying on overhead light. Add a lamp that reaches over the chair."
       ]
+    },
+    {
+      "slug": "parisian",
+      "board": "Reading Nooks by Aesthetic",
+      "kicker": "Parisian",
+      "title": "A Parisian Reading Nook",
+      "short": "Parisian Reading Nook",
+      "story": "Tall windows, a velvet chair, a stack of books on the floor and fresh flowers in a carafe. It feels like a Left Bank apartment, minus the stairs.",
+      "tip": "Mix one antique-looking piece with clean modern ones, keep the palette soft, and let books pile up a little.",
+      "pexels_query": "parisian apartment interior",
+      "keywords": "parisian reading nook, french apartment decor, paris style reading corner",
+      "picks": [
+        {
+          "tier": "Budget",
+          "name": "Glass carafe vase",
+          "why": "Flowers, the French way.",
+          "amazon_query": "glass carafe vase"
+        },
+        {
+          "tier": "Budget",
+          "name": "Linen throw",
+          "why": "Soft, rumpled and chic.",
+          "amazon_query": "linen throw blanket neutral"
+        },
+        {
+          "tier": "Mid-range",
+          "name": "Gilded wall mirror",
+          "why": "Bounces light, adds old-world elegance.",
+          "amazon_query": "gold arch mirror ornate"
+        },
+        {
+          "tier": "Mid-range",
+          "name": "Marble side table",
+          "why": "A small, elegant surface for your café au lait.",
+          "amazon_query": "marble side table round"
+        },
+        {
+          "tier": "Splurge",
+          "name": "Bouclé armchair",
+          "why": "The modern French reading chair.",
+          "amazon_query": "boucle accent chair"
+        },
+        {
+          "tier": "Splurge",
+          "name": "Velvet armchair",
+          "why": "Classic Parisian glamour.",
+          "amazon_query": "velvet accent chair blush"
+        }
+      ],
+      "version": 3,
+      "path": "/parisian-reading-nook-ideas/",
+      "seo_title": "10 Parisian Reading Nook Ideas: Chic, Airy and Effortless",
+      "intro": "A Parisian reading nook has that effortless French apartment charm: tall windows, a velvet or bouclé chair, a gilded mirror, fresh flowers and books stacked casually on the floor. It looks elegant without trying too hard.\n\nThe secret is the mix. One antique-looking piece beside clean, simple furniture, a soft palette of cream, grey and blush, and a little imperfection. The ideas below build that balance in any home.",
+      "checklist": [
+        "A velvet or bouclé armchair",
+        "A gilded or ornate mirror",
+        "Fresh flowers in a simple carafe",
+        "Books stacked on the floor or a stool",
+        "Soft palette: cream, grey, blush",
+        "A brass or marble side table"
+      ],
+      "ideas": [
+        {
+          "title": "Choose a velvet or bouclé chair",
+          "text": "A velvet armchair in blush or sage, or a curvy bouclé chair in cream, is the Parisian reading seat. Both are soft, elegant and comfortable.\n\nRounded shapes suit the look better than boxy ones.",
+          "pexels_query": "velvet armchair elegant",
+          "picks": [
+            {
+              "name": "Bouclé armchair",
+              "amazon_query": "boucle accent chair"
+            }
+          ]
+        },
+        {
+          "title": "Hang a gilded mirror",
+          "text": "An ornate or arched gold mirror above a side table brings old Paris charm and bounces light around.\n\nLean a large one against the wall for a relaxed look.",
+          "pexels_query": "gold mirror wall",
+          "picks": [
+            {
+              "name": "Gilded wall mirror",
+              "amazon_query": "gold arch mirror ornate"
+            }
+          ]
+        },
+        {
+          "title": "Read by the window",
+          "text": "Tall windows and soft daylight are the essence of a Paris apartment. Put your chair beside the window and keep curtains sheer.\n\nA simple linen panel is enough.",
+          "pexels_query": "chair tall window",
+          "picks": [
+            {
+              "name": "Sheer linen curtains",
+              "amazon_query": "linen curtains sheer white"
+            }
+          ]
+        },
+        {
+          "title": "Stack books on the floor",
+          "text": "Parisians often stack books casually on the floor or a stool beside the chair. It looks lived-in and intellectual.\n\nTop the stack with a candle or small vase.",
+          "pexels_query": "books stacked floor",
+          "picks": [
+            {
+              "name": "Brass candlestick",
+              "amazon_query": "brass candlestick holders vintage"
+            }
+          ]
+        },
+        {
+          "title": "Add fresh flowers",
+          "text": "Flowers in a glass carafe or a simple jug on the side table are a French essential.\n\nPeonies, tulips or a loose garden bunch all work.",
+          "pexels_query": "flowers carafe table",
+          "picks": [
+            {
+              "name": "Glass carafe vase",
+              "amazon_query": "glass carafe vase"
+            }
+          ]
+        },
+        {
+          "title": "Use a marble side table",
+          "text": "A small round marble or brass table adds café elegance.\n\nIt's the perfect size for a coffee and a book.",
+          "pexels_query": "marble side table",
+          "picks": [
+            {
+              "name": "Marble side table",
+              "amazon_query": "marble side table round"
+            }
+          ]
+        },
+        {
+          "title": "Layer a linen throw",
+          "text": "A rumpled linen throw over the chair adds softness and that effortless feel.\n\nCream, oatmeal or blush suit the palette.",
+          "pexels_query": "linen throw chair",
+          "picks": [
+            {
+              "name": "Linen throw",
+              "amazon_query": "linen throw blanket neutral"
+            }
+          ]
+        },
+        {
+          "title": "Mix old and new",
+          "text": "Pair one antique-looking piece with clean modern ones: a vintage frame with a simple lamp, an ornate mirror with a plain chair.\n\nThat mix is what makes it feel Parisian.",
+          "pexels_query": "eclectic parisian interior",
+          "picks": [
+            {
+              "name": "Vintage art print",
+              "amazon_query": "vintage french art print"
+            }
+          ]
+        },
+        {
+          "title": "Add a sculptural lamp",
+          "text": "A brass or globe lamp adds soft light and a touch of glamour.\n\nWarm bulbs keep the glow cozy.",
+          "pexels_query": "brass lamp elegant",
+          "picks": [
+            {
+              "name": "Brass table lamp",
+              "amazon_query": "brass table lamp vintage"
+            }
+          ]
+        },
+        {
+          "title": "Keep a café ritual",
+          "text": "A small tray with an espresso cup or teacup turns reading into a Paris café moment.\n\nA French press is a nice touch.",
+          "pexels_query": "coffee cup book cafe",
+          "picks": [
+            {
+              "name": "French press",
+              "amazon_query": "french press coffee maker"
+            }
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "What is Parisian decor?",
+          "a": "An effortless French apartment style: soft neutrals, a velvet or bouclé chair, a gilded mirror, fresh flowers and a mix of antique and modern pieces."
+        },
+        {
+          "q": "How do you make a reading nook look French?",
+          "a": "Read by a window, add a velvet chair, a gilded mirror, flowers in a carafe and a casual stack of books."
+        },
+        {
+          "q": "What colors are Parisian style?",
+          "a": "Cream, warm grey, blush, sage and navy, with gold and marble."
+        },
+        {
+          "q": "Is Parisian style expensive?",
+          "a": "No. Flowers, a linen throw and a thrifted mirror carry the look; the chair is the main investment."
+        }
+      ],
+      "sizing": "A corner about 4 by 4 feet near a window fits an armchair, a small side table and a stack of books.",
+      "costs": {
+        "Under $100": "Fresh flowers, a carafe vase, a linen throw and a brass candlestick.",
+        "$100–$300": "Add a gilded mirror and a small marble side table.",
+        "$300+": "A velvet or bouclé armchair."
+      },
+      "meta_desc": "10 Parisian reading nook ideas: velvet chairs, gilded mirrors, herringbone floors, flowers and effortless French apartment style.",
+      "plan": [
+        "Start with light. Parisian apartments are defined by tall windows, so put your chair where the daylight is best and keep curtains sheer or simple. Then choose the chair: velvet in blush, sage or navy, or a soft bouclé in cream.",
+        "Add one statement antique element, usually a gilded mirror or an ornate frame, and keep everything else simple. Finish with flowers and a casual stack of books. The look depends on restraint and a little imperfection, so resist over-styling."
+      ],
+      "mistakes": [
+        "Making everything antique, which looks like a museum.",
+        "Too many colors. Keep to soft neutrals with one accent.",
+        "Heavy curtains that block the light.",
+        "Perfectly styled shelves; a casual book stack is more Parisian.",
+        "Forgetting fresh flowers, the easiest French touch."
+      ]
+    },
+    {
+      "slug": "eclectic",
+      "board": "Reading Nooks by Aesthetic",
+      "kicker": "Eclectic maximalist",
+      "title": "An Eclectic Maximalist Reading Nook",
+      "short": "Maximalist Reading Nook",
+      "story": "Patterned wallpaper, a jewel-green chair, a gallery wall to the ceiling and books everywhere. More is more, and every piece has a story.",
+      "tip": "Pick a color story of three or four shades, then layer pattern, art and books within it.",
+      "pexels_query": "maximalist colorful interior",
+      "keywords": "maximalist reading nook, eclectic reading corner, colorful bookish decor",
+      "picks": [
+        {
+          "tier": "Budget",
+          "name": "Patterned cushion covers",
+          "why": "Layer prints in your color story.",
+          "amazon_query": "maximalist cushion covers pattern"
+        },
+        {
+          "tier": "Budget",
+          "name": "Gallery frame set",
+          "why": "The start of your gallery wall.",
+          "amazon_query": "gallery wall frame set"
+        },
+        {
+          "tier": "Mid-range",
+          "name": "Bold botanical wallpaper",
+          "why": "A statement wall, renter-friendly.",
+          "amazon_query": "bold botanical peel and stick wallpaper"
+        },
+        {
+          "tier": "Mid-range",
+          "name": "Vintage-style patterned rug",
+          "why": "Ground the layers.",
+          "amazon_query": "vintage patterned rug colorful"
+        },
+        {
+          "tier": "Splurge",
+          "name": "Jewel-tone velvet chair",
+          "why": "Emerald, sapphire or ruby.",
+          "amazon_query": "emerald velvet accent chair"
+        },
+        {
+          "tier": "Splurge",
+          "name": "Statement floor lamp",
+          "why": "A sculptural light to match the drama.",
+          "amazon_query": "statement floor lamp brass"
+        }
+      ],
+      "version": 3,
+      "path": "/maximalist-reading-nook-ideas/",
+      "seo_title": "10 Maximalist Reading Nook Ideas: Bold, Layered and Full of Personality",
+      "intro": "A maximalist reading nook celebrates more: bold color, layered pattern, a gallery wall of art and books stacked everywhere. It's the opposite of minimalism, and for many readers it feels far more like home.\n\nThe trick is that good maximalism is planned. A clear color story and a few repeated elements stop it tipping into chaos. The ideas below show how to layer with confidence.",
+      "checklist": [
+        "A color story of 3–4 shades",
+        "Bold wallpaper or a painted wall",
+        "A jewel-toned chair",
+        "A gallery wall",
+        "Mixed patterns in shared colors",
+        "Books everywhere, displayed proudly"
+      ],
+      "ideas": [
+        {
+          "title": "Start with bold wallpaper",
+          "text": "A patterned wall is the backbone of a maximalist nook. Botanicals, florals and chinoiserie all work.\n\nPeel-and-stick makes it renter-friendly.",
+          "pexels_query": "bold wallpaper room",
+          "picks": [
+            {
+              "name": "Bold botanical wallpaper",
+              "amazon_query": "bold botanical peel and stick wallpaper"
+            }
+          ]
+        },
+        {
+          "title": "Choose a jewel-toned chair",
+          "text": "An emerald, sapphire or ruby velvet chair is the star seat.\n\nIt should sit comfortably within your color story.",
+          "pexels_query": "emerald velvet chair",
+          "picks": [
+            {
+              "name": "Jewel-tone velvet chair",
+              "amazon_query": "emerald velvet accent chair"
+            }
+          ]
+        },
+        {
+          "title": "Build a gallery wall",
+          "text": "Cover the wall above the chair with art: prints, paintings, mirrors and objects. Mixed frames add to the eclectic feel.\n\nLay it out on the floor before hanging.",
+          "pexels_query": "gallery wall eclectic",
+          "picks": [
+            {
+              "name": "Gallery frame set",
+              "amazon_query": "gallery wall frame set"
+            }
+          ]
+        },
+        {
+          "title": "Mix patterns confidently",
+          "text": "Combine florals, stripes and geometrics by keeping them in shared colors and varying the scale.\n\nOne large, one medium, one small is a good rule.",
+          "pexels_query": "mixed pattern pillows",
+          "picks": [
+            {
+              "name": "Patterned cushion covers",
+              "amazon_query": "maximalist cushion covers pattern"
+            }
+          ]
+        },
+        {
+          "title": "Lay a patterned rug",
+          "text": "A vintage-style or Persian rug grounds all the layers above.\n\nPick one with a border to frame the nook.",
+          "pexels_query": "colorful vintage rug",
+          "picks": [
+            {
+              "name": "Patterned rug",
+              "amazon_query": "vintage patterned rug colorful"
+            }
+          ]
+        },
+        {
+          "title": "Display books everywhere",
+          "text": "Stack books on tables, the floor and shelves; turn some face out. In maximalism, books are decor.\n\nColor-coordinate a shelf for impact.",
+          "pexels_query": "books colorful shelves",
+          "picks": [
+            {
+              "name": "Book display stands",
+              "amazon_query": "book display stand wood set"
+            }
+          ]
+        },
+        {
+          "title": "Add a statement lamp",
+          "text": "A sculptural or colorful lamp adds drama and light.\n\nFringed, mushroom or brass shapes all suit.",
+          "pexels_query": "statement lamp colorful",
+          "picks": [
+            {
+              "name": "Statement floor lamp",
+              "amazon_query": "statement floor lamp brass"
+            }
+          ]
+        },
+        {
+          "title": "Layer throws",
+          "text": "Two or three throws in different textures, such as velvet, knit and fringe, add depth.\n\nKeep them in your color story.",
+          "pexels_query": "throws layered chair",
+          "picks": [
+            {
+              "name": "Fringed throw",
+              "amazon_query": "boho throw blanket tassels"
+            }
+          ]
+        },
+        {
+          "title": "Bring in plants",
+          "text": "Plants add life and soften bold color. Trailing plants on shelves look great.\n\nPick pots in your palette.",
+          "pexels_query": "plants colorful room",
+          "picks": [
+            {
+              "name": "Colorful plant pots",
+              "amazon_query": "colorful ceramic plant pots"
+            }
+          ]
+        },
+        {
+          "title": "Add curiosities",
+          "text": "Vintage finds, travel souvenirs and odd objects tell your story.\n\nGroup them in threes on shelves.",
+          "pexels_query": "eclectic objects shelf",
+          "picks": [
+            {
+              "name": "Glass cloche",
+              "amazon_query": "glass cloche dome"
+            }
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "What is a maximalist reading nook?",
+          "a": "A bold, layered reading corner with strong color, mixed patterns, a gallery wall and books displayed everywhere."
+        },
+        {
+          "q": "How do you stop maximalism looking cluttered?",
+          "a": "Use a clear color story of three or four shades and vary pattern scale."
+        },
+        {
+          "q": "What colors suit maximalist decor?",
+          "a": "Jewel tones like emerald, sapphire and ruby, with mustard, blush and navy accents."
+        },
+        {
+          "q": "Can maximalism work in a small space?",
+          "a": "Yes. Use the walls for art and wallpaper and keep the floor clear."
+        }
+      ],
+      "sizing": "A corner about 5 by 5 feet. Maximalism works in small spaces too; just use the walls.",
+      "costs": {
+        "Under $100": "Patterned cushions, art prints and a fringed throw.",
+        "$100–$300": "Add bold wallpaper and a patterned rug.",
+        "$300+": "A jewel-toned velvet chair and a full gallery wall of framed art."
+      },
+      "meta_desc": "10 maximalist reading nook ideas: bold wallpaper, jewel colors, gallery walls, layered patterns and books everywhere, without it feeling chaotic.",
+      "plan": [
+        "Choose your color story first: three or four shades that sit well together, such as emerald, mustard, blush and navy. Every pattern, cushion and print you add should include at least one of them. That's what makes a maximalist corner look curated rather than cluttered.",
+        "Then build from the wall out: a bold wallpaper or painted wall, a jewel-toned chair, a gallery wall above, then layers of cushions, throws and a patterned rug. Books are part of the decor, so stack them on surfaces and display favorites face out."
+      ],
+      "mistakes": [
+        "No color story, which reads as chaos.",
+        "Patterns all the same scale. Mix large, medium and small.",
+        "Forgetting somewhere to rest the eye, like a plain rug border or wall gap.",
+        "A gallery wall hung too high or too spread out.",
+        "Clutter on the seat. Maximalist walls, clear chair."
+      ]
     }
   ],
   "pinterest_verify": "d5b015a6ecd556ccd2058fe24edf905f",
