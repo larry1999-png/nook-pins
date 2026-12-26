@@ -4274,5 +4274,45 @@
       "url": "https://www.pexels.com/photo/close-up-shot-of-a-cup-of-chocolate-drink-10500331/",
       "credit": "Photo: Ioana Motoc / Pexels"
     }
+  ],
+  "parisian": [
+    {
+      "id": 19395804,
+      "photographer": "Leica Palma",
+      "url": "https://www.pexels.com/photo/table-and-chairs-on-the-balcony-of-a-paris-apartment-19395804/",
+      "credit": "Photo: Leica Palma / Pexels"
+    },
+    {
+      "id": 34574088,
+      "photographer": "Isabelle Crt",
+      "url": "https://www.pexels.com/photo/cozy-parisian-dining-room-with-elegant-decor-34574088/",
+      "credit": "Photo: Isabelle Crt / Pexels"
+    },
+    {
+      "id": 34029281,
+      "photographer": "Isabelle Crt",
+      "url": "https://www.pexels.com/photo/charming-parisian-window-view-at-sunrise-34029281/",
+      "credit": "Photo: Isabelle Crt / Pexels"
+    }
+  ],
+  "eclectic": [
+    {
+      "id": 20903005,
+      "photographer": "Eunjin Baek",
+      "url": "https://www.pexels.com/photo/maximalist-dining-room-design-20903005/",
+      "credit": "Photo: Eunjin Baek / Pexels"
+    },
+    {
+      "id": 20727662,
+      "photographer": "Catherina Schürmann",
+      "url": "https://www.pexels.com/photo/cozy-living-room-20727662/",
+      "credit": "Photo: Catherina Schürmann / Pexels"
+    },
+    {
+      "id": 5137807,
+      "photographer": "cottonbro studio",
+      "url": "https://www.pexels.com/photo/room-with-white-brick-wall-and-couch-with-floral-design-5137807/",
+      "credit": "Photo: cottonbro studio / Pexels"
+    }
   ]
 }
