@@ -13,12 +13,6 @@
     }
   ],
   "products": {
-    "clip-light": {
-      "name": "Glocusent plug-in clip-on light",
-      "why": "A wide light bar on a bendy arm that clamps to a shelf or headboard. Plugs in, so it never needs charging.",
-      "url": "https://www.amazon.com/dp/B0GQM58XNH?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.XCUSUC1ZNMDP&linkCode=tr1&tag=readingnook0eb-20&linkId=amzn1.campaign.XCUSUC1ZNMDP_1798465877468",
-      "until": "2027-09-24"
-    },
     "neck-light": {
       "name": "Glocusent neck reading light",
       "why": "Sits around your neck and lights the page, with nothing to clip on.",
@@ -6433,7 +6427,7 @@
           "name": "Clip-on reading light",
           "why": "Proper light for a few dollars.",
           "amazon_query": "clip on reading light rechargeable",
-          "product": "clip-light"
+          "product": "neck-light"
         },
         {
           "tier": "Budget",
@@ -6490,8 +6484,7 @@
           "picks": [
             {
               "name": "Clip-on reading light",
-              "amazon_query": "clip on reading light rechargeable",
-              "product": "clip-light"
+              "amazon_query": "clip on reading light rechargeable"
             }
           ],
           "pexels_query": "clip light reading"
@@ -6639,7 +6632,7 @@
           "name": "Clip-on reading light",
           "why": "Proper light on the page for a few dollars.",
           "amazon_query": "clip on reading light rechargeable",
-          "product": "clip-light"
+          "product": "neck-light"
         },
         {
           "tier": "Budget",
@@ -10070,7 +10063,7 @@
           "name": "Clip-on reading light",
           "why": "Clips to the bed frame. No desk needed.",
           "amazon_query": "clip on reading light rechargeable",
-          "product": "clip-light"
+          "product": "neck-light"
         },
         {
           "tier": "Budget",
@@ -10146,8 +10139,7 @@
           "picks": [
             {
               "name": "Clip-on reading light",
-              "amazon_query": "clip on reading light rechargeable",
-              "product": "clip-light"
+              "amazon_query": "clip on reading light rechargeable"
             }
           ]
         },
@@ -11985,7 +11977,7 @@
           "name": "Clip-on reading light",
           "why": "The quickest fix for any dark corner.",
           "amazon_query": "clip on reading light rechargeable warm",
-          "product": "clip-light"
+          "product": "neck-light"
         },
         {
           "tier": "Budget",
@@ -12075,8 +12067,7 @@
           "picks": [
             {
               "name": "Clip-on reading light",
-              "amazon_query": "clip on reading light rechargeable warm",
-              "product": "clip-light"
+              "amazon_query": "clip on reading light rechargeable warm"
             }
           ]
         },
@@ -13716,7 +13707,7 @@
             {
               "name": "Clip-on reading light",
               "amazon_query": "clip on reading light rechargeable warm",
-              "product": "clip-light"
+              "product": "neck-light"
             }
           ]
         },
