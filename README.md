@@ -27,6 +27,8 @@ Ask Claude for the next batch of guides (new sub-niches, more designs for the wi
 ## Products
 Picks link to Amazon searches by default. Add `"asin": "B0XXXXXXX"` to any pick to link straight to that product page instead (the button changes to "View on Amazon").
 
+Brand bonus products (Amazon Creator Connections) live in `products` in `guides.json`, each with its campaign link and end date (`until`). Add `"product": "clip-light"` to a pick to use one. After the end date the pick goes back to its Amazon search by itself. Pages using one show an extra line in the disclosure at the top.
+
 ## Photos chosen by eye
 The first Pexels result is often wrong ("walnut side table" returns bowls of nuts), so check photos after adding guides. To set one by hand, add it to `content/photo_picks.json` under the guide's slug: `pins` 1-3 or `ideas` 1-10, each with `id`, `photographer`, `url` and `src` (the Pexels large2x address). The next build swaps it in.
 

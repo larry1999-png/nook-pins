@@ -56,6 +56,8 @@ def amazon(q, tag):
 
 def product_url(p, tag):
     """A chosen product (asin) links straight to its page; otherwise fall back to a search."""
+    if p.get("url"):
+        return p["url"]
     if p.get("asin"):
         return f"https://www.amazon.com/dp/{p['asin']}?" + urllib.parse.urlencode({"tag": tag})
     return amazon(p["amazon_query"], tag)
@@ -712,7 +714,7 @@ def guide(g, data, photos, tag):
 <div class="chips"><span class="chip">{n} ideas to copy</span><span class="chip">Budget to splurge picks</span><span class="chip">Renter-friendly options</span></div>
 <a class="btn btn-brass" href="#idea-1">See the ideas <span class="arrow"></span></a>
 </div><figure><div class="frame"><img src="/img/{slug}.jpg" alt="{esc(g['short'])} inspiration" fetchpriority="high">{pin_btn(data, path, hero_pin, g['title'])}</div><figcaption>{esc(hero_credit)}</figcaption></figure></div></section>
-<div class="wrap"><nav class="jump" aria-label="Jump to idea">{jump}</nav><p class="disc">This guide contains affiliate links. If you buy through them we may earn a small commission at no extra cost to you.</p>
+<div class="wrap"><nav class="jump" aria-label="Jump to idea">{jump}</nav><p class="disc">This guide contains affiliate links. If you buy through them we may earn a small commission at no extra cost to you.{" For some products here, the brand also pays us a bonus if you buy." if g.get("brand_bonus") else ""}</p>
 <div class="gbody"><article class="gmain">
 {intro_paras}
 <div class="picks"><h2>Our top picks for this look</h2><p>Short on time? These are the pieces that do the most work.</p><div class="prods rail">{picks_html}</div></div>

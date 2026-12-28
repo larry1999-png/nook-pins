@@ -12,6 +12,44 @@
       "per_day": 2
     }
   ],
+  "products": {
+    "clip-light": {
+      "name": "Glocusent plug-in clip-on light",
+      "why": "A wide light bar on a bendy arm that clamps to a shelf or headboard. Plugs in, so it never needs charging.",
+      "url": "https://www.amazon.com/dp/B0GQM58XNH?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.XCUSUC1ZNMDP&linkCode=tr1&tag=readingnook0eb-20&linkId=amzn1.campaign.XCUSUC1ZNMDP_1798465877468",
+      "until": "2027-09-24"
+    },
+    "neck-light": {
+      "name": "Glocusent neck reading light",
+      "why": "Sits around your neck and lights the page, with nothing to clip on.",
+      "url": "https://www.amazon.com/dp/B0GRVD5JS1?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.XCUSUC1ZNMDP&linkCode=tr1&tag=readingnook0eb-20&linkId=amzn1.campaign.XCUSUC1ZNMDP_1798465884977",
+      "until": "2027-09-24"
+    },
+    "bookmark-light": {
+      "name": "Glocusent rechargeable book light",
+      "why": "Small, clips to the book, and has five light colors to choose from. Charges by USB-C.",
+      "url": "https://www.amazon.com/dp/B0GT91ZS8Y?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.XCUSUC1ZNMDP&linkCode=tr1&tag=readingnook0eb-20&linkId=amzn1.campaign.XCUSUC1ZNMDP_1798465893681",
+      "until": "2027-09-24"
+    },
+    "bubble-throw": {
+      "name": "BEDELITE bubble throw in burnt orange",
+      "why": "Soft bubble texture in a warm color that lifts a plain chair.",
+      "url": "https://www.amazon.com/dp/B0H1D7WPV5?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.UZSAPKJANSMB&linkCode=tr1&tag=readingnook0eb-20&linkId=amzn1.campaign.UZSAPKJANSMB_1798465166422",
+      "until": "2027-12-15"
+    },
+    "cream-throw": {
+      "name": "BEDELITE cream faux fur throw",
+      "why": "Fluffy on one side, smooth flannel on the other, and machine washable.",
+      "url": "https://www.amazon.com/dp/B0H8NC6HCV?th=1&linkCode=ll2&tag=readingnook0eb-20&linkId=7b1c4805fbd041b315c4f629dd5d86ca&language=en_US&gaOptInStatus=true&ref_=as_li_ss_tl",
+      "until": "2027-03-31"
+    },
+    "heated-throw": {
+      "name": "Tefici heated throw blanket",
+      "why": "Six heat settings and a timer that switches it off for you. Listed as ETL certified and machine washable.",
+      "url": "https://www.amazon.com/dp/B0HHCZ38HZ?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.29HYOOKEJ4ZBR&linkCode=tr1&tag=readingnook0eb-20&linkId=amzn1.campaign.29HYOOKEJ4ZBR_1798465776570",
+      "until": "2027-04-30"
+    }
+  },
   "guides": [
     {
       "slug": "dark-academia",
@@ -834,6 +872,11 @@
             {
               "name": "Chunky knit throw blanket",
               "amazon_query": "chunky knit throw blanket"
+            },
+            {
+              "name": "Heated throw blanket",
+              "amazon_query": "heated throw blanket auto shut off",
+              "product": "heated-throw"
             }
           ],
           "pexels_query": "knit blanket cozy"
@@ -1464,7 +1507,8 @@
           "tier": "Mid-range",
           "name": "Faux fur throw",
           "why": "Soft, plush and perfect for long reading sessions.",
-          "amazon_query": "faux fur throw blanket blush"
+          "amazon_query": "faux fur throw blanket blush",
+          "product": "cream-throw"
         },
         {
           "tier": "Splurge",
@@ -1542,7 +1586,8 @@
           "picks": [
             {
               "name": "Blush faux fur throw",
-              "amazon_query": "faux fur throw blanket blush"
+              "amazon_query": "faux fur throw blanket blush",
+              "product": "cream-throw"
             }
           ],
           "pexels_query": "fur blanket chair"
@@ -1784,6 +1829,11 @@
             {
               "name": "Rechargeable clip-on book light",
               "amazon_query": "rechargeable clip on book light warm"
+            },
+            {
+              "name": "Neck reading light",
+              "amazon_query": "neck reading light rechargeable",
+              "product": "neck-light"
             }
           ],
           "pexels_query": "reading light night"
@@ -1899,7 +1949,8 @@
           "tier": "Mid-range",
           "name": "Heated throw blanket",
           "why": "Gentle warmth with an auto shut-off. A winter essential.",
-          "amazon_query": "heated throw blanket auto shut off"
+          "amazon_query": "heated throw blanket auto shut off",
+          "product": "heated-throw"
         },
         {
           "tier": "Mid-range",
@@ -1950,7 +2001,8 @@
           "picks": [
             {
               "name": "Heated throw blanket",
-              "amazon_query": "heated throw blanket auto shut off"
+              "amazon_query": "heated throw blanket auto shut off",
+              "product": "heated-throw"
             }
           ],
           "pexels_query": "cozy blanket winter"
@@ -4333,6 +4385,16 @@
             {
               "name": "Wool throw",
               "amazon_query": "wool throw blanket"
+            },
+            {
+              "name": "Cream faux fur throw",
+              "amazon_query": "cream faux fur throw blanket",
+              "product": "cream-throw"
+            },
+            {
+              "name": "Heated throw blanket",
+              "amazon_query": "heated throw blanket auto shut off",
+              "product": "heated-throw"
             }
           ],
           "pexels_query": "wool blanket sofa"
@@ -5945,7 +6007,8 @@
           "tier": "Budget",
           "name": "Rechargeable book light",
           "why": "Read without waking anyone.",
-          "amazon_query": "rechargeable clip on book light warm"
+          "amazon_query": "rechargeable clip on book light warm",
+          "product": "bookmark-light"
         },
         {
           "tier": "Mid-range",
@@ -6079,7 +6142,8 @@
           "picks": [
             {
               "name": "Rechargeable book light",
-              "amazon_query": "rechargeable clip on book light warm"
+              "amazon_query": "rechargeable clip on book light warm",
+              "product": "bookmark-light"
             }
           ],
           "pexels_query": "book light"
@@ -6091,6 +6155,11 @@
             {
               "name": "Knit throw",
               "amazon_query": "throw blanket soft knit"
+            },
+            {
+              "name": "Cream faux fur throw",
+              "amazon_query": "cream faux fur throw blanket",
+              "product": "cream-throw"
             }
           ],
           "pexels_query": "throw chair"
@@ -6363,7 +6432,8 @@
           "tier": "Budget",
           "name": "Clip-on reading light",
           "why": "Proper light for a few dollars.",
-          "amazon_query": "clip on reading light rechargeable"
+          "amazon_query": "clip on reading light rechargeable",
+          "product": "clip-light"
         },
         {
           "tier": "Budget",
@@ -6420,7 +6490,8 @@
           "picks": [
             {
               "name": "Clip-on reading light",
-              "amazon_query": "clip on reading light rechargeable"
+              "amazon_query": "clip on reading light rechargeable",
+              "product": "clip-light"
             }
           ],
           "pexels_query": "clip light reading"
@@ -6567,7 +6638,8 @@
           "tier": "Budget",
           "name": "Clip-on reading light",
           "why": "Proper light on the page for a few dollars.",
-          "amazon_query": "clip on reading light rechargeable"
+          "amazon_query": "clip on reading light rechargeable",
+          "product": "clip-light"
         },
         {
           "tier": "Budget",
@@ -6847,6 +6919,11 @@
             {
               "name": "Plaid wool throw",
               "amazon_query": "plaid wool blanket throw"
+            },
+            {
+              "name": "Burnt orange throw",
+              "amazon_query": "burnt orange throw blanket",
+              "product": "bubble-throw"
             }
           ]
         },
@@ -7513,6 +7590,11 @@
             {
               "name": "Mustard cushion covers",
               "amazon_query": "mustard velvet cushion cover"
+            },
+            {
+              "name": "Burnt orange throw",
+              "amazon_query": "burnt orange throw blanket",
+              "product": "bubble-throw"
             }
           ]
         },
@@ -7776,7 +7858,8 @@
           "picks": [
             {
               "name": "Clip-on book light",
-              "amazon_query": "rechargeable clip on book light warm"
+              "amazon_query": "rechargeable clip on book light warm",
+              "product": "bookmark-light"
             }
           ]
         }
@@ -8062,7 +8145,8 @@
           "tier": "Mid-range",
           "name": "Clip-on reading light",
           "why": "Proper light for reading in bed.",
-          "amazon_query": "clip on reading light rechargeable"
+          "amazon_query": "clip on reading light rechargeable",
+          "product": "bookmark-light"
         },
         {
           "tier": "Splurge",
@@ -8130,7 +8214,8 @@
           "picks": [
             {
               "name": "Clip-on reading light",
-              "amazon_query": "clip on reading light rechargeable"
+              "amazon_query": "clip on reading light rechargeable",
+              "product": "bookmark-light"
             }
           ]
         },
@@ -8617,6 +8702,11 @@
             {
               "name": "Lumbar pillow cover",
               "amazon_query": "lumbar pillow cover linen"
+            },
+            {
+              "name": "Burnt orange throw",
+              "amazon_query": "burnt orange throw blanket",
+              "product": "bubble-throw"
             }
           ]
         },
@@ -9128,7 +9218,8 @@
           "tier": "Budget",
           "name": "Soft throw",
           "why": "Makes the corner feel non-office.",
-          "amazon_query": "throw blanket soft knit"
+          "amazon_query": "throw blanket soft knit",
+          "product": "bubble-throw"
         },
         {
           "tier": "Mid-range",
@@ -9230,7 +9321,8 @@
           "picks": [
             {
               "name": "Soft throw",
-              "amazon_query": "throw blanket soft knit"
+              "amazon_query": "throw blanket soft knit",
+              "product": "bubble-throw"
             },
             {
               "name": "Small rug",
@@ -9977,7 +10069,8 @@
           "tier": "Budget",
           "name": "Clip-on reading light",
           "why": "Clips to the bed frame. No desk needed.",
-          "amazon_query": "clip on reading light rechargeable"
+          "amazon_query": "clip on reading light rechargeable",
+          "product": "clip-light"
         },
         {
           "tier": "Budget",
@@ -9995,7 +10088,8 @@
           "tier": "Mid-range",
           "name": "Soft throw",
           "why": "Cozy without taking space.",
-          "amazon_query": "throw blanket soft knit"
+          "amazon_query": "throw blanket soft knit",
+          "product": "bubble-throw"
         },
         {
           "tier": "Splurge",
@@ -10052,7 +10146,8 @@
           "picks": [
             {
               "name": "Clip-on reading light",
-              "amazon_query": "clip on reading light rechargeable"
+              "amazon_query": "clip on reading light rechargeable",
+              "product": "clip-light"
             }
           ]
         },
@@ -10100,7 +10195,8 @@
           "picks": [
             {
               "name": "Soft throw",
-              "amazon_query": "throw blanket soft knit"
+              "amazon_query": "throw blanket soft knit",
+              "product": "bubble-throw"
             }
           ]
         },
@@ -11146,6 +11242,11 @@
             {
               "name": "Arc floor lamp",
               "amazon_query": "arc floor lamp reading warm"
+            },
+            {
+              "name": "Neck reading light",
+              "amazon_query": "neck reading light rechargeable",
+              "product": "neck-light"
             }
           ]
         },
@@ -11883,7 +11984,8 @@
           "tier": "Budget",
           "name": "Clip-on reading light",
           "why": "The quickest fix for any dark corner.",
-          "amazon_query": "clip on reading light rechargeable warm"
+          "amazon_query": "clip on reading light rechargeable warm",
+          "product": "clip-light"
         },
         {
           "tier": "Budget",
@@ -11973,7 +12075,8 @@
           "picks": [
             {
               "name": "Clip-on reading light",
-              "amazon_query": "clip on reading light rechargeable warm"
+              "amazon_query": "clip on reading light rechargeable warm",
+              "product": "clip-light"
             }
           ]
         },
@@ -13612,7 +13715,8 @@
             },
             {
               "name": "Clip-on reading light",
-              "amazon_query": "clip on reading light rechargeable warm"
+              "amazon_query": "clip on reading light rechargeable warm",
+              "product": "clip-light"
             }
           ]
         },
@@ -13823,6 +13927,11 @@
             {
               "name": "Small table lamp",
               "amazon_query": "small table lamp led warm"
+            },
+            {
+              "name": "Neck reading light",
+              "amazon_query": "neck reading light rechargeable",
+              "product": "neck-light"
             }
           ]
         },
@@ -14432,7 +14541,8 @@
           "tier": "Budget",
           "name": "Rechargeable book light",
           "why": "For anyone who reads in bed.",
-          "amazon_query": "rechargeable book light warm amber"
+          "amazon_query": "rechargeable book light warm amber",
+          "product": "bookmark-light"
         },
         {
           "tier": "Mid-range",
@@ -14479,7 +14589,13 @@
           "picks": [
             {
               "name": "Rechargeable book light",
-              "amazon_query": "rechargeable book light warm amber"
+              "amazon_query": "rechargeable book light warm amber",
+              "product": "bookmark-light"
+            },
+            {
+              "name": "Neck reading light",
+              "amazon_query": "neck reading light rechargeable",
+              "product": "neck-light"
             }
           ]
         },
@@ -14495,6 +14611,11 @@
             {
               "name": "Sherpa throw",
               "amazon_query": "sherpa throw blanket soft"
+            },
+            {
+              "name": "Cream faux fur throw",
+              "amazon_query": "cream faux fur throw blanket",
+              "product": "cream-throw"
             }
           ]
         },

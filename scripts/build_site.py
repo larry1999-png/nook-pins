@@ -545,10 +545,23 @@ def indexnow(data, urls):
         print("indexnow skipped:", e)
 
 
+def use_products(data, today):
+    """Swap in the exact products from `products` until their brand campaign ends, then go back to the Amazon search."""
+    for g in data["guides"]:
+        for p in list(g.get("picks") or []) + [p for x in g.get("ideas") or [] for p in x.get("picks", [])]:
+            chosen = data.get("products", {}).get(p.get("product"))
+            if chosen and today <= date.fromisoformat(chosen["until"]):
+                p.update(name=chosen["name"], url=chosen["url"])
+                if p.get("why"):
+                    p["why"] = chosen["why"]
+                g["brand_bonus"] = True
+
+
 def main():
     data = json.loads((CONTENT / "guides.json").read_text())
     tag = os.environ.get("AMAZON_TAG") or data["amazon_tag"]
     today = date.fromisoformat(os.environ["TODAY"]) if os.environ.get("TODAY") else datetime.now(ZoneInfo("Europe/London")).date()
+    use_products(data, today)
     photos = ensure_media(data["guides"], data["brand"])
 
     lastmod = last_modified(data, photos, today)
@@ -572,10 +585,10 @@ def main():
     for path, title, text in [
         ("about", "About The Reading Nook Edit", "<p>The Reading Nook Edit is a small, independent site about one thing: making a corner of your home somewhere you actually want to sit and read.</p>"
          "<p>Every guide takes one kind of nook, whether that's a closet, a bay window, a toddler's corner or a moody dark academia library, and breaks it into practical ideas you can copy, from the seat and the lighting to the small details that make it feel finished. We focus on ideas that work in real homes, including rented flats and tight budgets.</p>"
-         "<h2>How the guides are put together</h2><p>Photos come from photographers on <a href=\"https://www.pexels.com\">Pexels</a> and are credited on each guide. Product suggestions are the kinds of things we'd put in our own reading nooks. Nobody pays to be included, and we link to searches rather than single listings so you can compare options and prices yourself.</p>"
+         "<h2>How the guides are put together</h2><p>Photos come from photographers on <a href=\"https://www.pexels.com\">Pexels</a> and are credited on each guide. Product suggestions are the kinds of things we'd put in our own reading nooks. We choose what goes in, and brands can't buy a place. Most links go to Amazon searches so you can compare options and prices yourself. A few go to one product, and for some of those the brand pays us extra commission if you buy.</p>"
          "<h2>How the site is funded</h2><p>Some links are affiliate links, so if you buy through them we may earn a small commission at no extra cost to you. You can read more on our <a href=\"/disclosure/\">disclosure page</a>.</p>"
          "<p>Find new ideas every day on <a href=\"https://www.pinterest.com/thereadingnookedit/\">Pinterest</a>.</p>"),
-        ("disclosure", "Affiliate disclosure", f"<p>{esc(data['brand'])} is a participant in the Amazon Services LLC Associates Program, an affiliate advertising program designed to provide a means for sites to earn advertising fees by advertising and linking to Amazon.com. {esc(DISCLOSURE)}</p><p>Some links on this site are affiliate links. If you buy through them we may earn a small commission at no extra cost to you. We only suggest the kinds of products we'd put in our own reading nooks.</p>"),
+        ("disclosure", "Affiliate disclosure", f"<p>{esc(data['brand'])} is a participant in the Amazon Services LLC Associates Program, an affiliate advertising program designed to provide a means for sites to earn advertising fees by advertising and linking to Amazon.com. {esc(DISCLOSURE)}</p><p>Some links on this site are affiliate links. If you buy through them we may earn a small commission at no extra cost to you. For some products, the brand also pays us a bonus commission on top of Amazon's. Guides that include one say so at the top. We only suggest the kinds of products we'd put in our own reading nooks.</p>"),
         ("privacy", "Privacy", "<p>This site doesn't use accounts, forms or its own tracking cookies. Shops we link to, such as Amazon, use their own cookies to record affiliate referrals; their privacy policies apply once you leave this site.</p>"),
     ]:
         (DOCS / path).mkdir(parents=True, exist_ok=True)
