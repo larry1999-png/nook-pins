@@ -40,6 +40,7 @@ ROOT = Path(__file__).resolve().parent.parent
 DOCS = ROOT / "docs"
 CONTENT = ROOT / "content"
 DESIGNS = 3
+FEED_LENGTH = 3  # newest pins per feed; Pinterest sometimes re-reads a feed and reposts everything in it
 DISCLOSURE = "As an Amazon Associate I earn from qualifying purchases."
 
 
@@ -500,7 +501,7 @@ def feeds(data, sched, today, photos):
             by_board.setdefault(s["guide"]["board"], []).append(s)
     for b in dict.fromkeys(g["board"] for g in data["guides"]):
         items = []
-        for s in by_board.get(b, [])[-60:]:
+        for s in by_board.get(b, [])[-FEED_LENGTH:]:
             g, d = s["guide"], s["design"]
             title = pin_titles(g)[d]
             img = f"https://{domain}/pins/{g['slug']}-{d + 1}.jpg"
