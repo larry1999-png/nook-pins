@@ -353,6 +353,20 @@ footer .brand{margin-bottom:16px}
 .tier{background:#f1e7d2;color:#7a5b2c;border:1px solid #e3d3ad}.tier.mid{background:#e2ece5;color:var(--forest-3);border-color:#c9dccf}.tier.splurge{background:#f4e2e4;color:var(--oxblood);border-color:#e8c9cd}
 .getlook a .bag{width:16px;height:16px;color:var(--brass)}.getlook a{gap:8px;box-shadow:0 1px 0 rgba(0,0,0,.04)}
 .getlook a:hover{background:var(--forest);color:var(--parchment);border-color:var(--forest)}.getlook a:hover .bag{color:var(--brass-2)}
+/* share bar: follows the reader down a guide */
+.share{position:fixed;z-index:35;opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s}.share.on{opacity:1;visibility:visible}
+.share-l{display:flex;flex-direction:column;gap:10px;align-items:center}
+.share-t{font:600 11px/1 var(--text);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:2px}
+.share button,.share a{width:46px;height:46px;border-radius:50%;display:flex;align-items:center;justify-content:center;padding:0;background:var(--forest);color:var(--brass-2);border:1px solid var(--brass);cursor:pointer;box-shadow:0 4px 12px rgba(36,30,25,.18);transition:transform .15s,background .15s}
+.share svg{width:20px;height:20px}.share a:hover,.share button:hover{background:var(--forest-3);color:#fff;transform:scale(1.08)}
+.share a.sh-pin{background:#e60023;border-color:#e60023;color:#fff}.share a.sh-pin:hover{background:#c4001e}.share .sh-pin svg{width:26px;height:26px}
+.share a:focus-visible,.share button:focus-visible{outline:3px solid var(--brass);outline-offset:3px}
+.share .sh-more[hidden]{display:none}
+.share-ok{position:absolute;left:56px;bottom:0;white-space:nowrap;background:var(--forest);color:var(--parchment);font:600 14px/1 var(--text);padding:12px 14px;border-radius:4px;opacity:0;pointer-events:none;transition:opacity .2s}.share-ok.on{opacity:1}
+@media(min-width:1001px){.share{top:50%;transform:translateY(-50%);left:max(16px,calc((100vw - 1360px)/2 - 46px))}.share .sh-open,.share .sh-more{display:none}}
+@media(min-width:1001px) and (max-width:1480px){.gbody{padding-left:64px}}
+@media(max-width:1000px){.share{left:18px;bottom:84px}.share-l{position:absolute;left:0;bottom:58px;opacity:0;visibility:hidden;transform:translateY(10px);transition:.2s}.share.open .share-l{opacity:1;visibility:visible;transform:none}.share-t{display:none}}
+@media print{.share{display:none}}
 /* responsive */
 @media(max-width:1000px){.gbody{grid-template-columns:minmax(0,1fr)}.side{display:none}.feature{grid-template-columns:1fr 1fr}.feature .card:first-child{grid-column:span 2;grid-row:auto}.feature .card:first-child .ph{min-height:0;aspect-ratio:16/10}}
 @media(max-width:860px){
@@ -408,6 +422,19 @@ document.querySelectorAll('[data-flap]').forEach(function(el){var fin=el.dataset
   (function step(){f.classList.remove('flip');void f.offsetWidth;f.classList.add('flip');
    if(k++<n){f.textContent=pool[Math.floor(Math.random()*pool.length)];setTimeout(step,55+k*2)}else f.textContent=c})()})}
  new IntersectionObserver(function(es,o){if(!es[0].isIntersecting)return;o.disconnect();setTimeout(run,300);setInterval(run,12000+Math.random()*3000)}).observe(el)});
+var sh=document.querySelector('.share');if(sh){
+ var end=document.querySelector('.next'),so=sh.querySelector('.sh-open'),ok=sh.querySelector('.share-ok'),mo=sh.querySelector('.sh-more'),url=sh.dataset.url,ttl=sh.dataset.title;
+ var shut=function(){sh.classList.remove('open');so.setAttribute('aria-expanded',false)};
+ var upd=function(){var on=hero.getBoundingClientRect().bottom<80&&end.getBoundingClientRect().top>innerHeight*.6;sh.classList.toggle('on',on);if(!on)shut()};
+ addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);upd();
+ so.onclick=function(){so.setAttribute('aria-expanded',sh.classList.toggle('open'))};
+ document.addEventListener('click',function(e){if(!sh.contains(e.target))shut()});document.addEventListener('keydown',function(e){if(e.key==='Escape')shut()});
+ var pin=sh.querySelector('.sh-pin'),near=function(){var b=null,d=1e9;document.querySelectorAll('.idea .pinsave').forEach(function(a){var r=a.parentNode.getBoundingClientRect(),x=Math.abs(r.top+r.height/2-innerHeight/2);if(x<d){d=x;b=a}});if(b)pin.href=b.href};
+ pin.addEventListener('pointerdown',near);pin.addEventListener('click',near);
+ sh.querySelector('.sh-copy').onclick=function(){var say=function(t){ok.textContent=t;ok.classList.add('on');setTimeout(function(){ok.classList.remove('on')},1800)};
+  if(navigator.clipboard)navigator.clipboard.writeText(url).then(function(){say('Link copied')},function(){prompt('Copy this link:',url)});else prompt('Copy this link:',url)};
+ if(navigator.share){mo.hidden=false;mo.onclick=function(){navigator.share({title:ttl,url:url}).catch(function(){})}}
+}
 var v=document.querySelector('.hero video');if(v&&rm){v.removeAttribute('autoplay');v.pause()}
 })();
 </script>"""
@@ -731,6 +758,7 @@ def guide(g, data, photos, tag):
 <a class="btn btn-ox" href="#shop">Shop this look</a></div></aside></div></div>
 <section class="next"><div class="wrap"><div class="sec-head"><p class="rule eyebrow">Your next nook</p><h2>Keep exploring</h2><p>More ideas readers loved after this one.</p></div>
 <div class="grid rail">{''.join(card(x) for x in rel)}</div></div></section>
+{share_bar(data, path, hero_pin, g["title"])}
 <div class="shopbar"><a class="btn btn-brass" href="#shop">Shop this look &middot; {len(all_picks)} picks <span class="arrow"></span></a></div>"""
 
     url = f"https://{data['domain']}{path}"
@@ -753,6 +781,31 @@ def guide(g, data, photos, tag):
 def pin_btn(data, path, media, desc):
     q = urllib.parse.urlencode({"url": f"https://{data['domain']}{path}", "media": f"https://{data['domain']}{media}", "description": desc})
     return f'<a class="pinsave" href="https://www.pinterest.com/pin/create/button/?{q}" target="_blank" rel="noopener" data-pin-do="none">&#9733; Save</a>'
+
+
+def share_bar(data, path, media, title):
+    """Buttons that stay beside the guide on a computer, and tuck behind one Share button on phones and tablets.
+    Plain links only, so nothing is loaded from the social sites."""
+    url = f"https://{data['domain']}{path}"
+    enc = lambda **k: esc(urllib.parse.urlencode(k, quote_via=urllib.parse.quote))
+    icon = lambda d: f'<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="{d}"/></svg>'
+    line = lambda d: f'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{d}</svg>'
+    pin = icon("M12.017 0C5.396 0 .029 5.367.029 11.987c0 5.079 3.158 9.417 7.618 11.162-.105-.949-.199-2.403.041-3.439.219-.937 1.406-5.957 1.406-5.957s-.359-.72-.359-1.781c0-1.663.967-2.911 2.168-2.911 1.024 0 1.518.769 1.518 1.688 0 1.029-.653 2.567-.992 3.992-.285 1.193.6 2.165 1.775 2.165 2.128 0 3.768-2.245 3.768-5.487 0-2.861-2.063-4.869-5.008-4.869-3.41 0-5.409 2.562-5.409 5.199 0 1.033.394 2.143.889 2.741.099.12.112.225.085.345-.09.375-.293 1.199-.334 1.363-.053.225-.172.271-.401.165-1.495-.69-2.433-2.878-2.433-4.646 0-3.776 2.748-7.252 7.92-7.252 4.158 0 7.392 2.967 7.392 6.923 0 4.135-2.607 7.462-6.233 7.462-1.214 0-2.354-.629-2.758-1.379l-.749 2.848c-.269 1.045-1.004 2.352-1.498 3.146 1.123.345 2.306.535 3.55.535 6.607 0 11.985-5.365 11.985-11.987C23.97 5.39 18.592.026 11.985.026z")
+    fb = icon("M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4z")
+    x = icon("M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z")
+    mail = line('<rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/>')
+    link = line('<path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/>')
+    share = line('<circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/>')
+    more = icon("M5 10a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm7 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm7 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4z")
+    out = 'target="_blank" rel="noopener"'
+    return f'''<div class="share" data-url="{url}" data-title="{esc(title)}"><div class="share-l" id="share-list" role="group" aria-label="Share this guide"><span class="share-t">Share</span>
+<a class="sh-pin" href="https://www.pinterest.com/pin/create/button/?{enc(url=url, media=f"https://{data['domain']}{media}", description=title)}" {out} data-pin-do="none" aria-label="Save to Pinterest" title="Save to Pinterest">{pin}</a>
+<a href="https://www.facebook.com/sharer/sharer.php?{enc(u=url)}" {out} aria-label="Share on Facebook" title="Share on Facebook">{fb}</a>
+<a href="https://twitter.com/intent/tweet?{enc(url=url, text=title)}" {out} aria-label="Share on X" title="Share on X">{x}</a>
+<a href="mailto:?{enc(subject=title, body=f"I thought you might like this: {url}")}" aria-label="Share by email" title="Share by email">{mail}</a>
+<button type="button" class="sh-copy" aria-label="Copy link" title="Copy link">{link}</button>
+<button type="button" class="sh-more" hidden aria-label="More ways to share" title="More ways to share">{more}</button></div>
+<button type="button" class="sh-open" aria-expanded="false" aria-controls="share-list" aria-label="Share this guide">{share}</button><span class="share-ok" role="status"></span></div>'''
 
 
 def simple(title, text, data, path):
