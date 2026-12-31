@@ -7,7 +7,7 @@
 <meta property="og:site_name" content="The Reading Nook Edit"><meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="/fonts/playfair-display-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/fonts/source-serif-4-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="icon" type="image/png" sizes="48x48" href="/favicon.png"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="stylesheet" href="/style.css?v=b604ade9"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://thereadingnookedit.com/"}, {"@type": "ListItem", "position": 2, "name": "Reading Nooks for Every Reader", "item": "https://thereadingnookedit.com/nooks/reading-nooks-for-every-reader/"}]}</script></head><body>
+<link rel="stylesheet" href="/style.css?v=15e87103"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://thereadingnookedit.com/"}, {"@type": "ListItem", "position": 2, "name": "Reading Nooks for Every Reader", "item": "https://thereadingnookedit.com/nooks/reading-nooks-for-every-reader/"}]}</script></head><body>
 
 <header class="top"><div class="wrap"><a class="brand" href="/"><svg class="emblem" width="44" height="44" viewBox="0 0 100 100" aria-hidden="true">
 <circle cx="50" cy="50" r="49" fill="#1d2b24"/><circle cx="50" cy="50" r="44" fill="none" stroke="#c4a46b" stroke-width="1.6"/>
@@ -71,6 +71,19 @@ document.querySelectorAll('[data-flap]').forEach(function(el){var fin=el.dataset
   (function step(){f.classList.remove('flip');void f.offsetWidth;f.classList.add('flip');
    if(k++<n){f.textContent=pool[Math.floor(Math.random()*pool.length)];setTimeout(step,55+k*2)}else f.textContent=c})()})}
  new IntersectionObserver(function(es,o){if(!es[0].isIntersecting)return;o.disconnect();setTimeout(run,300);setInterval(run,12000+Math.random()*3000)}).observe(el)});
+var sh=document.querySelector('.share');if(sh){
+ var end=document.querySelector('.next'),so=sh.querySelector('.sh-open'),ok=sh.querySelector('.share-ok'),mo=sh.querySelector('.sh-more'),url=sh.dataset.url,ttl=sh.dataset.title;
+ var shut=function(){sh.classList.remove('open');so.setAttribute('aria-expanded',false)};
+ var upd=function(){var on=hero.getBoundingClientRect().bottom<80&&end.getBoundingClientRect().top>innerHeight*.6;sh.classList.toggle('on',on);if(!on)shut()};
+ addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);upd();
+ so.onclick=function(){so.setAttribute('aria-expanded',sh.classList.toggle('open'))};
+ document.addEventListener('click',function(e){if(!sh.contains(e.target))shut()});document.addEventListener('keydown',function(e){if(e.key==='Escape')shut()});
+ var pin=sh.querySelector('.sh-pin'),near=function(){var b=null,d=1e9;document.querySelectorAll('.idea .pinsave').forEach(function(a){var r=a.parentNode.getBoundingClientRect(),x=Math.abs(r.top+r.height/2-innerHeight/2);if(x<d){d=x;b=a}});if(b)pin.href=b.href};
+ pin.addEventListener('pointerdown',near);pin.addEventListener('click',near);
+ sh.querySelector('.sh-copy').onclick=function(){var say=function(t){ok.textContent=t;ok.classList.add('on');setTimeout(function(){ok.classList.remove('on')},1800)};
+  if(navigator.clipboard)navigator.clipboard.writeText(url).then(function(){say('Link copied')},function(){prompt('Copy this link:',url)});else prompt('Copy this link:',url)};
+ if(navigator.share){mo.hidden=false;mo.onclick=function(){navigator.share({title:ttl,url:url}).catch(function(){})}}
+}
 var v=document.querySelector('.hero video');if(v&&rm){v.removeAttribute('autoplay');v.pause()}
 })();
 </script>
