@@ -42,6 +42,12 @@
       "why": "Six heat settings and a timer that switches it off for you. Listed as ETL certified and machine washable.",
       "url": "https://www.amazon.com/dp/B0HHCZ38HZ?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.29HYOOKEJ4ZBR&linkCode=tr1&tag=readingnook0eb-20&linkId=amzn1.campaign.29HYOOKEJ4ZBR_1798465776570",
       "until": "2027-04-30"
+    },
+    "candle-warmer-lamp": {
+      "name": "Glocusent candle warmer lamp",
+      "why": "Warms a jar candle from above without lighting the wick, with a timer and three dimmer settings.",
+      "url": "https://www.amazon.com/dp/B0G49B134M?th=1&linkCode=ll2&tag=readingnook0eb-20&linkId=ddae7bff23faf3be80f61c5991e2bba2&language=en_US&gaOptInStatus=true&ref_=as_li_ss_tl",
+      "until": "2027-12-04"
     }
   },
   "guides": [
@@ -487,6 +493,11 @@
             {
               "name": "Wax melt warmer",
               "amazon_query": "wax melt warmer electric"
+            },
+            {
+              "name": "Candle warmer lamp",
+              "amazon_query": "candle warmer lamp with timer",
+              "product": "candle-warmer-lamp"
             }
           ],
           "pexels_query": "candle books cozy dark"
@@ -1597,6 +1608,11 @@
             {
               "name": "Bookish scented candle",
               "amazon_query": "bookish scented candle romance"
+            },
+            {
+              "name": "Candle warmer lamp",
+              "amazon_query": "candle warmer lamp with timer",
+              "product": "candle-warmer-lamp"
             }
           ],
           "pexels_query": "candle pink flowers"
@@ -6928,6 +6944,11 @@
             {
               "name": "Apple cinnamon candle",
               "amazon_query": "apple cinnamon candle"
+            },
+            {
+              "name": "Candle warmer lamp",
+              "amazon_query": "candle warmer lamp with timer",
+              "product": "candle-warmer-lamp"
             }
           ]
         },
@@ -7808,6 +7829,11 @@
             {
               "name": "Smoky scented candle",
               "amazon_query": "smoky scented candle"
+            },
+            {
+              "name": "Candle warmer lamp",
+              "amazon_query": "candle warmer lamp with timer",
+              "product": "candle-warmer-lamp"
             }
           ]
         },
