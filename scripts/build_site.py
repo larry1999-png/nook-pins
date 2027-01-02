@@ -57,15 +57,21 @@ def page_path(g):
 
 
 def pin_titles(g):
+    """Designs 1-3, then any "extra_pins" ({"title", "idea"}) that give a winning guide more pins."""
+    extra = [x["title"] for x in g.get("extra_pins") or []]
     if g.get("pin_titles"):  # guides whose name doesn't fit the standard wording
-        return g["pin_titles"]
+        return g["pin_titles"][:DESIGNS] + extra
     short = g["short"]
     second = f"5 Cozy Picks for Your {short}"
     article = "an" if short[0].lower() in "aeiou" else "a"
     third = f"How to Create {article} {short}"
     if g["slug"] == "spring-refresh":
         second, third = "5 Easy Spring Updates for Your Reading Nook", "How to Refresh Your Reading Nook for Spring"
-    return [g["title"], second, third]
+    return [g["title"], second, third] + extra
+
+
+def n_designs(g):
+    return DESIGNS + len(g.get("extra_pins") or [])
 
 
 # ---------- photos ----------
@@ -179,9 +185,30 @@ def ensure_media(guides, brand):
                 DOCS / "pins" / f"{slug}-{i + 1}.jpg", "JPEG", quality=86)
             print(f"made pin {slug}-{i + 1}")
         photos[slug] = meta
+    for g in guides:
+        ensure_extra_pins(g, photos, brand)
     if not local:
         photos_path.write_text(json.dumps(photos, indent=2, ensure_ascii=False) + "\n")
     return photos
+
+
+def ensure_extra_pins(g, photos, brand):
+    """Extra designs for winning guides, drawn from the guide's own idea photos (no new Pexels searches)."""
+    meta = photos.get(f"{g['slug']}:ideas", [])
+    titles = pin_titles(g)
+    for k, x in enumerate(g.get("extra_pins") or []):
+        n = DESIGNS + k + 1
+        out = DOCS / "pins" / f"{g['slug']}-{n}.jpg"
+        src = DOCS / "img" / g["slug"] / f"idea-{x['idea']}.jpg"
+        if out.exists():
+            continue
+        if not src.exists():
+            print(f"extra pin {g['slug']}-{n} waits for idea photo {x['idea']}")
+            continue
+        i = x["idea"] - 1
+        credit = meta[i]["credit"] if i < len(meta) and meta[i] else "Photo: Pexels"
+        render(Image.open(src).convert("RGB"), titles[n - 1], g["kicker"], brand, credit, ["top", "bottom", "center"][(n - 1) % 3]).save(out, "JPEG", quality=86)
+        print(f"made extra pin {g['slug']}-{n}")
 
 
 SEARCH_BUDGET = {"left": 150}  # Pexels allows 200 searches an hour; leave headroom
@@ -250,6 +277,9 @@ def schedule(data):
             fixed.setdefault(date.fromisoformat(when), []).append((g, int(n) - 1))
     held = {(g["slug"], d) for v in fixed.values() for g, d in v}
     order = [(g, d) for d in range(DESIGNS) for g in data["guides"] if (g["slug"], d) not in held]
+    # extra designs for winning guides go after every guide's first three, so nothing already released moves
+    most = max((n_designs(g) for g in data["guides"]), default=DESIGNS)
+    order += [(g, d) for d in range(DESIGNS, most) for g in data["guides"] if d < n_designs(g) and (g["slug"], d) not in held]
     rules = sorted(data["schedule"], key=lambda r: r["from"])
     day = date.fromisoformat(rules[0]["from"])
     out, i = [], 0
@@ -274,7 +304,7 @@ def last_modified(data, photos, today):
     f = DOCS / ".lastmod.json"
     seen = json.loads(f.read_text()) if f.exists() else {}
     for g in data["guides"]:
-        content = {k: v for k, v in g.items() if k not in ("pin_dates", "pin_titles", "pin_desc")}
+        content = {k: v for k, v in g.items() if k not in ("pin_dates", "pin_titles", "pin_desc", "extra_pins")}
         blob = json.dumps([content, photos.get(g["slug"]), photos.get(f"{g['slug']}:ideas")], sort_keys=True)
         h = hashlib.sha256(blob.encode()).hexdigest()[:16]
         if seen.get(g["slug"], {}).get("hash") != h:

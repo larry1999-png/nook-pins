@@ -219,6 +219,7 @@ h1{font-size:clamp(34px,5vw,56px);font-weight:700}h2{font-size:clamp(27px,3.2vw,
 .also{display:flex;gap:18px;align-items:center;margin:54px 0 0;text-decoration:none;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:6px;overflow:hidden;transition:.2s}
 .also:hover{box-shadow:var(--shadow);color:var(--ink)}.also img{width:140px;height:140px;object-fit:cover;flex:none}
 .also div{padding:12px 18px 12px 0}.also small{font:600 11.5px/1 var(--text);letter-spacing:.18em;text-transform:uppercase;color:var(--brass)}
+.suits{background:var(--paper);border-left:3px solid var(--brass);padding:10px 14px;border-radius:4px}.suits b{color:var(--oxblood)}
 .also strong{display:block;font:600 21px/1.25 var(--serif);margin:7px 0 4px}.also em{font-style:normal;color:var(--oxblood);font-weight:600;font-size:15px}
 .note{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:22px 24px;margin:0 0 18px}
 .note b{display:block;font:600 13px/1 var(--text);letter-spacing:.16em;text-transform:uppercase;color:var(--brass);margin:0 0 10px}.note p{margin:0}
@@ -524,14 +525,28 @@ def img_exists(rel):
 
 def card(g, blurb=True):
     n = len(g.get("ideas") or [])
-    meta = f"<em>{n} ideas to copy</em>" if blurb and n else ""
+    meta = f"<em>{n} {unit(g)}</em>" if blurb and n else ""
     return (f'<a class="card" href="{page_path(g)}"><div class="ph"><img src="/img/{g["slug"]}.jpg" alt="{esc(g["short"])}" loading="lazy"></div>'
             f'<div class="tx"><small>{esc(g["kicker"])}</small><strong>{esc(g["title"])}</strong>{meta}</div></a>')
 
 
+def is_best(g):
+    """Buying-guide pages ("kind": "best") reuse the guide template with product types in place of ideas."""
+    return g.get("kind") == "best"
+
+
+def unit(g):
+    return "types compared" if is_best(g) else "ideas to copy"
+
+
+def best_for(g, guides):
+    """Buying guides that list this guide in "link_from"."""
+    return [x for x in guides if is_best(x) and g["slug"] in (x.get("link_from") or [])]
+
+
 def tile(g):
     return (f'<a class="tile" href="{page_path(g)}"><img src="/img/{g["slug"]}.jpg" alt="" loading="lazy">'
-            f'<span>{esc(g["short"])}<em>{len(g.get("ideas") or [])} ideas &rarr;</em></span></a>')
+            f'<span>{esc(g["short"])}<em>{len(g.get("ideas") or [])} {"types" if is_best(g) else "ideas"} &rarr;</em></span></a>')
 
 
 def tier_class(t):
@@ -605,6 +620,10 @@ def home(data):
     else:
         hero_media = f'<img class="media" src="{poster}" alt="A cozy reading nook" fetchpriority="high">'
 
+    best_pages = [g for g in guides if is_best(g)]
+    buying = (f'''<section class="sec"><div class="wrap wide"><div class="sec-head"><p class="rule eyebrow">Buying guides</p><h2>Not sure what to buy? Start here</h2>
+<p>What to look for, the types worth comparing and who each one suits.</p></div>
+<div class="grid rail">{''.join(card(g) for g in best_pages)}</div></div></section>''') if best_pages else ""
     tabs = "".join(f'<button class="tab" role="tab" aria-selected="{"true" if i == 0 else "false"}">{esc(HUBS[b][0])}</button>'
                    for i, b in enumerate(HUB_ORDER))
     panels = "".join(f'<div class="panel rail tiles" role="tabpanel"{"" if i == 0 else " hidden"}>{"".join(tile(g) for g in guides if g["board"] == b)}</div>'
@@ -637,7 +656,7 @@ def home(data):
 <div class="sec-head"><p class="rule eyebrow">Most loved</p><h2>The nooks readers are saving right now</h2></div>
 <div class="feature rail">{''.join(card(g) for g in featured)}</div></div></section>
 
-<section class="band"><p class="eyebrow" style="color:#e6c7a0">Why we do this</p>
+{buying}<section class="band"><p class="eyebrow" style="color:#e6c7a0">Why we do this</p>
 <q>Every reader deserves one corner of the house that's just for them: a good light, a soft seat and nowhere else to be.</q>
 <p>Ideas that work in real homes, rented flats and small budgets included.</p></section>
 {sections}"""
@@ -678,6 +697,7 @@ def guide(g, data, photos, tag):
     rel = related(g, guides, 4)
     inline_rel = same_board(g, guides) or rel
 
+    best = is_best(g)
     picks_top = top_picks(g)
     plan_html = (f'<h2>{esc(g.get("plan_heading") or "How to plan your " + low(g["short"]))}</h2>' + "".join(f"<p>{esc(t)}</p>" for t in g["plan"])) if g.get("plan") else ""
     mistakes_html = (f'<h2>Mistakes to avoid</h2><ul class="mistakes">' + "".join(f"<li>{esc(m)}</li>" for m in g["mistakes"]) + "</ul>") if g.get("mistakes") else ""
@@ -695,8 +715,10 @@ def guide(g, data, photos, tag):
         fig = (f'<figure><img src="{rel_img}" alt="{esc(x["title"])} - {esc(low(g["short"]))} idea" loading="lazy">{pin_btn(data, path, rel_img, x["title"] + " | " + g["short"])}'
                f'<figcaption class="credit">{esc(credit)}</figcaption></figure>') if img_exists(rel_img) else ""
         paras = "".join(f"<p>{esc(t)}</p>" for t in re.split(r"\n\s*\n", x["text"]) if t.strip())
+        if x.get("suits"):
+            paras += f'<p class="suits"><b>Best for:</b> {esc(x["suits"])}</p>'
         looks = "".join(f'<a href="{esc(product_url(p, tag))}" {buy_attrs()}>{BAG}{esc(p["name"])} <span class="arrow"></span></a>' for p in x.get("picks", []))
-        look = f'<div class="getlook"><span>Shop this idea</span>{looks}</div>' if looks else ""
+        look = f'<div class="getlook"><span>{"Compare options" if best else "Shop this idea"}</span>{looks}</div>' if looks else ""
         idea_html += (f'<section class="idea" id="idea-{i + 1}"><div class="idea-h"><span class="idea-n">{i + 1:02d}</span><h2>{esc(x["title"])}</h2></div>'
                       f'{fig}{paras}{look}</section>')
         if i in (2, 6) and inline_rel:
@@ -734,18 +756,26 @@ def guide(g, data, photos, tag):
     intro_paras = "".join(f"<p>{esc(t)}</p>" for t in re.split(r"\n\s*\n", g.get("intro", "")) if t.strip())
     n = len(ideas)
     title = g.get("seo_title") or g["title"]
+    buying = "".join(f'<a class="also" href="{page_path(b)}"><img src="/img/{b["slug"]}.jpg" alt="" loading="lazy">'
+                     f'<div><small>Buying guide</small><strong>{esc(b["seo_title"])}</strong><em class="arrow">Compare the options </em></div></a>'
+                     for b in best_for(g, guides))
+    if best and g.get("link_from"):
+        by = {x["slug"]: x for x in guides}
+        buying += ('<p class="suits"><b>Related nook guides:</b> ' + ", ".join(
+            f'<a href="{page_path(by[s_])}">{esc(by[s_]["title"])}</a>' for s_ in g["link_from"] if s_ in by) + "</p>")
 
     body = f"""
 <section class="ghero"><div class="wrap"><div>
 <p class="crumbs"><a href="/">Home</a> &rsaquo; <a href="{hub_path(board)}">{esc(HUBS[board][0])}</a> &rsaquo; {esc(g['short'])}</p>
 <p class="eyebrow">{esc(g['kicker'])}</p><h1><span class="tl">{esc(title)}</span><span class="ts">{esc(g['title'])}</span></h1>
 <p class="lead">{esc(g['story'])}</p>
-<div class="chips"><span class="chip">{n} ideas to copy</span><span class="chip">Budget to splurge picks</span><span class="chip">Renter-friendly options</span></div>
-<a class="btn btn-brass" href="#idea-1">See the ideas <span class="arrow"></span></a>
+<div class="chips"><span class="chip">{n} {unit(g)}</span><span class="chip">{"Who each one suits" if best else "Budget to splurge picks"}</span><span class="chip">{"How to choose" if best else "Renter-friendly options"}</span></div>
+<a class="btn btn-brass" href="#idea-1">{"See the options" if best else "See the ideas"} <span class="arrow"></span></a>
 </div><figure><div class="frame"><img src="/img/{slug}.jpg" alt="{esc(g['short'])} inspiration" fetchpriority="high">{pin_btn(data, path, hero_pin, g['title'])}</div><figcaption>{esc(hero_credit)}</figcaption></figure></div></section>
 <div class="wrap"><nav class="jump" aria-label="Jump to idea">{jump}</nav><p class="disc">This guide contains affiliate links. If you buy through them we may earn a small commission at no extra cost to you.{" For some products here, the brand also pays us a bonus if you buy." if g.get("brand_bonus") else ""}</p>
 <div class="gbody"><article class="gmain">
 {intro_paras}
+{buying}
 <div class="picks"><h2>Our top picks for this look</h2><p>Short on time? These are the pieces that do the most work.</p><div class="prods rail">{picks_html}</div></div>
 <div class="checklist-wrap"><h3>{esc(g['short'])} essentials</h3><ul class="checklist">{checklist}</ul></div>
 {plan_html}
@@ -756,8 +786,8 @@ def guide(g, data, photos, tag):
 {mistakes_html}
 {f'<h2>Your questions, answered</h2><div class="faq">{faq}</div>' if faq else ''}
 </article>
-<aside class="side"><div class="box"><h4>The {n} ideas</h4><ol>{toc}</ol>
-<a class="btn btn-ox" href="#shop">Shop this look</a></div></aside></div></div>
+<aside class="side"><div class="box"><h4>The {n} {"options" if best else "ideas"}</h4><ol>{toc}</ol>
+<a class="btn btn-ox" href="#shop">{"Compare all options" if best else "Shop this look"}</a></div></aside></div></div>
 <section class="next"><div class="wrap"><div class="sec-head"><p class="rule eyebrow">Your next nook</p><h2>Keep exploring</h2><p>More ideas readers loved after this one.</p></div>
 <div class="grid rail">{''.join(card(x) for x in rel)}</div></div></section>
 {share_bar(data, path, hero_pin, g["title"])}
@@ -776,7 +806,7 @@ def guide(g, data, photos, tag):
     if g.get("faq"):
         ld.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
             {"@type": "Question", "name": f["q"], "acceptedAnswer": {"@type": "Answer", "text": f["a"]}} for f in g["faq"]]})
-    desc = g.get("meta_desc") or f"{n} {g['short'].lower()} ideas with photos, an essentials checklist and the picks to get the look, from budget to splurge."
+    desc = g.get("meta_desc") or f"{n} {g['short'].lower()} {'types' if best else 'ideas'} with photos, an essentials checklist and the picks to get the look, from budget to splurge."
     return page(f"{title} | {data['brand']}", desc, body, data, path, f"/img/{slug}.jpg", ld, "article", progress=True)
 
 
