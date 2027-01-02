@@ -1,15 +1,15 @@
 {
  "dark-academia": {
-  "hash": "e731380ca7034e76",
-  "date": "2026-12-26"
+  "hash": "4a72ae089300b253",
+  "date": "2027-01-02"
  },
  "fantasy": {
   "hash": "3afeda77f4121c1c",
   "date": "2027-01-01"
  },
  "closet": {
-  "hash": "802d07f725251c81",
-  "date": "2026-12-26"
+  "hash": "d32421a5fa4a6f7b",
+  "date": "2027-01-02"
  },
  "rainy-day": {
   "hash": "0335426ab84e3419",
@@ -28,8 +28,8 @@
   "date": "2027-01-01"
  },
  "window-seat": {
-  "hash": "cfa99c43f4068391",
-  "date": "2026-12-28"
+  "hash": "a3afd57dc1ecdb2f",
+  "date": "2027-01-02"
  },
  "snow-day": {
   "hash": "0a344c4b1c32a66f",
@@ -72,8 +72,8 @@
   "date": "2026-12-26"
  },
  "reading-shed": {
-  "hash": "9518a5c431bfa217",
-  "date": "2026-12-26"
+  "hash": "ba170e36c8ce3e61",
+  "date": "2027-01-02"
  },
  "hygge": {
   "hash": "247e9db6466267e9",
@@ -160,8 +160,8 @@
   "date": "2026-12-28"
  },
  "classroom": {
-  "hash": "ff0e50bf6eefdbcc",
-  "date": "2026-12-26"
+  "hash": "f81151edd059221a",
+  "date": "2027-01-02"
  },
  "nursery": {
   "hash": "c1a0382531d5a5b3",
@@ -216,8 +216,8 @@
   "date": "2026-12-26"
  },
  "reading-chairs": {
-  "hash": "0b24068b4817b3dc",
-  "date": "2026-12-26"
+  "hash": "b9fea8decd143d20",
+  "date": "2027-01-02"
  },
  "lighting": {
   "hash": "5df65f38e79fc088",
@@ -270,5 +270,25 @@
  "basement": {
   "hash": "822168176fb49a2a",
   "date": "2026-12-26"
+ },
+ "wardrobe": {
+  "hash": "ff43b4e8424cb5de",
+  "date": "2027-01-02"
+ },
+ "playroom": {
+  "hash": "eca065e777521622",
+  "date": "2027-01-02"
+ },
+ "romantasy": {
+  "hash": "b43b3f0ce0c5765a",
+  "date": "2027-01-02"
+ },
+ "best-armchair-lamps": {
+  "hash": "57173e27d7541605",
+  "date": "2027-01-02"
+ },
+ "best-classroom-seating": {
+  "hash": "7179c1ecc2de07e6",
+  "date": "2027-01-02"
  }
 }

@@ -126,6 +126,7 @@ h1{font-size:clamp(34px,5vw,56px);font-weight:700}h2{font-size:clamp(27px,3.2vw,
 .also{display:flex;gap:18px;align-items:center;margin:54px 0 0;text-decoration:none;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:6px;overflow:hidden;transition:.2s}
 .also:hover{box-shadow:var(--shadow);color:var(--ink)}.also img{width:140px;height:140px;object-fit:cover;flex:none}
 .also div{padding:12px 18px 12px 0}.also small{font:600 11.5px/1 var(--text);letter-spacing:.18em;text-transform:uppercase;color:var(--brass)}
+.suits{background:var(--paper);border-left:3px solid var(--brass);padding:10px 14px;border-radius:4px}.suits b{color:var(--oxblood)}
 .also strong{display:block;font:600 21px/1.25 var(--serif);margin:7px 0 4px}.also em{font-style:normal;color:var(--oxblood);font-weight:600;font-size:15px}
 .note{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:22px 24px;margin:0 0 18px}
 .note b{display:block;font:600 13px/1 var(--text);letter-spacing:.16em;text-transform:uppercase;color:var(--brass);margin:0 0 10px}.note p{margin:0}

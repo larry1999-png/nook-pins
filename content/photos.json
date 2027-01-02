@@ -5586,5 +5586,105 @@
       "url": "https://www.pexels.com/photo/living-room-with-natural-light-from-the-window-6303120/",
       "credit": "Photo: Get Lost Mike / Pexels"
     }
+  ],
+  "wardrobe": [
+    {
+      "id": 19962637,
+      "photographer": "Ahmet Şimşek",
+      "url": "https://www.pexels.com/photo/vintage-wardrobe-in-room-19962637/",
+      "credit": "Photo: Ahmet Şimşek / Pexels"
+    },
+    {
+      "id": 18337478,
+      "photographer": "Fakhri Baghirov",
+      "url": "https://www.pexels.com/photo/close-up-of-vintage-wooden-furniture-18337478/",
+      "credit": "Photo: Fakhri Baghirov / Pexels"
+    },
+    {
+      "id": 27970996,
+      "photographer": "caffeine",
+      "url": "https://www.pexels.com/photo/a-wooden-door-with-a-light-on-it-27970996/",
+      "credit": "Photo: caffeine / Pexels"
+    }
+  ],
+  "playroom": [
+    {
+      "id": 4887199,
+      "photographer": "kaboompics",
+      "url": "https://www.pexels.com/photo/books-near-a-stuffed-toy-4887199/",
+      "credit": "Photo: kaboompics / Pexels"
+    },
+    {
+      "id": 3661472,
+      "photographer": "cottonbro studio",
+      "url": "https://www.pexels.com/photo/girl-in-red-long-sleeve-dress-pointing-on-picture-3661472/",
+      "credit": "Photo: cottonbro studio / Pexels"
+    },
+    {
+      "id": 3661372,
+      "photographer": "cottonbro studio",
+      "url": "https://www.pexels.com/photo/child-in-white-long-sleeve-top-reading-book-sitting-on-bed-3661372/",
+      "credit": "Photo: cottonbro studio / Pexels"
+    }
+  ],
+  "romantasy": [
+    {
+      "id": 34937963,
+      "photographer": "Eyüpcan Timur",
+      "url": "https://www.pexels.com/photo/cozy-dimly-lit-bar-with-velvet-chairs-34937963/",
+      "credit": "Photo: Eyüpcan Timur / Pexels"
+    },
+    {
+      "id": 41560957,
+      "photographer": "Dilan Ceviz",
+      "url": "https://www.pexels.com/photo/cozy-corner-with-lit-candle-and-comfy-chair-41560957/",
+      "credit": "Photo: Dilan Ceviz / Pexels"
+    },
+    {
+      "id": 41784109,
+      "photographer": "balladfoto robinkoraag",
+      "url": "https://www.pexels.com/photo/festive-indoor-christmas-portrait-with-santa-outfit-41784109/",
+      "credit": "Photo: balladfoto robinkoraag / Pexels"
+    }
+  ],
+  "best-armchair-lamps": [
+    {
+      "id": 20203986,
+      "photographer": "Beyzanur Güngör",
+      "url": "https://www.pexels.com/photo/comfortable-chair-under-the-standing-lamp-20203986/",
+      "credit": "Photo: Beyzanur Güngör / Pexels"
+    },
+    {
+      "id": 23471387,
+      "photographer": "Eskoala A",
+      "url": "https://www.pexels.com/photo/lamp-table-and-armchair-in-room-corner-23471387/",
+      "credit": "Photo: Eskoala A / Pexels"
+    },
+    {
+      "id": 27076718,
+      "photographer": "Eren Arıcı",
+      "url": "https://www.pexels.com/photo/gray-armchairs-under-lamp-in-dark-room-27076718/",
+      "credit": "Photo: Eren Arıcı / Pexels"
+    }
+  ],
+  "best-classroom-seating": [
+    {
+      "id": 8923544,
+      "photographer": "Mikhail Nilov",
+      "url": "https://www.pexels.com/photo/a-girl-reading-a-book-8923544/",
+      "credit": "Photo: Mikhail Nilov / Pexels"
+    },
+    {
+      "id": 10638230,
+      "photographer": "Ron Lach",
+      "url": "https://www.pexels.com/photo/group-of-students-reading-a-book-10638230/",
+      "credit": "Photo: Ron Lach / Pexels"
+    },
+    {
+      "id": 8923804,
+      "photographer": "Mikhail Nilov",
+      "url": "https://www.pexels.com/photo/boy-in-white-crew-neck-shirt-holding-a-book-8923804/",
+      "credit": "Photo: Mikhail Nilov / Pexels"
+    }
   ]
 }
